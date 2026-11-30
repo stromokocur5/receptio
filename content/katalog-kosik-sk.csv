@@ -1,9 +1,7 @@
 id,product,category,pack,price,sale_price,sale_until
 55120,"& Berry Fizz 6,2 %",Nápoje,250 ml,2.79,,
 15312,19 Crimes Cabernet Sauvignon,Nápoje,750 ml,9.99,,
-31964,19 Crimes Red Wine,Nápoje,750 ml,9.99,,
 40098,19 Crimes The Banished Dark Red,Nápoje,750 ml,11.99,,
-31684,19 Crimes The Uprising Red,Nápoje,750 ml,11.99,,
 47348,1906 Vodka 38%,Nápoje,700 ml,9.19,,
 31966,365 Primitivo D.O.P.,Nápoje,750 ml,19.99,,
 47350,365 Prosecco Millesimato DOC Extra Dry,Nápoje,750 ml,13.49,,
@@ -38,7 +36,6 @@ id,product,category,pack,price,sale_price,sale_until
 27150,7 Up Zero Sugar vratná PET fľaša,Nápoje,"1,5 l",1.95,,
 27148,7 Up ZERO Sugar vratná plechovka,Nápoje,330 ml,1.39,,
 28272,7 Up Zero sýtený nápoj vratná PET fľaša,Nápoje,2 l,2.49,,
-33908,A.H. Riise 1888 XO Reserve 40%,Nápoje,700 ml,58.99,,
 26782,Aberlour 12 y.o. whisky 40%,Nápoje,700 ml,57.99,,
 1312,Absinth Víla 70%,Nápoje,700 ml,22.99,,
 55300,Absolut KAWS Limited Edition 40%,Nápoje,700 ml,16.49,,
@@ -49,10 +46,11 @@ id,product,category,pack,price,sale_price,sale_until
 45544,Absolut Tabasco 38%,Nápoje,700 ml,16.49,,
 3396,Absolut vodka (40%),Nápoje,1 l,19.99,,
 3304,Absolut Vodka (40%),Nápoje,700 ml,16.49,,
+8930,Absolut Vodka Citrón 40%,Nápoje,700 ml,16.49,,
 28712,"Absolut Vodka Elyx 42,3%",Nápoje,700 ml,32.99,,
 8824,Absolut Vodka Grapefruit 40%,Nápoje,700 ml,16.49,,
 26794,Absolut Vodka mango 38%,Nápoje,700 ml,15.99,,
-23458,Absolut Vodka raspberry 38% 1x700 ml,Nápoje,700 ml,15.99,,
+8366,Absolut Vodka Original 40%,Nápoje,"1,75 l",46.99,,
 28714,Absolut Vodka wild berri 38%,Nápoje,700 ml,15.99,,
 28176,Accom Čerstvé droždie,Mliečne a chladené,42 g,0.29,,
 10992,Accom FALA Droždie kocky čerstvé,Mliečne a chladené,42 g,0.3,,
@@ -75,7 +73,7 @@ id,product,category,pack,price,sale_price,sale_until
 2650,Activia Jahoda & Kiwi probiotický jogurtový nápoj,Mliečne a chladené,280 g,1.25,,
 46908,Activia Jogurt multicereálie,Mliečne a chladené,120 g,0.72,0.39,2026-12-01
 46910,Activia Kefírový nápoj jahoda,Mliečne a chladené,280 ml,1.25,,
-1000046910,Activia Kefírový nápoj jahoda,Mliečne a chladené,280 ml,1.25,1.12,2026-12-05
+1000046910,Activia Kefírový nápoj jahoda,Mliečne a chladené,280 ml,1.25,0.42,2026-12-05
 12430,Activia Malina & Granátové jablko probiotický jogurtový nápoj,Mliečne a chladené,280 g,1.25,,
 3616,Activia Marhuľa – probiotický jogurt,Mliečne a chladené,120 g,0.72,0.39,2026-12-01
 12462,Activia Probiotický jogurtový nápoj Lesné plody,Mliečne a chladené,280 g,1.25,,
@@ -122,12 +120,10 @@ id,product,category,pack,price,sale_price,sale_until
 15906,Ady Ulanský šalát,Trvanlivé,720 g,1.59,,
 43626,African Winery Lion’s Head Chenin Blanc,Nápoje,750 ml,3.89,,
 31968,African Winery Pinotage,Nápoje,750 ml,4.49,,
-24656,After eight Winter Fondants,Trvanlivé,57 g,3.59,,
 54638,"Agravital A2A2 čerstvé mlieko 3,5%",Mliečne a chladené,250 ml,0.66,,
 48444,"Agravital A2A2 čerstvé plnotučné mlieko 3,5 %",Mliečne a chladené,1 l,2.69,,
 54640,Agravital A2A2 zakysanka,Mliečne a chladené,450 g,1.35,,
 12390,Agrofarma Bryndza 40% dýha,Mliečne a chladené,250 g,3.69,,
-1000012390,Agrofarma Bryndza 40% dýha,Mliečne a chladené,250 g,3.69,3.32,2026-12-01
 12226,Agrofarma Bryndza plnotučná 40%,Mliečne a chladené,125 g,2.99,,
 30360,Agrofarma Gazdovská parenica neúdená,Mliečne a chladené,110 g,1.75,,
 30358,Agrofarma Gazdovská parenica údená,Mliečne a chladené,110 g,1.79,,
@@ -159,6 +155,7 @@ id,product,category,pack,price,sale_price,sale_until
 3450,Ahmad Tea Zelený čaj zelený čaj 200 g,Nápoje,100 ks,8.69,,
 1078,Airwaves Cool Cassis žuvačky čierna ríbezľa,Trvanlivé,46 ks,3.29,,
 41526,Airwaves Extreme eukalyptus žuvačky dóza,Trvanlivé,46 ks,3.29,,
+26410,Airwaves žuvačky cassic,Trvanlivé,14 g,0.93,,
 47354,Aisaka Gin Yuzu 40%,Nápoje,700 ml,16.99,,
 44838,Ajinomoto Gyoza knedličky s hovädzím mäsom,Mrazené,600 g,12.99,,
 44840,Ajinomoto Gyoza knedličky s kačacím mäsom,Mrazené,600 g,12.99,,
@@ -169,6 +166,7 @@ id,product,category,pack,price,sale_price,sale_until
 26292,Alaska kukuričné trubičky s mliečnym krémom,Trvanlivé,18 g,0.21,,
 26360,Alaska kukuričné trubičky s orieškovým krémom,Trvanlivé,18 g,0.21,,
 57008,Albert Michler Espero Mango 40 %,Nápoje,700 ml,30.79,,
+8912,Albert Michler Gin Genuine 44%,Nápoje,700 ml,30.99,,
 9064,Albert Michler Old Bert Spiced 40%,Nápoje,700 ml,30.99,,
 56994,Albert Michler Rum Jamaica 40 %,Nápoje,700 ml,21.69,,
 31220,Alberto Torresi Prosecco,Nápoje,750 ml,6.09,,
@@ -244,6 +242,7 @@ id,product,category,pack,price,sale_price,sale_until
 26256,Althan Pražská saláma s plesňou,Údeniny a lahôdky,350 g,6.09,,
 8964,Am Espero Coconut & Rum 40%,Nápoje,700 ml,32.99,,
 8928,Am Espero Coffee & Rum 40%,Nápoje,700 ml,32.99,,
+8522,Am Espero Último 42% rum - darčekové balenie,Nápoje,700 ml,62.99,,
 8840,Amaretto La Bella 18%,Nápoje,700 ml,8.49,,
 1772,Ambrosi Burrata,Mliečne a chladené,200 g,4.89,,
 4840,Ambrosi Grana Padano strúhaný syr DOP,Mliečne a chladené,100 g,3.19,,
@@ -259,7 +258,7 @@ id,product,category,pack,price,sale_price,sale_until
 1866,"Amundsen Vodka 37,5%",Nápoje,700 ml,12.49,,
 3674,"Amundsen Vodka 37,5%",Nápoje,1 l,13.99,,
 3552,"Amundsen Vodka 37,5%",Nápoje,500 ml,9.29,,
-3994,Ananás Extra sweet,Ovocie a zelenina,"1,6 kg",4.19,,
+40262,Ananás Premium box,Ovocie a zelenina,"1,6 kg",10.49,,
 45068,Ananás valec,Ovocie a zelenina,500 g,5.99,,
 8064,Andaco Kapusta kvasená biela bez konzervantov,Ovocie a zelenina,"1,2 kg",4.09,,
 7452,Andaco Kapustnica biela,Nápoje,1 l,1.15,,
@@ -290,6 +289,7 @@ id,product,category,pack,price,sale_price,sale_until
 26568,Appel Sleďové filety tomate,Trvanlivé,200 g,3.89,,
 31972,Ar Grüner Veltliner,Nápoje,750 ml,5.39,,
 49030,Arado Tyčinky solené,Trvanlivé,400 g,2.79,,
+8700,Ararat 20 y.o. 40% - darčekové balenie,Nápoje,700 ml,91.99,73.59,2026-12-01
 23462,Ararat 5 y.o. 40%,Nápoje,700 ml,19.99,,
 8684,Ararat Ani 7 y.o. 40%,Nápoje,700 ml,22.59,,
 1550,Ararat Brandy 10 y.o. 40%,Nápoje,700 ml,27.49,25.49,2026-12-01
@@ -339,6 +339,7 @@ id,product,category,pack,price,sale_price,sale_until
 562,Aro Fliačky bezvaječné cestoviny,Trvanlivé,500 g,0.59,,
 10588,Aro Gazda parenica neúdená,Mliečne a chladené,112 g,1.15,,
 10586,Aro Gazda parenica údená,Mliečne a chladené,110 g,1.15,,
+1000010586,Aro Gazda parenica údená,Mliečne a chladené,110 g,1.15,0.65,2026-12-05
 1976,Aro Gnocchi con patate 40%,Trvanlivé,500 g,1.59,,
 2688,Aro Gnocchi spinachi,Údeniny a lahôdky,500 g,1.59,1.19,2026-12-04
 29702,Aro Gouda plátky (48% tuku),Mliečne a chladené,500 g,4.99,,
@@ -387,12 +388,12 @@ id,product,category,pack,price,sale_price,sale_until
 17124,Aro Mascarpone,Mliečne a chladené,500 g,4.39,,
 19826,Aro Mascarpone,Mliečne a chladené,2 kg,20.99,,
 39102,Aro Maslo 82 %,Mliečne a chladené,250 g,1.59,,
-17902,Aro Maslo 82%,Mliečne a chladené,250 g,1.59,,
 10542,Aro Maslo 82%,Mliečne a chladené,100 g,0.9,,
+17902,Aro Maslo 82%,Mliečne a chladené,250 g,1.59,,
 22342,Aro Maslové sušienky ( 2 x 200 g),Trvanlivé,400 g,3.89,,
 19902,Aro Med kvetový,Trvanlivé,500 g,4.29,,
 50258,"Aro Mlieko UHT 1,5 %",Mliečne a chladené,1 l,0.69,,
-13910,Aro Morská šťuka filety,Mrazené,900 g,8.99,,
+13910,Aro Morská šťuka filety,Mrazené,800 g,7.99,,
 10538,Aro Mozzarella,Mliečne a chladené,100 g,0.79,,
 5072,Aro Mozzarella Mini,Mliečne a chladené,150 g,1.25,,
 16406,Aro Múka hladká,Trvanlivé,1 kg,0.53,,
@@ -401,12 +402,12 @@ id,product,category,pack,price,sale_price,sale_until
 31164,Aro Nátierka s ovčím syrom,Mliečne a chladené,125 g,1.29,,
 10402,Aro Niťovky bezvaječné cestoviny,Trvanlivé,500 g,0.59,,
 26232,Aro Nitran saláma,Údeniny a lahôdky,600 g,5.69,,
-26234,Aro Nitran saláma plátky,Údeniny a lahôdky,490 g,5.63,,
+26234,Aro Nitran saláma plátky,Údeniny a lahôdky,480 g,5.52,,
 16656,Aro Ocot kvasný liehový 8%,Trvanlivé,1 l,0.55,,
 1828,Aro Olivový olej z výliskov,Trvanlivé,1 l,6.29,,
 9886,Aro Olivy zelené celé bez kôstky,Trvanlivé,935 g,4.49,,
 9884,Aro Olivy zelené krájané,Trvanlivé,935 g,4.49,,
-13984,Aro Oravská slanina,Údeniny a lahôdky,420 g,3.9,,
+13984,Aro Oravská slanina,Údeniny a lahôdky,470 g,4.37,,
 4204,Aro Paprika červená rezy,Trvanlivé,340 g,1.19,,
 22038,Aro Paprika červená rezy,Trvanlivé,640 g,2.19,,
 26238,Aro Paprikáš,Údeniny a lahôdky,700 g,6.64,,
@@ -492,7 +493,6 @@ id,product,category,pack,price,sale_price,sale_until
 38156,Aro Zmrzlina jahoda,Mrazené,"2,5 l",7.49,,
 38154,Aro Zmrzlina kakao,Mrazené,"2,5 l",7.49,,
 38152,Aro Zmrzlina vanilka,Mrazené,"2,5 l",7.49,,
-55314,Arthur Metz Metz Crémant,Nápoje,750 ml,24.99,,
 31974,Arthur Metz Pinot Gris,Nápoje,750 ml,10.49,,
 21748,Asia Gold Thajská omáčka hot chili,Trvanlivé,700 ml,4.19,,
 12716,Asia Gold Thajská omáčka sweet chili,Trvanlivé,700 ml,4.19,,
@@ -559,8 +559,7 @@ id,product,category,pack,price,sale_price,sale_until
 18716,Baker Street Závin kváskový s makovou náplňou balený (náplň 60%),Pekáreň a cukráreň,400 g,4.39,,
 18720,Baker Street Závin kváskový s orechovou náplňou balený (náplň 60%),Pekáreň a cukráreň,400 g,4.39,,
 37876,Bakery Chlieb tmavý pšenično-ražný balený krájaný,Pekáreň a cukráreň,450 g,1.25,,
-49988,Baklažán,Ovocie a zelenina,320 g,0.86,,
-29348,"Baklažán, balený",Ovocie a zelenina,470 g,1.78,,
+29348,"Baklažán, balený",Ovocie a zelenina,460 g,1.74,,
 50226,Balconi Panettone Pistachio,Pekáreň a cukráreň,500 g,8.99,,
 50224,Balconi Panettone Tiramisu,Pekáreň a cukráreň,500 g,8.99,,
 11960,Baldovska Minerálna voda citrón,Nápoje,"1,5 l",1.45,,
@@ -581,7 +580,6 @@ id,product,category,pack,price,sale_price,sale_until
 50684,Balila Kukuričné vankúšiky citrón,Trvanlivé,70 g,0.59,,
 50690,Balila Kukuričné vankúšiky kakao,Trvanlivé,70 g,0.59,,
 50696,Balila Kukuričné vankúšiky škorica,Trvanlivé,70 g,0.59,,
-50820,Ballantine's Cola,Nápoje,330 ml,3.39,,
 1790,Ballantine's Finest whisky 40%,Nápoje,1 l,19.49,,
 8982,Ballantine's Finest Whisky 40%,Nápoje,700 ml,15.49,,
 47370,Ballantine's Sweet Blend 30%,Nápoje,700 ml,15.99,,
@@ -604,10 +602,11 @@ id,product,category,pack,price,sale_price,sale_until
 21118,Bamboo Tree Ryžové rezance,Trvanlivé,400 g,2.99,,
 21122,Bamboo Tree Ryžové rezance 5 mm,Trvanlivé,400 g,2.99,,
 21124,Bamboo Tree Ryžové vermicelli,Trvanlivé,400 g,2.99,,
-37336,Banán,Ovocie a zelenina,180 g,0.3,0.21,2026-12-01
+37336,Banán,Ovocie a zelenina,170 g,0.29,0.2,2026-12-01
 39038,Baranie mäso,Mrazené,"1,9 kg",37.98,,
 8544,"Barcelo Grand Anejo 37,5%",Nápoje,700 ml,27.99,20.09,2026-12-01
 8546,Barcelo Imperial 38%,Nápoje,700 ml,35.99,31.39,2026-12-01
+8814,Barcelo Imperial Onyx 38%,Nápoje,700 ml,43.99,,
 33944,Barebell Banana Dream proteínová tyčinka,Zdravie a životný štýl,55 g,2.89,,
 33946,Barebell Coco Choco Soft proteínová tyčinka,Zdravie a životný štýl,55 g,2.89,,
 13164,Barebells Proteínová tyčinka Caramel & cashew,Zdravie a životný štýl,55 g,2.89,,
@@ -629,7 +628,7 @@ id,product,category,pack,price,sale_price,sale_until
 31296,Barilla Spaghetti Senza Glutine bezlepkové cestoviny,Trvanlivé,400 g,4.59,3.49,2026-12-04
 3650,Barilla Spaghettini N° 3 cestoviny,Trvanlivé,500 g,2.1,,
 32668,"Baron Čingov saláma,plátky",Údeniny a lahôdky,100 g,1.69,,
-13994,Baron Domáca gazdovská slanina (97% mäso),Údeniny a lahôdky,480 g,4.75,,
+13994,Baron Domáca gazdovská slanina (97% mäso),Údeniny a lahôdky,430 g,4.25,,
 7150,Baron Klobása,Údeniny a lahôdky,300 g,3.99,,
 29726,Baron Klobása na pizzu plátky,Údeniny a lahôdky,500 g,6.5,,
 26484,"Baron Kuracia šunka špeciál, plátky (82% mäsa)",Údeniny a lahôdky,500 g,6.09,,
@@ -637,7 +636,7 @@ id,product,category,pack,price,sale_price,sale_until
 32368,Baron MATELKOVÉ PÁRKY,Údeniny a lahôdky,250 g,4.29,,
 7362,Baron Moravské mäso formované plátky,Údeniny a lahôdky,300 g,4.99,,
 7220,Baron Nitran saláma plátky,Údeniny a lahôdky,100 g,1.65,,
-13992,Baron Paprikový lalok (85% mäso),Údeniny a lahôdky,560 g,5.59,,
+13992,Baron Paprikový lalok (85% mäso),Údeniny a lahôdky,500 g,5,,
 44720,Baron Spišské párky,Údeniny a lahôdky,500 g,6.39,,
 7234,Baron Spišské párky (80% mäsa),Údeniny a lahôdky,420 g,6.49,,
 32570,Baron Špekačky ako kedysi (80% mäsa),Údeniny a lahôdky,350 g,3.29,,
@@ -649,8 +648,8 @@ id,product,category,pack,price,sale_price,sale_until
 33734,Bauli Panettone Mini Uvetta,Pekáreň a cukráreň,90 g,2.49,1.99,2026-12-04
 33472,Bauli Panettone Scaglie Cioccolato,Pekáreň a cukráreň,90 g,2.69,2.09,2026-12-04
 27604,Bayernland Mozzarella Minis,Mliečne a chladené,100 g,2.99,,
-23656,Bažant celý,Mrazené,500 g,6,,
-17630,Bažantie stehná s kosťou,Mrazené,"1,33 kg",12.22,,
+23656,Bažant celý,Mrazené,500 g,5.99,,
+17630,Bažantie stehná s kosťou,Mrazené,"1,45 kg",13.33,,
 19870,Beach Flower Baby hrušky kompot,Trvanlivé,425 g,3.29,,
 48984,Beach Flower Figy,Trvanlivé,415 g,3.39,,
 35182,Beach Flower Lychee/Liči,Trvanlivé,570 g,3.79,,
@@ -667,6 +666,7 @@ id,product,category,pack,price,sale_price,sale_until
 17180,Bebe BeBe Dobré ráno müsli s ovocím sušienky s 5 celozrnnými cereáliami balenie,Trvanlivé,50 g,0.72,,
 17174,Bebe BeBe Dobré ráno orieškové s medom sušienky s 5 celozrnnými cereáliami balenie,Trvanlivé,50 g,0.72,,
 17204,Bebe Dobré ráno 4 cereálie a mlieko,Trvanlivé,50 g,0.72,,
+1696,Beefeater 24 gin 45%,Nápoje,700 ml,29.99,,
 26816,Beefeater Alcohol FREE 0%,Nápoje,700 ml,22.99,,
 2020,"Beefeater Blood Orange gin 37,5%",Nápoje,700 ml,16.99,,
 9256,"Beefeater Blood Orange Gin 37,5%",Nápoje,1 l,20.99,,
@@ -690,9 +690,7 @@ id,product,category,pack,price,sale_price,sale_until
 3306,Becherovka Originálne (38%),Nápoje,1 l,15.99,,
 35708,"Becherovka Vodka 37,5%",Nápoje,700 ml,10.49,,
 52854,"Becherovka Vodka Soda Cactus 4,5 %, vratná plechovka",Nápoje,500 ml,3.19,,
-52852,"Becherovka Vodka Soda Orange 4,5 %, vratná plechovka",Nápoje,500 ml,3.19,,
 26800,Belizean Blue Rum 40%,Nápoje,700 ml,49.99,,
-42728,Bella Glamour Nealkoholické šumivé víno,Nápoje,750 ml,10.99,,
 47374,Beluga Noble vodka 40%,Nápoje,1 l,55.99,,
 47984,Beluga Vodka 40%,Nápoje,700 ml,38.99,,
 47376,Belvedere Organic vodka 40%,Nápoje,700 ml,56.99,,
@@ -734,6 +732,7 @@ id,product,category,pack,price,sale_price,sale_until
 52800,Berlinki Párky klasik (71% mäsa),Údeniny a lahôdky,250 g,1.79,,
 15114,Beronia Grand Reserva,Nápoje,750 ml,23.99,,
 15118,Beronia Reserva,Nápoje,750 ml,14.99,,
+15116,Beronia Rioja Crianca,Nápoje,750 ml,9.89,,
 39524,Berreta Prosciutto Crudo plátky,Údeniny a lahôdky,500 g,16.49,,
 33360,Bersi Mega krekry solené,Trvanlivé,130 g,1.89,,
 33362,Bersi Snack syrové gule,Trvanlivé,120 g,1.15,,
@@ -883,9 +882,11 @@ id,product,category,pack,price,sale_price,sale_until
 17392,Bohušovická mlékárna Skyr natur,Mliečne a chladené,130 g,0.89,,
 17400,"Bohušovická mlékárna Skyr višňa čierna ríbezľa vysokoproteínový jogurt 0,1 % tuku",Mliečne a chladené,130 g,0.89,,
 39408,"Bollo Mandarínky Oronules, box",Ovocie a zelenina,1 kg,4.19,,
+39406,"Bollo Pomaranče Navelina, box",Ovocie a zelenina,4 kg,14.49,,
 26810,"Bombardino La Bomba 14,8% vaječný likér",Nápoje,500 ml,14.99,,
 3568,Bombay Sapphire gin 40%,Nápoje,1 l,32.99,,
 9296,Bombay Sapphire Gin 40%,Nápoje,700 ml,32.99,,
+9118,Bombay Sapphire Sunset 43%,Nápoje,700 ml,28.99,,
 20022,Bombus Arašidové maslo 100%,Zdravie a životný štýl,300 g,5.39,,
 20014,Bombus Arašidové maslo s kakaom a kakaovými bôbmi,Trvanlivé,300 g,5.49,,
 20026,Bombus Arašidové maslo slaný karamel,Trvanlivé,300 g,5.79,,
@@ -902,7 +903,6 @@ id,product,category,pack,price,sale_price,sale_until
 21960,Bombus RAW tyčinka kokos a kakao,Trvanlivé,50 g,1.99,,
 21930,Bombus RAW tyčinka maracuja a kokos,Trvanlivé,50 g,1.99,,
 21928,Bombus RAW tyčinka slaný karamel a arašidy,Trvanlivé,50 g,1.99,,
-16048,Bon Pari Citrus Mix cukríky,Trvanlivé,90 g,1.39,,
 16052,Bon Pari Originál cukríky,Trvanlivé,90 g,1.39,,
 36720,Bon Voyage Cabernet Sauvignon nealko,Nápoje,750 ml,7.99,,
 36722,Bon Voyage Chardonnay nealko,Nápoje,750 ml,7.99,,
@@ -1033,7 +1033,6 @@ id,product,category,pack,price,sale_price,sale_until
 41062,Bonvin Frankovka modrá,Nápoje,1 l,3.49,,
 41056,Bonvin Ryzling vlašský,Nápoje,1 l,3.49,,
 41058,Bonvin Veltlínske zelené,Nápoje,1 l,3.49,,
-46358,Borec Borovička 35% grep,Nápoje,700 ml,12.49,,
 50946,"Borec Grepovička 4,9% miešaný nápoj",Nápoje,250 ml,3.09,,
 56968,"Borec London Dry Gin 37,5 %",Nápoje,700 ml,15.19,,
 24844,"Borec London Dry gin 37,5%",Nápoje,700 ml,12.49,,
@@ -1053,6 +1052,7 @@ id,product,category,pack,price,sale_price,sale_until
 48432,Božkov Republica Espresso 30%,Nápoje,700 ml,18.99,,
 48430,Božkov Republica Exclusive 35%,Nápoje,700 ml,18.99,,
 43898,Božkov Republica Exclusive 35%,Nápoje,500 ml,11.99,,
+8632,Božkov Republica Exclusive 38% - darčekové balenie,Nápoje,700 ml,22.99,,
 48428,Božkov Republica Honey 30%,Nápoje,700 ml,18.99,,
 43896,Božkov Republica Solera 38%,Nápoje,500 ml,11.99,,
 24914,Božkov Republica Solera 38%,Nápoje,700 ml,18.99,15.69,2026-12-01
@@ -1060,7 +1060,7 @@ id,product,category,pack,price,sale_price,sale_until
 3734,Božkov Vaječný likér 15%,Nápoje,500 ml,6.49,,
 49682,Bravčová krkovička bez kosti Iberico,Mrazené,"1,5 kg",37.49,,
 29556,Bravčové líčka Iberico,Mrazené,1 kg,24.99,,
-35508,Bravčové líčka sous-vide,Mäso a ryby,1 kg,15.99,,
+35508,Bravčové líčka sous-vide,Mäso a ryby,650 g,10.39,,
 55596,Bravčový Cordon Bleu so šunkou a syrom Gouda,Údeniny a lahôdky,400 g,8.59,,
 5174,Bresse Blue Le Veritable,Mliečne a chladené,140 g,5.19,,
 17998,Brick Minimuffiny citrónové,Pekáreň a cukráreň,180 g,1.95,,
@@ -1086,9 +1086,10 @@ id,product,category,pack,price,sale_price,sale_until
 39106,BRIX Mango lyofilizované,Trvanlivé,95 g,10.99,,
 9744,Brix Marhuľa lyofilizovaná,Trvanlivé,85 g,11.99,,
 9770,Brix Mrazom sušená malina,Trvanlivé,85 g,11.99,,
-41940,Brokolica,Ovocie a zelenina,500 g,1.99,1.49,2026-12-01
+22988,Brokolica,Ovocie a zelenina,500 g,1.99,1.49,2026-12-01
 7882,Brokolica stonková,Ovocie a zelenina,200 g,4.09,,
 1910,Brugal 1888 Gran Reserva Rum (40%),Nápoje,700 ml,46.99,,
+56996,Budík Kdoulovice 42 %,Nápoje,700 ml,22.79,,
 47342,Budiš Boost černica – mäta vratná PET fľaša,Nápoje,750 ml,1.65,,
 12006,Budiš Minerálna voda ananás,Nápoje,"1,5 l",1.55,,
 12244,Budiš Minerálna voda baza- limetka,Nápoje,500 ml,0.74,,
@@ -1127,14 +1128,17 @@ id,product,category,pack,price,sale_price,sale_until
 11020,"Budvar Pivo tmavé, sklo",Nápoje,500 ml,1.15,,
 50966,Budvar Reserve,Nápoje,330 ml,1.69,,
 32462,Budvar Tmavý 12°,Nápoje,500 ml,1.59,,
+9160,Bulleit Bourbon 45%,Nápoje,700 ml,38.99,,
 8618,Bumbu Cream 15%,Nápoje,700 ml,31.99,,
 38806,"Bumbu Original 40% + poháre 2ks, darčekové balenie",Nápoje,700 ml,52.99,,
 47676,Bumbu Original 40% tuba,Nápoje,700 ml,43.99,,
 8620,Bumbu XO Rum 40%,Nápoje,700 ml,49.99,,
 30186,Bunbi Ryžové rezance tenké,Trvanlivé,200 g,2.59,,
 9168,Bushmills Irish Whisky 40%,Nápoje,700 ml,24.99,,
+8800,Bvd Hruškovica destilát 45%,Nápoje,500 ml,41.99,,
 28888,Ca' Ernesto Cabernet Sauvignon,Nápoje,750 ml,7.39,,
 28892,Ca' Ernesto Prosecco,Nápoje,750 ml,11.49,,
+52826,Ca’ Val Prosecco Millesimato Brut,Nápoje,750 ml,11.99,,
 42028,Cafe Peppino Milano káva zrnková,Nápoje,1 kg,19.99,,
 42012,Cafe Peppino Roma káva zrnková,Nápoje,1 kg,19.99,,
 42014,Cafe Peppino Venezia káva zrnková,Nápoje,1 kg,19.99,,
@@ -1254,11 +1258,11 @@ id,product,category,pack,price,sale_price,sale_until
 18846,Carte d'Or Peanut & Banana Flavour,Mrazené,825 ml,8.49,,
 31388,Carte d'Or Pistachio Delight,Mrazené,825 ml,8.49,,
 18812,Carte d'Or Sachertorte,Mrazené,825 ml,8.49,,
-1000018812,Carte d'Or Sachertorte,Mrazené,825 ml,7.64,,
+1000018812,Carte d'Or Sachertorte,Mrazené,825 ml,6.56,,
 18822,Carte d'Or Strawberry & Meringues,Mrazené,825 ml,8.49,,
-1000018822,Carte d'Or Strawberry & Meringues,Mrazené,825 ml,8.49,7.64,2026-12-12
+1000018822,Carte d'Or Strawberry & Meringues,Mrazené,825 ml,8.49,6.56,2026-12-12
 18816,Carte d'Or Tiramisu,Mrazené,825 ml,8.49,6.99,2026-12-04
-1000018816,Carte d'Or Tiramisu,Mrazené,825 ml,6.29,,
+1000018816,Carte d'Or Tiramisu,Mrazené,825 ml,5.17,,
 48726,Carte d'Or Trio Creamy,Mrazené,1 l,8.69,,
 48724,Carte d'Or Trio Fresh,Mrazené,1 l,8.69,,
 18854,Carte d'Or Vanilla,Mrazené,1 l,8.49,,
@@ -1266,7 +1270,6 @@ id,product,category,pack,price,sale_price,sale_until
 10184,Casa Defra Prosecco DOC,Nápoje,750 ml,9.89,7.89,2026-12-01
 36840,Casa Charlize Pinot Grigio IGT,Nápoje,750 ml,6.79,,
 35544,Casa Charlize Primitivo,Nápoje,750 ml,6.79,,
-42184,Casa Rojo La Gabacha Sauvignon Blanc,Nápoje,750 ml,15.49,12.79,2026-12-01
 5502,Cascina Verdesole Girasoli con Mozzarella e Pomodoro,Údeniny a lahôdky,250 g,2.99,2.29,2026-12-04
 5488,Cascina Verdesole Margherite con Ricotta e Spinaci,Údeniny a lahôdky,250 g,2.99,2.29,2026-12-04
 5490,Cascina Verdesole Perle con Prosciutto Crudo,Údeniny a lahôdky,250 g,2.99,2.29,2026-12-04
@@ -1310,10 +1313,10 @@ id,product,category,pack,price,sale_price,sale_until
 31530,Casino Terina s hríbikmi,Trvanlivé,180 g,2.39,,
 31678,Casino Tuniak vo vlastnej šťave,Trvanlivé,200 g,2.59,,
 31400,"Casino Zelený čaj, 25 vrecúšok",Nápoje,40 g,1.39,,
-31270,CASSOVIA Zlatá Borovička,Nápoje,"1,5 l",48.99,,
 43622,Castellino Bianco,Nápoje,1 l,4.19,3.29,2026-12-04
 38014,Caula Chorizo,Údeniny a lahôdky,"1,8 kg",31.48,,
 47186,Celá kačica s drobmi,Mrazené,"2,2 kg",14.99,,
+50488,Celebrations Bonboniéra mix,Trvanlivé,550 g,19.49,,
 50486,Celebrations Darčeková fľaša,Trvanlivé,269 g,16.99,,
 55392,Celebrations zmes mini tyčiniek,Trvanlivé,173 g,5.89,,
 30112,Celihope Oblátky kokosové máčané,Trvanlivé,34 g,0.75,,
@@ -1355,7 +1358,7 @@ id,product,category,pack,price,sale_price,sale_until
 41944,"Cibuľka lahôdková, zväzok",Ovocie a zelenina,200 g,0.89,0.59,2026-12-01
 15014,Cielo Pinot Grigio IGT,Nápoje,187 ml,2.89,,
 37044,Cimbaľák Bravčová tlačenka,Údeniny a lahôdky,350 g,3.49,,
-48386,Cimbaľák Dargovská klobása,Údeniny a lahôdky,"1,25 kg",11.24,,
+48386,Cimbaľák Dargovská klobása,Údeniny a lahôdky,"1,05 kg",9.44,,
 39520,Cimbaľák Lúpežnícka saláma,Údeniny a lahôdky,620 g,4.59,,
 38012,Cimbaľák Tornádo saláma,Údeniny a lahôdky,"1,5 kg",20.24,,
 37046,Cimbaľák Zemplínske jaternice,Údeniny a lahôdky,"1,15 kg",8.04,,
@@ -1370,9 +1373,9 @@ id,product,category,pack,price,sale_price,sale_until
 42512,Cirio Pasírované paradajky,Trvanlivé,200 g,2.49,1.89,2026-12-04
 54986,"Citadelle gin 0,0%",Nápoje,700 ml,20.99,,
 45548,"Citadelle Rouge 41,7%",Nápoje,700 ml,31.99,,
-37328,Citrón Primofiori,Ovocie a zelenina,150 g,0.45,,
+37328,Citrón Primofiori,Ovocie a zelenina,170 g,0.51,,
 27522,Citronová tráva,Ovocie a zelenina,50 g,1.99,,
-20892,Citróny Verna,Ovocie a zelenina,500 g,1.75,1.19,2026-12-01
+42112,"Citróny, sieť",Ovocie a zelenina,500 g,1.75,1.19,2026-12-01
 28450,CLAN CAMPBELL 40%,Nápoje,700 ml,15.49,,
 28290,Clausthaler Nealkoholické pivo nefiltrované 330 ml,Nápoje,330 ml,1.45,,
 17056,Coca-Cola 2l,Nápoje,2 l,3.09,,
@@ -1381,13 +1384,13 @@ id,product,category,pack,price,sale_price,sale_until
 57056,Coca-Cola Creamy Vanilla,Nápoje,330 ml,0.98,,
 56982,Coca-Cola Creamy Vanilla,Nápoje,"1,5 l",2.39,,
 56984,Coca-Cola Creamy Vanilla Zero,Nápoje,"1,5 l",2.39,,
-32466,Coca-Cola Cherry,Nápoje,"1,5 l",2.59,,
 32464,Coca-Cola Cherry,Nápoje,500 ml,1.49,,
+32466,Coca-Cola Cherry,Nápoje,"1,5 l",2.59,,
 57326,Coca-Cola Cherry sýtený nápoj,Nápoje,330 ml,0.98,,
 24142,Coca-Cola Sýtený nápoj,Nápoje,"1,5 l",2.59,,
 24140,Coca-Cola Sýtený nápoj,Nápoje,1 l,1.79,,
 47686,Coca-Cola sýtený nápoj limetka,Nápoje,"1,5 l",2.59,,
-1000047686,Coca-Cola sýtený nápoj limetka,Nápoje,"1,5 l",2.59,2.33,2026-12-08
+1000047686,Coca-Cola sýtený nápoj limetka,Nápoje,"1,5 l",2.59,0.71,2026-12-08
 11324,Coca-Cola Zero,Nápoje,2 l,3.09,,
 11234,"Coca-Cola Zero 1,5 l",Nápoje,"1,5 l",2.59,,
 11054,Coca-Cola Zero 330 ml,Nápoje,330 ml,1.05,,
@@ -1410,7 +1413,6 @@ id,product,category,pack,price,sale_price,sale_until
 40020,COFFEEIN Espresso Italy,Nápoje,200 g,11.49,,
 40018,COFFEEIN Espresso Italy,Nápoje,1 kg,36.99,,
 14164,Cointreau Oranžový likér 40%,Nápoje,700 ml,28.99,,
-34308,Compagnie Vinicole Edmond de Rothschild Chateau des Laurets,Nápoje,75 ml,24.99,,
 24902,Companero Elixir Orange 40%,Nápoje,700 ml,39.99,,
 24910,Companero Extra Aňejo 54%,Nápoje,700 ml,38.99,,
 51522,"Cool+ Iso 0,0% izotonický nealkoholický radler passion fruit",Nápoje,500 ml,1.35,,
@@ -1418,7 +1420,7 @@ id,product,category,pack,price,sale_price,sale_until
 31392,Copa Café zmrzlina,Mrazené,150 ml,1.15,,
 14266,"Corgoň 10° pivo, 6x550ml, plech",Nápoje,3 l,5.19,,
 15888,"Corgoň 10° pivo, pet",Nápoje,"1,5 l",1.95,,
-1000015888,"Corgoň 10° pivo, pet",Nápoje,"1,5 l",1.95,1.75,2026-12-16
+1000015888,"Corgoň 10° pivo, pet",Nápoje,"1,5 l",1.95,1.39,2026-12-16
 14268,"Corgoň 12° pivo, 6x550ml, plech",Nápoje,500 ml,5.99,,
 15862,"Corgoň Pivo 10%, sklo",Nápoje,500 ml,0.61,,
 1000015850,"Corgoň Pivo 12%, sklo",Nápoje,500 ml,0.81,0.72,2026-12-12
@@ -1462,6 +1464,7 @@ id,product,category,pack,price,sale_price,sale_until
 54042,Cortelazzi Mäsové guľky s hráškom,Mrazené,200 g,10.99,,
 54040,Cortelazzi Mäsové ragú,Mrazené,500 g,15.99,12.99,2026-12-04
 54004,Cortelazzi Mortadella Primula jemná bravčová saláma,Údeniny a lahôdky,500 g,9.69,,
+1000053984,Cortelazzi Nonno Nanni Burrata,Mliečne a chladené,125 g,2.99,1.64,2026-12-04
 53984,Cortelazzi Nonno Nanni Burrata,Mliečne a chladené,125 g,2.99,,
 53850,Cortelazzi Nonno Nanni Mascarpone,Mliečne a chladené,250 g,3.69,2.99,2026-12-04
 53986,Cortelazzi Nonno Nanni Mozzarella,Mliečne a chladené,125 g,2.99,,
@@ -1479,7 +1482,6 @@ id,product,category,pack,price,sale_price,sale_until
 44560,"Cortelazzi Tortelloni so žihľavou, orechmi a mascarpone – Bennati",Trvanlivé,250 g,7.69,5.99,2026-12-04
 5276,Coulommiers Mon Pere syr s bielou plesňou,Mliečne a chladené,320 g,6.79,,
 5288,Coulommiers Val de saone syr s plesňou,Mliečne a chladené,340 g,6.79,,
-50418,Courvoisier VS 40%,Nápoje,700 ml,33.99,,
 41016,Croco Krekry sezam a mak,Trvanlivé,100 g,0.84,,
 41014,Croco Mini tyčinky slané,Trvanlivé,250 g,1.39,,
 33842,Croco Mix krekry a praclíky,Trvanlivé,250 g,1.39,,
@@ -1490,7 +1492,7 @@ id,product,category,pack,price,sale_price,sale_until
 32602,Csabai Suchá klobása,Údeniny a lahôdky,80 g,1.79,,
 9096,Cseresznye St. Nicolaus Cseresznye 40%,Nápoje,500 ml,6.79,,
 7884,Cuketa baby,Ovocie a zelenina,200 g,5.99,,
-26752,Cukety balené,Ovocie a zelenina,970 g,2.51,,
+26752,Cukety balené,Ovocie a zelenina,"1,11 kg",2.87,,
 33064,CukFresh Dobošový rez,Pekáreň a cukráreň,300 g,4.99,,
 33066,CukFresh Lístkové trubičky,Pekáreň a cukráreň,200 g,5.49,,
 33068,CukFresh Medový krémeš,Pekáreň a cukráreň,220 g,3.89,,
@@ -1519,13 +1521,12 @@ id,product,category,pack,price,sale_price,sale_until
 34418,Čestr Perigordská omáčka,Údeniny a lahôdky,,13.99,,
 28240,Čokoládové buchty,Údeniny a lahôdky,360 g,3.19,,
 5640,Čučoriedkové knedle,Mrazené,1 kg,6.89,,
-27768,"Čučoriedky kanadské, vanička",Ovocie a zelenina,125 g,2.99,,
+40258,"Čučoriedky kanadské, vanička",Ovocie a zelenina,125 g,2.99,,
+15488,D&K BIO Sauvignon,Nápoje,750 ml,16.99,,
 41732,Dafo Cibuľa smažená,Trvanlivé,500 g,4.39,,
 50612,Dairly Cottage cheese,Mliečne a chladené,200 g,1.59,,
 11000,Dairy4Fun Kids World dezert s prekvapením Tlapková patrola,Mliečne a chladené,70 g,1.39,,
 13614,Dalla Costa Spaghetti al Nero di Seppia,Trvanlivé,500 g,6.19,,
-13080,Damla Kyslé cukríky,Trvanlivé,1 kg,9.59,,
-13078,Damla New2 tropická,Trvanlivé,1 kg,8.29,,
 26884,Dan Cake Čajové pečivo v dóze,Pekáreň a cukráreň,400 g,7.19,,
 5240,Danette Čokoládový puding 4×125 g,Mliečne a chladené,500 g,3.99,,
 5238,Danette Vanilkový puding 4×125 g,Mliečne a chladené,500 g,3.99,,
@@ -1587,7 +1588,7 @@ id,product,category,pack,price,sale_price,sale_until
 48468,Deva Klasik tyčinka,Trvanlivé,27 g,0.45,,
 19714,Deva Klasik tyčinka,Trvanlivé,33 g,0.84,,
 41522,Deva Mliečna čokoláda,Trvanlivé,50 g,1.29,,
-24352,Deva Podkova so štvorlístkom,Trvanlivé,19 g,0.99,,
+56810,Deva Tasinea želé cukríky,Trvanlivé,140 g,1.85,,
 56696,Deva Tyčinka banán,Trvanlivé,30 g,0.42,,
 49558,Deva Tyčinka orange +20% navyše,Trvanlivé,74 g,0.55,,
 47688,Di Angelo Bianco vermut,Nápoje,1 l,2.99,,
@@ -1602,6 +1603,7 @@ id,product,category,pack,price,sale_price,sale_until
 47514,Dibeta Oblátky jahodové bez laktózy,Trvanlivé,60 g,1.25,,
 47524,Dibeta Oblátky s brusnicovou arómou bez laktózy,Trvanlivé,25 g,0.54,,
 47518,Dibeta Piškóty celozrnné,Trvanlivé,120 g,2.69,,
+39198,Dictador 12 y.o. 40% rum,Nápoje,700 ml,45.99,,
 600,Dilmah Čajový zelený jazmín,Nápoje,20 ks,3.89,,
 6198,Dilmah Earl grey gourmet čierny čaj,Nápoje,25 ks,4.39,,
 6196,Dilmah English breakfast gourmet čierny čaj,Nápoje,25 ks,4.39,,
@@ -1727,6 +1729,7 @@ id,product,category,pack,price,sale_price,sale_until
 20562,Dr. Gerard Trubičky arašídové 20ks,Trvanlivé,144 g,1.75,,
 26382,Dr. Gerard Trubičky čokoládové 20ks,Trvanlivé,144 g,1.75,,
 26380,Dr. Gerard Trubičky kokosové 20ks,Trvanlivé,144 g,1.75,,
+4128,Dr. Loosen Riesling suché,Nápoje,750 ml,12.49,,
 4516,Dr. Oetker BB puding kakaový,Trvanlivé,250 g,2.49,1.89,2026-12-01
 24118,Dr. Oetker BISTRO Baguette Pepperoni,Mrazené,250 g,2.59,,
 24120,Dr. Oetker Bistro Baguette Speciale,Mrazené,250 g,2.59,,
@@ -1954,11 +1957,11 @@ id,product,category,pack,price,sale_price,sale_until
 4810,El Pastor Kozí syr plátky,Mliečne a chladené,70 g,3.19,,
 5178,El Pastor Manchego D.O.P Semicurado syr z ovčieho mlieka,Mliečne a chladené,150 g,6.29,,
 4822,El Pastor Ovčí syr plátky,Mliečne a chladené,70 g,3.19,,
-14094,Elesko Daniel guláš,Mrazené,"1,31 kg",23.57,,
+14094,Elesko Daniel guláš,Mrazené,"1,5 kg",26.99,,
 14124,Elesko Daniel karé bez kosti,Mrazené,"1,5 kg",58.49,,
 35804,Elesko Daniel lopatka bez kosti,Mrazené,"1,5 kg",32.99,,
 14092,Elesko Daniel močing bez kosti,Mrazené,"1,5 kg",29.99,,
-13846,Elesko Daniel stehno bez kosti,Mrazené,"1,5 kg",29.99,,
+13846,Elesko Daniel stehno bez kosti,Mrazené,880 g,17.59,,
 13822,Elesko Daniel sviečková,Mrazené,500 g,22,,
 6896,Elesko Danielia klobása pikantná,Údeniny a lahôdky,160 g,3.99,,
 17638,Elesko Diviak - chrbát bez kosti,Mrazené,1 kg,26.99,,
@@ -2040,7 +2043,6 @@ id,product,category,pack,price,sale_price,sale_until
 11566,Ensa Mandle v horkej čokoláde,Trvanlivé,80 g,2.15,,
 11568,Ensa Mandle v mliečnej čokoláde a škorici,Trvanlivé,80 g,2.15,,
 42572,Ensa Tekvicové semienka nelúpané pražené solené,Trvanlivé,750 g,8.49,,
-36734,Entrecote Merlot Cabernet Sauvignon,Nápoje,750 ml,10.99,,
 5432,EntreMont Comté AOP francúzsky tvrdý zrejúci syr 4 mesiace,Mliečne a chladené,200 g,7.49,,
 2320,EntreMont Entremont Gruyére France,Mliečne a chladené,200 g,7.59,,
 2392,EntreMont Raclette plátky na zapekanie prírodný syr,Mliečne a chladené,400 g,11.99,,
@@ -2091,9 +2093,8 @@ id,product,category,pack,price,sale_price,sale_until
 2190,F.W. Tandoori Ryžový papier,Trvanlivé,300 g,4.79,,
 28178,Fala Sušené droždie,Trvanlivé,7 g,0.39,,
 8552,Familia Borovička 40%,Nápoje,1 l,12.49,,
-35858,Familia GAS Karpatská horká 23%,Nápoje,1 l,10.49,,
 8550,Familia Gin 40%,Nápoje,1 l,13.99,,
-35714,"Familia Hruška 37,5%",Nápoje,200 ml,3.39,,
+9000,Familia Gin 40%,Nápoje,500 ml,7.39,,
 8508,Familia Lieh De Luxe 80%,Nápoje,1 l,27.99,,
 8510,Familia Tuzemský Run 40%,Nápoje,1 l,12.49,,
 8554,Familia Vodka De luxe 40%,Nápoje,1 l,12.49,,
@@ -2133,7 +2134,7 @@ id,product,category,pack,price,sale_price,sale_until
 13706,Fekolini Pierre Baguette Bageta debrecínska,Údeniny a lahôdky,210 g,4.39,,
 13696,Fekolini Pierre Baguette Bageta kuracie stripsy,Údeniny a lahôdky,240 g,4.39,,
 13670,Fekolini Pierre Baguette Sendvič tuniakový,Údeniny a lahôdky,200 g,4.39,,
-4218,Fenikel,Ovocie a zelenina,540 g,2.8,,
+4218,Fenikel,Ovocie a zelenina,490 g,2.54,,
 43908,Fermato Fermentovaná chilli omáčka,Trvanlivé,200 ml,9.09,,
 43912,Fermato Fermentovaná paradajková zálievka - Bazalka,Trvanlivé,347 ml,8.39,,
 43914,Fermato Fermentovaná paradajková zálievka - Citrón,Trvanlivé,347 ml,8.39,,
@@ -2175,6 +2176,7 @@ id,product,category,pack,price,sale_price,sale_until
 38948,Figaro Mliečna poleva,Trvanlivé,90 g,2.09,,
 19724,"Figaro Mliečna, čokoládová tabuľka mliečna",Trvanlivé,80 g,2.09,,
 39714,"Figaro Na varenie, čokoládová tabuľka horká na varenie",Trvanlivé,90 g,2.09,,
+24764,Figaro Salónky želé banánové,Trvanlivé,450 g,13.49,,
 44016,Figaro Siesta kokosová čokoládová tyčinka,Trvanlivé,45 g,0.86,,
 40718,Figaro Siesta mliečna oblátka,Trvanlivé,45 g,0.86,,
 30082,Figaro Snehulky mentol,Trvanlivé,90 g,1.39,0.99,2026-12-01
@@ -2199,6 +2201,7 @@ id,product,category,pack,price,sale_price,sale_until
 22258,Fine Life Aspikový štvorlístok,Údeniny a lahôdky,140 g,0.94,,
 5136,Fine Life Balkánsky syr,Mliečne a chladené,200 g,1.85,,
 10308,Fine Life Baranie rohy,Trvanlivé,620 g,2.09,,
+31068,Fine Life Bear/Monkey s kakaovou náplňou,Trvanlivé,30 g,0.38,,
 39730,Fine Life Bobkový list,Trvanlivé,5 g,0.35,,
 29724,Fine Life Bratislavské párky (85% mäsa),Údeniny a lahôdky,250 g,2.79,,
 19954,Fine Life Bravčový krém,Trvanlivé,75 g,0.48,,
@@ -2310,7 +2313,7 @@ id,product,category,pack,price,sale_price,sale_until
 43008,Fine Life Kešu jadrá,Trvanlivé,100 g,1.89,,
 35990,Fine Life Kokos strúhaný,Trvanlivé,200 g,1.49,,
 10998,Fine Life Korbáčiky neúdené,Mliečne a chladené,60 g,1.59,,
-1000010998,Fine Life Korbáčiky neúdené,Mliečne a chladené,60 g,1.59,1.43,2026-12-04
+1000010998,Fine Life Korbáčiky neúdené,Mliečne a chladené,60 g,1.59,0.54,2026-12-04
 1742,Fine Life Korbáčiky údené,Mliečne a chladené,60 g,1.59,,
 30130,Fine Life Kornuk čokoláda,Mrazené,64 g,0.82,,
 30132,Fine Life Kornuk vanilka,Mrazené,64 g,0.82,,
@@ -2407,11 +2410,11 @@ id,product,category,pack,price,sale_price,sale_until
 13598,"Fine Life Spaghetti cestoviny, semolinové",Trvanlivé,500 g,0.95,,
 30350,Fine Life Spišské párky,Údeniny a lahôdky,200 g,2.29,,
 44822,Fine Life Starnuk nanuk biela čokoláda,Mrazené,70 ml,1.15,,
-1000044822,Fine Life Starnuk nanuk biela čokoláda,Mrazené,70 ml,1.15,1.03,2026-12-12
+1000044822,Fine Life Starnuk nanuk biela čokoláda,Mrazené,70 ml,1.15,0.85,2026-12-12
 44824,Fine Life Starnuk nanuk cookies,Mrazené,70 ml,1.15,,
 44834,Fine Life Starnuk nanuk horká čokoláda,Mrazené,70 ml,1.15,,
 44826,Fine Life Starnuk nanuk mliečna čokoláda,Mrazené,70 ml,1.15,,
-1000044826,Fine Life Starnuk nanuk mliečna čokoláda,Mrazené,70 ml,1.15,1.03,2026-12-12
+1000044826,Fine Life Starnuk nanuk mliečna čokoláda,Mrazené,70 ml,1.15,0.85,2026-12-12
 44828,Fine Life Starnuk nanuk s mandľami,Mrazené,70 ml,1.15,,
 33368,Fine Life Sušené paradajky,Trvanlivé,650 g,6.49,,
 5650,Fine Life Syr s modrou plesňou,Mliečne a chladené,100 g,1.45,,
@@ -2473,9 +2476,10 @@ id,product,category,pack,price,sale_price,sale_until
 17606,"Fine Life Zemiaky, neskoré, varný typ B",Ovocie a zelenina,"1,5 kg",1.89,1.59,2026-12-01
 48066,Fine Life Zmes na ryby,Trvanlivé,25 g,0.38,,
 22120,Fine Life Želatína plátky,Trvanlivé,10 g,1.15,,
-28578,Finlandia 40% vodka,Nápoje,500 ml,13.99,,
 19796,Finlandia 40% vodka,Nápoje,700 ml,17.99,,
+28578,Finlandia 40% vodka,Nápoje,500 ml,13.99,,
 20348,"Finlandia Coconut 37,5% vodka",Nápoje,700 ml,17.49,,
+25626,"Finlandia Cranberry vodka 37,5%",Nápoje,700 ml,17.49,,
 3388,Finlandia Vodka (40%),Nápoje,1 l,17.99,,
 1010,Fino Fresco Šalát Mesclun nepraný kvetový,Ovocie a zelenina,125 g,2.19,,
 19818,Fish Peas Vegánska nátierka exotic,Mliečne a chladené,125 g,3.19,,
@@ -2625,7 +2629,6 @@ id,product,category,pack,price,sale_price,sale_until
 9106,Frucona Gazdova Malina 38%,Nápoje,500 ml,6.39,,
 9152,Frucona Gazdova Marhuľa 35%,Nápoje,500 ml,6.59,,
 35596,Frucona Gazdovská marhuľovica 43%,Nápoje,700 ml,20.99,,
-35854,Frucona Gazdovská slivovica 52%,Nápoje,1 l,35.99,,
 8598,Frucona Gazdovská Slivovica 52%,Nápoje,700 ml,20.99,,
 36306,Frucona Karpatská horká bylinný likér 30%,Nápoje,1 l,11.49,,
 42744,Frucona KORTE 38%,Nápoje,500 ml,7.39,6.39,2026-12-01
@@ -2633,7 +2636,6 @@ id,product,category,pack,price,sale_price,sale_until
 55876,Frucona Slovenská borovička 38%,Nápoje,500 ml,7.19,,
 36316,Frucona Spišská borovička 38%,Nápoje,700 ml,10.49,,
 36298,Frucona Spišská borovička 38%,Nápoje,1 l,15.49,,
-35598,Frucona Spišská borovička 38%,Nápoje,500 ml,7.69,,
 36300,Frucona Spišská borovička dubové drievko 38%,Nápoje,700 ml,10.49,,
 23712,Frucona TRIUMPH Vodka 38%,Nápoje,700 ml,11.49,,
 35856,Frucona Vodka jemná 38%,Nápoje,500 ml,7.19,,
@@ -2654,6 +2656,7 @@ id,product,category,pack,price,sale_price,sale_until
 15812,Fuzetea Čierny ľadový čaj broskyňa a ibištek,Nápoje,"1,5 l",2.79,,
 15810,Fuzetea Zelený ľadový čaj Citrus,Nápoje,"1,5 l",2.79,,
 15814,Fuzetea Zelený ľadový čaj jahoda a aloe vera,Nápoje,"1,5 l",2.79,,
+1768,G.H.Mumm Cordon Rouge Champagne Brut,Nápoje,750 ml,43.99,,
 5396,Galbani Mascarpone,Mliečne a chladené,250 g,3.69,,
 54886,Galbani Mascarpone,Mliečne a chladené,500 g,6.19,,
 5774,Galbani Mozzarella,Mliečne a chladené,125 g,1.25,,
@@ -2736,6 +2739,7 @@ id,product,category,pack,price,sale_price,sale_until
 36410,Gelato di Natura Tiramisu zmrzlina,Mrazené,"2,5 l",19.99,14.99,2026-12-04
 36412,Gelato di Natura Vanilla zmrzlina,Mrazené,"2,5 l",19.99,,
 11926,Gemerka Botanica Mg a Ca minerálna voda rakytník,Nápoje,"1,5 l",1.45,1.09,2026-12-01
+43460,Gemerka Botanica s príchuťou baza jemne perlivá,Nápoje,"1,5 l",1.45,,
 38628,Gemerka Botanica s príchuťou citrón a mäta jemne perlivá,Nápoje,"1,5 l",1.45,1.09,2026-12-01
 51298,"Gemerka Botanica, baza",Nápoje,"1,5 l",1.45,1.09,2026-12-01
 48100,Gemerka Mg a Ca minerálna voda jemne perlivá,Nápoje,500 ml,0.68,,
@@ -2767,6 +2771,7 @@ id,product,category,pack,price,sale_price,sale_until
 11068,Giana Broskyne plátky,Trvanlivé,425 g,1.89,,
 3502,Giana Broskyne v sladkom náleve,Trvanlivé,410 g,1.85,,
 10606,Giana Červená repa kocky,Trvanlivé,720 g,2.09,,
+42772,Giana Čierne olivy bez kôstky,Trvanlivé,900 g,5.49,,
 42774,Giana Čierne olivy krájané,Trvanlivé,900 g,5.49,,
 2506,Giana Fazuľa biela,Trvanlivé,425 ml,1.29,,
 15874,Giana Fazuľa biela v chilli omáčke,Trvanlivé,425 g,1.29,,
@@ -2832,16 +2837,15 @@ id,product,category,pack,price,sale_price,sale_until
 36928,Giffard Grenadína sirup,Nápoje,1 l,16.49,,
 28300,Giffard kokos sirup,Nápoje,1 l,21.99,,
 28302,Giffard limetka sirup,Nápoje,1 l,18.99,,
+8686,"Gin Gin 43,2%",Nápoje,700 ml,35.99,,
+23508,"Gin Mare 42,7%",Nápoje,700 ml,40.99,,
 38796,"Gin Mare Lucerna 42,7% darčekové balenie",Nápoje,700 ml,53.99,,
 50692,Ginno 100 % zázvorové kocky,Mrazené,440 g,30.99,,
 31272,GLEN BROCH Single Malt Scotch Whisky,Nápoje,700 ml,21.99,,
 8590,Glenfiddich 12 y.o. Whisky 40%,Nápoje,700 ml,42.99,,
 26772,Glenfiddich 18 y.o. 40% darčekové balenie,Nápoje,700 ml,93.99,,
-31274,Glengannon Whisky,Nápoje,700 ml,20.99,,
-37864,GLÜHWEIN Hüttenglut varené víno,Nápoje,1 l,2.99,,
 19370,Goat Farm Kozí a ovčí syr plátky,Mliečne a chladené,100 g,2.79,1.79,2026-12-01
 37298,Goat Farm Kozí syr,Mliečne a chladené,130 g,3.79,,
-36256,Gold of Mauritius Classic Edition 40%,Nápoje,700 ml,48.99,,
 43282,Gold plus Cereálna tyčinka s kokosom,Trvanlivé,40 g,1.15,,
 43286,Gold plus Cereálna tyčinka s lieskovými orieškami,Trvanlivé,40 g,1.15,,
 43284,Gold plus Cereálna tyčinka so sušenými brusnicami,Trvanlivé,40 g,1.15,,
@@ -2860,33 +2864,29 @@ id,product,category,pack,price,sale_price,sale_until
 42576,Goodies Chrumkavá lama pizza snack,Trvanlivé,30 g,1.99,,
 42578,Goodies Ovocná tyčinka jahoda & jablko,Trvanlivé,23 g,1.25,,
 42580,Goodies Ovocná tyčinka mandarínka & jablko,Trvanlivé,23 g,1.25,,
-1000048886,Goodlok x Košík Cold press shot Digest,Nápoje,60 ml,2.99,2.69,2026-11-29
 48886,Goodlok x Košík Cold press shot Digest,Nápoje,60 ml,2.99,,
-1000048890,Goodlok x Košík Cold press shot Glow,Nápoje,60 ml,2.99,2.69,2026-11-29
 48890,Goodlok x Košík Cold press shot Glow,Nápoje,60 ml,2.99,,
-1000048888,Goodlok x Košík Cold press shot Immune,Nápoje,60 ml,2.99,2.69,2026-11-29
 48888,Goodlok x Košík Cold press shot Immune,Nápoje,60 ml,2.99,,
-1000048870,Goodlok x Košík Cold press šťava Celery Hydrate,Nápoje,250 ml,3.79,3.41,2026-11-29
 48870,Goodlok x Košík Cold press šťava Celery Hydrate,Nápoje,250 ml,3.79,,
-1000048868,Goodlok x Košík Cold press šťava Green Reset,Nápoje,250 ml,3.79,3.41,2026-11-29
 48868,Goodlok x Košík Cold press šťava Green Reset,Nápoje,250 ml,3.79,,
-1000048866,Goodlok x Košík Cold press šťava Root Balance,Nápoje,250 ml,3.79,3.41,2026-11-29
 48866,Goodlok x Košík Cold press šťava Root Balance,Nápoje,250 ml,3.79,,
 48880,Goodlok x Košík Kolagénový kefír Cacao Velvet,Mliečne a chladené,250 g,3.29,,
-1000048880,Goodlok x Košík Kolagénový kefír Cacao Velvet,Mliečne a chladené,250 g,3.29,2.96,2026-11-30
+1000048880,Goodlok x Košík Kolagénový kefír Cacao Velvet,Mliečne a chladené,250 g,3.29,1.25,2026-11-30
 48884,Goodlok x Košík Kolagénový kefír Matcha Velve,Mliečne a chladené,250 g,3.29,,
-1000048884,Goodlok x Košík Kolagénový kefír Matcha Velve,Mliečne a chladené,250 g,3.29,2.96,2026-11-30
+1000048884,Goodlok x Košík Kolagénový kefír Matcha Velve,Mliečne a chladené,250 g,3.29,1.25,2026-11-30
 48876,Goodlok x Košík Kombucha Jasmine Haze,Nápoje,250 ml,4.19,,
-1000048876,Goodlok x Košík Kombucha Jasmine Haze,Nápoje,250 ml,4.19,3.77,2026-11-30
+1000048876,Goodlok x Košík Kombucha Jasmine Haze,Nápoje,250 ml,4.19,1.42,2026-11-30
 48874,Goodlok x Košík Kombucha Raw,Nápoje,250 ml,4.19,,
-1000048874,Goodlok x Košík Kombucha Raw,Nápoje,250 ml,4.19,3.77,2026-11-30
+1000048874,Goodlok x Košík Kombucha Raw,Nápoje,250 ml,4.19,1.42,2026-11-30
 48882,Goodlok x Košík Proteínový kefír Banana Velvet,Mliečne a chladené,250 g,3.29,,
-1000048882,Goodlok x Košík Proteínový kefír Banana Velvet,Mliečne a chladené,250 g,3.29,2.96,2026-11-30
+1000048882,Goodlok x Košík Proteínový kefír Banana Velvet,Mliečne a chladené,250 g,3.29,1.25,2026-11-30
 10752,Goral Šproty údené v oleji,Trvanlivé,160 g,1.99,,
 56874,Goral Vodka 40 % + Borovička 40 % + 3 poháre,Nápoje,"1,4 l",37.99,,
 9284,Goral Vodka 40%,Nápoje,700 ml,14.99,,
+8540,Goral Vodka Master 40%,Nápoje,700 ml,17.99,,
 3732,"Gordon's London Dry Gin 37,5%",Nápoje,700 ml,19.49,,
 8910,"Gordon's Premium Pink gin 37,5%",Nápoje,700 ml,19.49,,
+9292,"Gordon's Tropical Passionfruit Gin 37,5%",Nápoje,700 ml,19.49,,
 41610,Goriffee Brazil Caramelo zrnková káva,Nápoje,1 kg,42.99,,
 41604,Goriffee Highlander Espresso zrnková káva,Nápoje,1 kg,42.99,,
 41570,Goriffee Jednoducho Káva zrnková káva,Nápoje,1 kg,36.99,,
@@ -2906,7 +2906,7 @@ id,product,category,pack,price,sale_price,sale_until
 8974,Grant's Triple Wood 40%,Nápoje,700 ml,13.49,,
 8772,Grant's Triple Wood 8 y.o. 40%,Nápoje,700 ml,19.99,,
 23256,GranTerre Parmareggio plátky syra,Mliečne a chladené,150 g,4.69,,
-41342,"Grapefruit červený, 1ks",Ovocie a zelenina,250 g,0.7,,
+41342,"Grapefruit červený, 1ks",Ovocie a zelenina,290 g,0.81,,
 24156,"Grapefruit sladký Sweetie, 2 ks",Ovocie a zelenina,450 g,2.39,,
 27514,Grapefruity červené,Ovocie a zelenina,1 kg,2.79,,
 28894,Green Cape Sauvignon Blanc- Chenin Blanc,Nápoje,750 ml,5.29,,
@@ -2960,10 +2960,11 @@ id,product,category,pack,price,sale_price,sale_until
 57188,Haas Horčica plnotučná,Trvanlivé,200 g,1.29,,
 35420,Haas Steeves javorový sirup,Trvanlivé,1 l,19.49,,
 17498,Haas Vafle vaječné,Pekáreň a cukráreň,125 g,1.99,,
+15190,Habánské Sklepy Chardonnay,Nápoje,750 ml,5.59,,
 15192,Habánské Sklepy Rulanské šedé,Nápoje,750 ml,5.59,,
 15194,Habánské Sklepy Veltlínske zelené,Nápoje,750 ml,5.29,,
 47536,Halls Cukríky Coolwave mentol a eukalyptus,Trvanlivé,34 g,0.89,,
-1000047536,Halls Cukríky Coolwave mentol a eukalyptus,Trvanlivé,34 g,0.89,0.8,2026-12-10
+1000047536,Halls Cukríky Coolwave mentol a eukalyptus,Trvanlivé,34 g,0.89,0.55,2026-12-10
 34834,Hamánek Piškóty bezgluténové,Trvanlivé,120 g,1.35,,
 48964,Hamé Anjelské toasty,Trvanlivé,120 g,1.19,,
 48962,Hamé Bôčiková nátierka,Trvanlivé,160 g,1.55,,
@@ -2985,8 +2986,8 @@ id,product,category,pack,price,sale_price,sale_until
 11422,Hamé Hrášok s karotkou,Trvanlivé,330 g,2.19,,
 10770,Hamé Husacia nátierka,Trvanlivé,105 g,1.65,,
 51380,Hamé Chilli omáčka extra ostrá,Trvanlivé,430 ml,3.29,,
-20048,Hamé Chilli omáčka ostrá,Trvanlivé,235 g,2.89,,
 51394,Hamé Chilli omáčka ostrá,Trvanlivé,430 ml,3.29,,
+20048,Hamé Chilli omáčka ostrá,Trvanlivé,235 g,2.89,,
 13024,Hamé Kráľovská šunka paštéta,Trvanlivé,340 g,7.29,,
 48958,Hamé Labužník paštéta,Trvanlivé,75 g,0.99,,
 50398,Hamé Lečo s párkom,Trvanlivé,400 g,2.99,,
@@ -3083,10 +3084,10 @@ id,product,category,pack,price,sale_price,sale_until
 21956,Happylife Happy Moments koliečka jahoda a kokos,Trvanlivé,38 g,1.69,,
 55332,"Harahorn Gin & Tonic 6,5%",Nápoje,250 ml,4.69,,
 55330,"Harahorn Pink Collins 6,5%",Nápoje,250 ml,4.69,,
+55864,Harahorn Small Batch Gin 46%,Nápoje,700 ml,41.99,,
 55868,Harahorn Tropical Gin 40%,Nápoje,500 ml,38.99,,
 42584,Haribo Anguria želé cukríky,Trvanlivé,175 g,2.39,1.19,2026-12-01
 36960,Haribo Balla stixx jahoda,Trvanlivé,80 g,1.19,,
-20686,Haribo Berries,Trvanlivé,100 g,1.09,0.59,2026-12-01
 49024,Haribo Berry Dream želé cukríky,Trvanlivé,80 g,1.19,,
 47548,Haribo Cukríky Harry Potter,Trvanlivé,80 g,1.19,0.69,2026-12-01
 30050,Haribo Exotix,Trvanlivé,80 g,1.19,,
@@ -3101,7 +3102,6 @@ id,product,category,pack,price,sale_price,sale_until
 45030,Haribo Kracher ovocné cukríky,Trvanlivé,200 g,2.39,1.29,2026-12-01
 55358,Haribo MAOAM The Grinch Merry Grinchmas žuvacie cukríky so šumivou náplňou,Trvanlivé,140 g,2.59,,
 20688,Haribo Mega Roulette,Trvanlivé,45 g,0.87,0.39,2026-12-01
-20690,Haribo Milchbären,Trvanlivé,85 g,1.19,0.59,2026-12-01
 45024,Haribo Pico Balla Sour,Trvanlivé,80 g,0.89,,
 11894,Haribo Pico Balla Veggie cukríky,Trvanlivé,80 g,0.89,,
 32662,Haribo Pixel Fizz želé cukríky,Trvanlivé,80 g,1.19,0.59,2026-12-01
@@ -3132,7 +3132,7 @@ id,product,category,pack,price,sale_price,sale_until
 12294,Häagen-Dazs Mango & Raspberry,Mrazené,460 ml,7.99,,
 12184,Häagen-Dazs Obsessions Collection Caramel Attraction mini zmrzliny 4x95 ml,Mrazené,380 ml,8.09,,
 44958,Häagen-Dazs Pistáciová zmrzlina,Mrazené,420 ml,8.29,,
-1000044958,Häagen-Dazs Pistáciová zmrzlina,Mrazené,420 ml,8.29,7.46,2026-12-12
+1000044958,Häagen-Dazs Pistáciová zmrzlina,Mrazené,420 ml,8.29,5.93,2026-12-12
 4282,Häagen-Dazs Pralines & Cream,Mrazené,460 ml,7.99,,
 796,Häagen-Dazs Salted Caramel,Mrazené,460 ml,7.99,,
 30618,Häagen-Dazs Salted Caramel,Mrazené,95 ml,2.19,,
@@ -3169,7 +3169,7 @@ id,product,category,pack,price,sale_price,sale_until
 4540,HELL Classic energetický nápoj,Nápoje,250 ml,1.05,,
 46694,"HELL Energetický nápoj peach-lemon, vratná plechovka",Nápoje,500 ml,1.45,,
 48118,"HELL Energetický nápoj Strong Watermelon, vratná plechovka",Nápoje,250 ml,1.05,,
-1000048118,"HELL Energetický nápoj Strong Watermelon, vratná plechovka",Nápoje,250 ml,0.94,,
+1000048118,"HELL Energetický nápoj Strong Watermelon, vratná plechovka",Nápoje,250 ml,0.41,,
 23416,HELL Energy Coffee cappuccino,Nápoje,250 ml,1.55,,
 4544,HELL Energy Coffee Cappuccino 250 ml,Nápoje,250 ml,1.25,,
 23418,HELL Energy Coffee latte,Nápoje,250 ml,1.55,,
@@ -3243,9 +3243,7 @@ id,product,category,pack,price,sale_price,sale_until
 35526,Heny Kuracie prsty v kukuričných lupienkach,Mrazené,1 kg,9.99,,
 2220,Hera Classic,Mliečne a chladené,250 g,1.35,,
 34268,Herbarium Moravicum Rizling rýnsky,Nápoje,750 ml,6.79,,
-36844,Herbarium Moravicum Rulandské biele,Nápoje,750 ml,6.79,,
 34272,Herbarium Moravicum Sauvignon,Nápoje,750 ml,6.79,,
-40196,HERBERRY GIN 44%,Nápoje,700 ml,42.99,,
 48528,Hermelín Protein,Mliečne a chladené,100 g,1.65,1.39,2026-12-01
 598,"Hermes Čierne olivy ""Kalamata"" s kôstkou",Trvanlivé,950 g,11.49,,
 838,Hermes Čierne olivy Kalamata s kôstkou,Trvanlivé,150 g,3.09,2.19,2026-12-04
@@ -3283,14 +3281,18 @@ id,product,category,pack,price,sale_price,sale_until
 12228,"Hollandia Gazdovský biely jogurt 3,5%",Mliečne a chladené,200 g,0.55,,
 5150,Hollandia Gazdovský jogurt čokoláda,Mliečne a chladené,200 g,0.8,,
 46912,Hollandia Nízkotučný biely jogurt,Mliečne a chladené,150 g,0.41,,
+1000046912,Hollandia Nízkotučný biely jogurt,Mliečne a chladené,150 g,0.41,0.2,2026-12-05
 46914,Hollandia Nízkotučný jogurt broskyňa,Mliečne a chladené,150 g,0.54,,
+1000046914,Hollandia Nízkotučný jogurt broskyňa,Mliečne a chladené,150 g,0.54,0.36,2026-12-05
 46916,Hollandia Nízkotučný jogurt lesné plody,Mliečne a chladené,150 g,0.54,,
+1000046916,Hollandia Nízkotučný jogurt lesné plody,Mliečne a chladené,150 g,0.54,0.2,2026-12-05
 2382,Hollandia Originál Gazdovský Jahoda,Mliečne a chladené,200 g,0.8,,
 2312,Hollandia Originál Gazdovský jogurt čučoriedka,Mliečne a chladené,200 g,0.8,,
 5152,Hollandia Originál Gazdovský Malina,Mliečne a chladené,200 g,0.8,,
 20466,Holoubek & pravnuci Lievik trúbkovitý sušený,Ovocie a zelenina,100 g,20.99,,
 2716,Holoubek & pravnuci s.r.o. Sušený,Ovocie a zelenina,50 g,23.99,,
 2884,Holoubek & pravnuci Zmes lesných húb sušená,Ovocie a zelenina,500 g,34.99,,
+24010,Holoubek & pravnuci Zmes na hubového kubu,Ovocie a zelenina,100 g,14.99,,
 48714,Holoubek A Pravnuci Gastro zmes húb,Mrazené,1 kg,4.99,,
 48722,Holoubek A Pravnuci Hliva ustricová,Mrazené,1 kg,4.49,,
 22704,Holoubek A Pravnuci Hríb hnedý kocky,Mrazené,1 kg,12.99,,
@@ -3307,6 +3309,7 @@ id,product,category,pack,price,sale_price,sale_until
 7614,"Horal Premium Pilsner Lager pivo, plech 4,8%",Nápoje,1 l,3.89,,
 11660,Horalky 5x50 g,Trvanlivé,250 g,4.09,,
 9014,Horec Borovička 40%,Nápoje,700 ml,14.49,,
+9058,Horec Vodka 40%,Nápoje,700 ml,14.49,,
 35440,Hossa family Knedličky plnené jahodovou náplňou,Mrazené,2 kg,10.49,,
 42342,Hossa family Knedlíčky plnené náplňou s kúskami sliviek,Mrazené,2 kg,10.49,,
 35338,Hossa family Knedličky s čučoriedkovou náplňou,Mrazené,2 kg,10.49,,
@@ -3342,7 +3345,7 @@ id,product,category,pack,price,sale_price,sale_until
 37210,"Hruška zelená, 1ks",Ovocie a zelenina,90 g,0.2,,
 21562,Hrušky Guyot,Ovocie a zelenina,4 ks,1.89,1.49,2026-12-01
 7158,Hsh Hydinová tlačenka,Údeniny a lahôdky,350 g,2.39,,
-27004,Hsh Polievková zmes,Mrazené,"1,27 kg",3.42,,
+27004,Hsh Polievková zmes,Mrazené,"1,2 kg",3.23,,
 33744,Hubert Blanc šumivý nápoj nealkoholický,Nápoje,750 ml,5.49,,
 8466,Hubert Club Ice sekt,Nápoje,750 ml,5.99,,
 39506,"Hubert DE LUXE 6x200ml, darčekové balenie",Nápoje,"1,2 l",16.49,,
@@ -3381,25 +3384,22 @@ id,product,category,pack,price,sale_price,sale_until
 18056,Husacie prsia s kosťou a kožou,Mrazené,950 g,27.99,,
 27288,Huttenglut Kinder Punsch 0% 1 l,Nápoje,750 ml,3.09,,
 49594,Hydina Kubus Morčacie dolné stehno bez kosti a kože,Mrazené,1 kg,8.99,,
-35898,Hydina Kubus Morčacie mleté mäso,Mrazené,960 g,8.63,,
+35898,Hydina Kubus Morčacie mleté mäso,Mrazené,"1,05 kg",9.44,,
 47242,Hyza Fit kuracie rezne,Údeniny a lahôdky,300 g,3.69,,
-25848,Hyza Kuracie krídla chilli sous vide,Údeniny a lahôdky,"1,49 kg",8.63,,
+25848,Hyza Kuracie krídla chilli sous vide,Údeniny a lahôdky,"1,6 kg",9.26,,
 47244,Hyza Kuracie pečene Sous Vide,Údeniny a lahôdky,450 g,3.09,,
-25846,Hyza Kuracie stehná bez kosti s kožou paprika sous vide,Údeniny a lahôdky,"1,5 kg",13.93,,
+25846,Hyza Kuracie stehná bez kosti s kožou paprika sous vide,Údeniny a lahôdky,"1,6 kg",14.86,,
 7112,Hyza Ľudové hydinové párky,Údeniny a lahôdky,300 g,1.39,,
-37580,Chartron et Trébuchet Chablis,Nápoje,750 ml,24.99,,
 37576,Chartron et Trébuchet Chablis Beauroy Premier Cru,Nápoje,750 ml,38.99,,
-43618,Château Bastor-Lamontagne Les Remparts de Bastor-Lamontagne Sauternes,Nápoje,750 ml,21.99,,
+36762,Château Du Cartillon Haut-Médoc,Nápoje,750 ml,19.49,,
 41856,Château Krakovany Frankovka,Nápoje,1 l,2.79,,
 41860,Château Krakovany Muller Thurgau,Nápoje,1 l,2.79,,
+41862,Château Krakovany Rizling vlašský,Nápoje,1 l,2.79,,
+41864,Château Krakovany Veltlínske zelené,Nápoje,1 l,2.79,,
 41866,Château Krakovany Žltý strapec,Nápoje,1 l,2.89,,
-42182,Château Maucoil Côtes du Rhône Villages,Nápoje,750 ml,15.49,,
-37600,Chateau Miraval Côtes de Provence Rosé,Nápoje,750 ml,23.99,,
 37570,Château Moulin De La Faye Bordeaux,Nápoje,750 ml,8.99,,
-42272,Château Ruban Svoj sen,Nápoje,750 ml,19.49,,
 27446,Chateau Topoľčianky Alibernet DSC,Nápoje,750 ml,9.99,,
 27450,Chateau Topoľčianky Cabernet Sauvignon DSC,Nápoje,750 ml,9.99,,
-27452,Chateau Topoľčianky Devín DSC,Nápoje,750 ml,9.99,7.09,2026-12-01
 41398,Chateau Topoľčianky Dunaj,Nápoje,750 ml,9.79,,
 25118,Chateau Topoľčianky Elegant Cuveé 1933,Nápoje,750 ml,11.49,,
 40088,Chateau Topoľčianky Frankovka modrá,Nápoje,1 l,4.09,,
@@ -3424,6 +3424,7 @@ id,product,category,pack,price,sale_price,sale_until
 39188,Chateau Topoľčianky Rizling vlašský + Pinot Noir 2x750 ml,Nápoje,"1,5 l",24.99,,
 40084,Chateau Topoľčianky Rulandské Modré Rosé – Mladé víno,Nápoje,750 ml,3.59,,
 27470,Chateau Topoľčianky Rulandské šedé DSC,Nápoje,750 ml,9.99,7.09,2026-12-01
+15246,Chateau Topoľčianky Rulandské šedé výber z hrozna,Nápoje,750 ml,11.99,,
 56880,Chateau Topoľčianky Sekt 1933 Prestige Cuvée Brut,Nápoje,3 l,121.99,,
 49740,Chateau Topoľčianky Vinohradnícky Výber Váh bobuľový výber,Nápoje,750 ml,11.49,9.99,2026-12-01
 36242,Chateau Topoľčianky VZT DSC Nitria Rosé,Nápoje,750 ml,9.99,,
@@ -3510,6 +3511,7 @@ id,product,category,pack,price,sale_price,sale_until
 5804,Immo Palacinky balené (10ks),Údeniny a lahôdky,500 g,5.49,,
 47246,Immo Tradičné zemiakové lokše (8 ks),Údeniny a lahôdky,360 g,6.59,,
 5486,Immo Zemiakové placky 4ks,Údeniny a lahôdky,225 g,4.69,,
+8362,Imperator Kosher Zlatá Slivovica Drevo 50%,Nápoje,"1,5 l",54.99,,
 5310,Impol Bolero Light rastlinná tuková nátierka,Mliečne a chladené,400 g,1.05,,
 42730,Inama Carmenere Più,Nápoje,750 ml,19.99,16.89,2026-12-01
 5940,Inca Kávovinová zmes,Nápoje,180 g,2.99,,
@@ -3526,10 +3528,11 @@ id,product,category,pack,price,sale_price,sale_until
 27366,"Isabel Tuniak v slnečnicovom oleji, filety 3x80 g",Trvanlivé,240 g,5.79,,
 4568,Isofruit Izotonický nápoj grep,Nápoje,500 ml,1.45,,
 4570,Isofruit Izotonický nápoj pomaranč,Nápoje,500 ml,1.45,,
-29714,Istermeat Bravčové rebrá z boku údené,Mäso a ryby,"1,44 kg",7.91,,
+29714,Istermeat Bravčové rebrá z boku údené,Mäso a ryby,"1,3 kg",7.14,,
 13996,Istermeat Domáca klobása,Údeniny a lahôdky,"1,3 kg",12.99,,
-14120,Istermeat Slanina údená z chrbta - Mangalica,Údeniny a lahôdky,520 g,4.57,,
+14120,Istermeat Slanina údená z chrbta - Mangalica,Údeniny a lahôdky,450 g,3.96,,
 17010,Italat Ricotta,Mliečne a chladené,200 g,1.75,,
+24878,J.J WHITLEY London dry gin 38%,Nápoje,700 ml,18.49,,
 24880,J.J WHITLEY Pink cherry gin 38%,Nápoje,700 ml,18.49,,
 36156,"J.P. Chenet Blanc 0,0%",Nápoje,750 ml,4.99,,
 36154,"J.P. Chenet Blanc 0,0%",Nápoje,250 ml,2.59,,
@@ -3539,9 +3542,7 @@ id,product,category,pack,price,sale_price,sale_until
 36748,J.P. Chenet Colombard - Sauvignon,Nápoje,250 ml,2.19,,
 36750,J.P. Chenet Colombard - Sauvignon,Nápoje,750 ml,5.19,,
 36758,J.P. Chenet Colombard - Sauvignon box,Nápoje,3 l,13.99,,
-46340,"J.P. Chenet Fashion citrón a limetka, vratná plechovka",Nápoje,250 ml,2.49,,
 46342,"J.P. Chenet Fashion malina a ibištek, vratná plechovka",Nápoje,250 ml,2.49,,
-35698,J.P. Chenet French Brandy 36%,Nápoje,700 ml,16.99,,
 36096,J.P. Chenet Grenache - Cinsault rosé,Nápoje,250 ml,2.19,,
 37574,J.P. Chenet Chardonnay - Colombard,Nápoje,250 ml,2.19,,
 36752,J.P. Chenet Chardonnay - Colombard,Nápoje,750 ml,4.89,,
@@ -3560,12 +3561,12 @@ id,product,category,pack,price,sale_price,sale_until
 8076,"Jablká Golden Delicious, 60+, čerstvé",Ovocie a zelenina,2 kg,3.99,,
 30726,"Jablka Golden Delicious, vrecko",Ovocie a zelenina,1 kg,1.69,,
 1384,"Jablká Mix, 4 ks",Ovocie a zelenina,800 g,1.99,,
-36878,Jablko Evelina 1ks,Ovocie a zelenina,160 g,0.41,,
-37490,"Jablko Gala, 1ks",Ovocie a zelenina,130 g,0.27,,
-37208,Jablko Golden Delicious,Ovocie a zelenina,150 g,0.3,,
-37206,"Jablko Golden Delicious, 1ks",Ovocie a zelenina,150 g,0.3,,
-37488,"Jablko Granny Smith, 1ks",Ovocie a zelenina,150 g,0.36,,
-41930,Jablko Red Delicious,Ovocie a zelenina,180 g,0.38,,
+36878,Jablko Evelina 1ks,Ovocie a zelenina,170 g,0.44,,
+37490,"Jablko Gala, 1ks",Ovocie a zelenina,140 g,0.29,,
+37208,Jablko Golden Delicious,Ovocie a zelenina,140 g,0.28,,
+37206,"Jablko Golden Delicious, 1ks",Ovocie a zelenina,160 g,0.32,,
+37488,"Jablko Granny Smith, 1ks",Ovocie a zelenina,160 g,0.38,,
+41930,Jablko Red Delicious,Ovocie a zelenina,200 g,0.42,,
 41932,"Jablko Smeralda, 1 ks",Ovocie a zelenina,180 g,0.43,,
 37492,"Jablko Šampion, 1ks",Ovocie a zelenina,180 g,0.21,,
 7486,Jablková šťava Evelina 100%,Nápoje,750 ml,3.39,,
@@ -3611,12 +3612,11 @@ id,product,category,pack,price,sale_price,sale_until
 10814,Jacobs Velvet káva instantná,Nápoje,100 g,5.79,,
 5934,Jacobs Velvet káva instantná vrecúško,Nápoje,180 g,8.39,,
 8744,Jagermeister 35%,Nápoje,700 ml,14.99,,
-35722,Jagermeister 35%,Nápoje,500 ml,13.99,,
 3294,Jagermeister 35%,Nápoje,1 l,21.99,,
+35722,Jagermeister 35%,Nápoje,500 ml,13.99,,
 38858,"Jagermeister 35% + panáky 2ks, darčekové balenie",Nápoje,700 ml,22.99,,
 28704,Jagermeister Orange 33%,Nápoje,700 ml,18.99,,
 28702,Jagermeister Orange 33%,Nápoje,1 l,21.99,,
-35724,Jagermeister Orange 33%,Nápoje,500 ml,13.99,,
 38856,"Jagermeister Orange 33% + panáky 2ks, darčekové balenie",Nápoje,700 ml,22.99,,
 55274,"Jagermeister Winter, 25%",Nápoje,700 ml,17.99,,
 39040,Jahňací chrbát,Mrazené,1 kg,54.99,,
@@ -3633,6 +3633,8 @@ id,product,category,pack,price,sale_price,sale_until
 40200,Jameson Single Pot Still 46%,Nápoje,700 ml,63.99,,
 8990,Jameson Whisky 40%,Nápoje,700 ml,18.99,,
 55290,Jamón Serrano šunka krájaná,Údeniny a lahôdky,500 g,12.99,11.79,2026-12-01
+504,Jan II. London Dry Gin 40%,Nápoje,700 ml,19.49,,
+570,"Jan II. Pre Maria Pink Strawberry Gin 37,5%",Nápoje,700 ml,17.99,,
 12436,Jana Prírodná minerálna voda,Nápoje,1 l,1.19,,
 11928,Jana Prírodná minerálna voda jahoda a guava,Nápoje,"1,5 l",2.09,,
 7164,"Jana Prírodná minerálna voda, 6x1,5L",Nápoje,9 l,8.19,,
@@ -3659,11 +3661,12 @@ id,product,category,pack,price,sale_price,sale_until
 26766,Jim Beam White 40%,Nápoje,1 l,22.99,,
 23488,Jim Beam White 40%,Nápoje,700 ml,18.99,,
 33594,Jim Jerky Hovädzie sušené mäso + slanina,Zdravie a životný štýl,23 g,3.49,,
-33590,Jim Jerky Hovädzie sušené mäso s príchuťou 3 druhy korenia,Zdravie a životný štýl,23 g,3.49,,
 33592,Jim Jerky Hovädzie sušené mäso s príchuťou chilli sriracha,Zdravie a životný štýl,23 g,3.49,,
 33596,Jim Jerky Morčacie sušené mäso,Zdravie a životný štýl,23 g,3.49,,
 9228,Jogaila Black 38% Rum,Nápoje,700 ml,19.99,,
 3554,Johnnie Walker Červená štítok Scotch Whisky 40%,Nápoje,700 ml,18.49,14.49,2026-12-01
+9144,Johnnie Walker Double Black 40%,Nápoje,700 ml,40.99,,
+3608,Johnnie Walker Whisky s červeným štítkom 40%,Nápoje,1 l,21.99,,
 11524,Jojo Jahôdky cukríky,Trvanlivé,80 g,1.19,0.89,2026-12-01
 30066,Jojo Jednorožci želé cukríky s ovocnými príchuťami,Trvanlivé,80 g,1.19,0.89,2026-12-01
 11476,Jojo Kyslé dážďovky cukríky,Trvanlivé,80 g,1.19,0.89,2026-12-01
@@ -3679,12 +3682,10 @@ id,product,category,pack,price,sale_price,sale_until
 33702,Jojo Špuntíci,Trvanlivé,80 g,0.99,0.89,2026-12-01
 11502,Jojo Vexta cukríky,Trvanlivé,80 g,1.29,,
 11870,Jojo Vexta kyslá želé cukríky s ovocnými príchuťami,Trvanlivé,80 g,1.29,0.99,2026-12-01
-38638,Jojo Xmas Party mix,Trvanlivé,150 g,2.89,,
 32910,JOMO Bábovka,Pekáreň a cukráreň,400 g,2.69,,
 43772,JOMO Mramorová bábovka,Pekáreň a cukráreň,400 g,2.69,,
 32912,JOMO Mramorový koláč,Pekáreň a cukráreň,400 g,3.19,,
 32916,JOMO Punčový rez,Pekáreň a cukráreň,330 g,2.79,,
-33892,Jose Cuervo Especial Reposado 38% Tequila,Nápoje,700 ml,22.99,,
 28392,Jubilejná Hruška 38%,Nápoje,700 ml,14.99,11.69,2026-12-01
 45522,Jupí Extra sirup bazový kvet,Nápoje,700 ml,3.69,,
 45520,Jupí Extra sirup jahoda,Nápoje,700 ml,3.69,,
@@ -3704,6 +3705,7 @@ id,product,category,pack,price,sale_price,sale_until
 45536,Jupí Sirup multivitamín,Nápoje,700 ml,3.19,,
 45542,Jupí Sirup pomaranč,Nápoje,700 ml,3.19,,
 11108,Jupík Aqua jablko,Nápoje,500 ml,1.29,0.99,2026-12-01
+1000011108,Jupík Aqua jablko,Nápoje,500 ml,1.29,0.68,2026-12-12
 11110,Jupík Aqua jahoda,Nápoje,500 ml,1.29,0.99,2026-12-01
 3206,Jupík Aqua malina,Nápoje,500 ml,1.29,0.99,2026-12-01
 11112,Jupík Aqua pomaranč,Nápoje,500 ml,1.29,0.99,2026-12-01
@@ -3715,11 +3717,10 @@ id,product,category,pack,price,sale_price,sale_until
 26864,Jupík Sparky Fun,Nápoje,330 ml,0.79,,
 26868,Jupík Sparky Hype,Nápoje,330 ml,0.85,,
 23228,Jura Comté zrejúci syr 9 mesiacov AOP,Mliečne a chladené,200 g,9.29,,
-16866,Kačacia pečeň,Mrazené,900 g,8.27,,
-16864,Kačacie chrbáty,Mrazené,"1,27 kg",3.67,,
+16864,Kačacie chrbáty,Mrazené,"1,4 kg",4.05,,
 1236,Kačacie prsia bez kosti s kožou 2x200g,Mrazené,400 g,6.29,,
-54456,Kačacie stehná,Mrazené,500 g,6.49,,
 26664,Kačacie stehná,Mrazené,550 g,9.89,6.39,2026-12-01
+54456,Kačacie stehná,Mrazené,500 g,6.49,,
 1264,Kačacie stehná mrazené,Mrazené,450 g,7.39,4.79,2026-12-01
 1338,"Kačacie štvrte, 2ks",Mrazené,600 g,7.79,,
 43072,Kačica bez drobkov,Mrazené,"2,3 kg",13.99,,
@@ -3749,9 +3750,9 @@ id,product,category,pack,price,sale_price,sale_until
 10488,Kapucín Smotana do kávy 10x10ml 10%,Mliečne a chladené,100 ml,0.65,,
 12384,Kapucín Šľahačka v spreji rastlinná 18%,Mliečne a chladené,250 g,2.19,,
 1172,Kapusta biela kvasená,Ovocie a zelenina,1 kg,1.49,,
-44314,Kapusta biela neskorá,Ovocie a zelenina,"1,53 kg",1.97,,
+44314,Kapusta biela neskorá,Ovocie a zelenina,"1,52 kg",1.96,,
 1106,"Kapusta biela, fľaša",Nápoje,500 ml,1.89,,
-25252,Kapusta červená,Ovocie a zelenina,"1,42 kg",2.12,,
+25252,Kapusta červená,Ovocie a zelenina,"1,46 kg",2.18,,
 27272,"Kapusta hlávková biela, strúhaná",Ovocie a zelenina,1 kg,2.39,,
 27274,"Kapusta hlávková červená, strúhaná",Ovocie a zelenina,1 kg,2.69,,
 7990,Kapusta Kimchi classic heat,Trvanlivé,390 g,10.49,,
@@ -3798,7 +3799,8 @@ id,product,category,pack,price,sale_price,sale_until
 9134,Karloff Tatranský čaj Outlaw 72%,Nápoje,700 ml,23.99,,
 41972,Karpatská Perla BIO Dunaj,Nápoje,750 ml,13.99,,
 16256,Karpatská Perla Devín,Nápoje,750 ml,14.99,,
-41974,Karpatská Perla Pinot Noir,Nápoje,750 ml,15.99,,
+14844,Karpatská Perla Pinot Gris,Nápoje,750 ml,14.99,,
+8652,Karpatské Brandy Hubert J.E. Exclusive 40%,Nápoje,700 ml,137.99,,
 8936,Karpatské Brandy KB 36% Škorica Klinček,Nápoje,700 ml,10.99,,
 8934,Karpatské Brandy KB 40%,Nápoje,700 ml,10.99,,
 9158,Karpatské Brandy KB 40%,Nápoje,500 ml,8.99,,
@@ -3809,7 +3811,7 @@ id,product,category,pack,price,sale_price,sale_until
 40198,KAVALERO Coffee Liqueur 25%,Nápoje,700 ml,21.99,,
 41688,Kávoviny Melta Originál kávovinová zmes,Nápoje,500 g,2.99,,
 39430,Kávoviny Piškóty špaldové perníkové,Trvanlivé,120 g,1.99,,
-1456,"Kel hlávkový, fólia",Ovocie a zelenina,"1,95 kg",3.88,,
+1456,"Kel hlávkový, fólia",Ovocie a zelenina,"1,42 kg",2.83,,
 55752,Kel kučeravý čierny,Ovocie a zelenina,500 g,7.5,,
 42918,Kel kučeravý zelený,Ovocie a zelenina,500 g,7.5,,
 31174,Kel ružičkový,Ovocie a zelenina,500 g,2.49,,
@@ -3837,8 +3839,7 @@ id,product,category,pack,price,sale_price,sale_until
 25932,KIMBO Crema Suprema káva zrnková,Nápoje,1 kg,22.99,,
 25930,KIMBO Espresso Vending Audace káva zrnková,Nápoje,1 kg,19.99,,
 24648,Kinder Adventný kalendár,Trvanlivé,123 g,9.39,,
-24406,Kinder Adventný kalendár,Trvanlivé,184 g,16.99,,
-36856,Kinder Adventný kalendár mix,Trvanlivé,120 g,8.99,,
+24650,Kinder Adventný kalendár,Trvanlivé,149 g,12.49,,
 36850,Kinder Aventný kalendár mix,Trvanlivé,150 g,13.49,,
 33308,Kinder Bueno 5x43 g (5 ks),Trvanlivé,215 g,4.59,,
 49344,Kinder Bueno Dark,Trvanlivé,43 g,1.09,,
@@ -3857,6 +3858,7 @@ id,product,category,pack,price,sale_price,sale_until
 55202,Kinder Čokoládové guľôčky s mliečnou a karamelovou náplňou,Trvanlivé,90 g,6.29,,
 3766,Kinder Čokoládové tyčinky mliečnej čokolády s náplňou mlieka,Trvanlivé,100 g,2.19,1.39,2026-12-01
 49340,Kinder DUO sušienky s jemnou mliečnou a bielou čokoládou 12 ks,Trvanlivé,150 g,5.49,,
+36862,Kinder Guľôčky milk&crispy,Trvanlivé,90 g,6.49,,
 29944,Kinder Happy Hippo,Trvanlivé,21 g,0.87,,
 4742,Kinder Choco fresh,Mliečne a chladené,105 g,3.49,,
 1416,Kinder Chocolate,Trvanlivé,50 g,1.29,,
@@ -3877,6 +3879,7 @@ id,product,category,pack,price,sale_price,sale_until
 17278,Kinder Schokobons,Trvanlivé,125 g,4.09,,
 26276,Kinder Surprise,Trvanlivé,20 g,1.69,,
 22764,Kinder Surprise dievčatá,Trvanlivé,20 g,1.69,,
+23956,Kinder Surprise Maxi,Trvanlivé,220 g,19.99,,
 39702,Kinder Tronky,Trvanlivé,18 g,0.83,,
 24128,Kinley Ginger Ale,Nápoje,"1,5 l",2.49,,
 50972,Kinley Cherry Black Pepper,Nápoje,"1,5 l",2.49,,
@@ -3890,7 +3893,6 @@ id,product,category,pack,price,sale_price,sale_until
 55102,Kitchen Joy Tom Yum s rezancami,Mrazené,320 g,3.09,,
 19728,KitKat 4 Finger biely,Trvanlivé,41 g,1.05,,
 2244,KitKat 4Finger tyčinka s oblátkou v mliečnej čokoláde,Trvanlivé,42 g,1.05,,
-23980,KitKat Adventný kalendár,Trvanlivé,85 g,6.19,,
 24078,KitKat Cereálie,Trvanlivé,350 g,4.99,,
 23986,KitKat Mikuláš,Trvanlivé,45 g,1.95,,
 30638,KitKat nanuk,Mrazené,90 ml,1.99,,
@@ -4015,7 +4017,7 @@ id,product,category,pack,price,sale_price,sale_until
 37042,Kostelecké Uzeniny Bavorská sekaná,Údeniny a lahôdky,"1,5 kg",11.09,,
 26240,Kostelecké Uzeniny Hermín saláma plátky,Údeniny a lahôdky,100 g,2.29,,
 2086,Kostelecké Uzeniny Kostelec Křemešník mini saláma,Údeniny a lahôdky,180 g,5.09,,
-26228,Kostelecké Uzeniny Kostelecký uherák,Údeniny a lahôdky,600 g,14.99,,
+26228,Kostelecké Uzeniny Kostelecký uherák,Údeniny a lahôdky,520 g,12.99,,
 6924,Kostelecké Uzeniny Kostelecký uherák mini,Údeniny a lahôdky,180 g,5.19,,
 27198,Kostelecké Uzeniny Křemešník vyzretý salám plátky,Údeniny a lahôdky,100 g,2.29,,
 29880,Kostelecké Uzeniny Mäkký salám,Údeniny a lahôdky,400 g,2.89,,
@@ -4023,13 +4025,13 @@ id,product,category,pack,price,sale_price,sale_until
 6922,Kostelecké Uzeniny Poctivé Viedenské párky (90% mäsa),Údeniny a lahôdky,180 g,2.29,,
 6918,Kostelecké Uzeniny Poctivé Viedenské párky pre deti (90% mäsa),Údeniny a lahôdky,180 g,2.29,,
 7116,Kostelecké Uzeniny Turistická trvanlivá saláma,Údeniny a lahôdky,300 g,4.79,,
-39560,Kostelecké Uzeniny Údený bravčový bok,Mäso a ryby,"1,28 kg",14.71,,
+39560,Kostelecké Uzeniny Údený bravčový bok,Mäso a ryby,800 g,9.19,,
 27196,Kostelecké Uzeniny Uherák plátky,Údeniny a lahôdky,100 g,2.29,,
 7080,Kostelecké Uzeniny Vysočina saláma,Údeniny a lahôdky,300 g,4.49,,
 10582,Kostíci Barvíci jogurt vanilkový s farbiacimi cukríkmi,Mliečne a chladené,109 g,0.89,,
 10544,Kostíci Čokoparta vanilka s čokoládovými guličkami,Mliečne a chladené,107 g,0.89,,
 1594,Kostíci Sladkáči Jogurt biely s farebnými cukríkmi,Mliečne a chladené,109 g,0.89,,
-1000001594,Kostíci Sladkáči Jogurt biely s farebnými cukríkmi,Mliečne a chladené,109 g,0.89,0.8,2026-12-03
+1000001594,Kostíci Sladkáči Jogurt biely s farebnými cukríkmi,Mliečne a chladené,109 g,0.89,0.49,2026-12-03
 21048,Kotányi Agartine 100% prírodná želatína,Trvanlivé,225 g,12.99,,
 40164,Kotányi Avokádo koreniaca soľ,Trvanlivé,25 g,1.09,0.79,2026-12-01
 22546,Kotányi Badián celý,Trvanlivé,70 g,12.49,,
@@ -4110,7 +4112,7 @@ id,product,category,pack,price,sale_price,sale_until
 22518,"Kotányi Morská soľ s čili a cesnakom, mlynček",Trvanlivé,72 g,3.29,,
 10730,Kotányi Muškátový orech mletý,Trvanlivé,15 g,1.99,,
 10694,Kotányi Nové korenie celé,Trvanlivé,15 g,1.25,,
-32298,Kotányi Olej v spreji maslová príchuť,Trvanlivé,500 g,8.99,,
+32298,Kotányi Olej v spreji maslová príchuť,Trvanlivé,500 ml,8.99,,
 12528,Kotányi Olej v spreji neutrálny,Trvanlivé,500 ml,8.99,,
 10640,Kotányi Oregáno drvené sušené,Trvanlivé,8 g,1.45,,
 7304,Kotányi Paprika Kajenská mletá,Trvanlivé,140 g,4.89,,
@@ -4145,7 +4147,7 @@ id,product,category,pack,price,sale_price,sale_until
 10938,Kotányi Zmes na perníčky,Trvanlivé,27 g,0.89,0.69,2026-12-01
 688,Kovandovi Cukrárenská poleva biela,Trvanlivé,150 g,4.69,,
 686,Kovandovi Cukrárenská poleva tmavá,Trvanlivé,150 g,4.69,,
-1000000686,Kovandovi Cukrárenská poleva tmavá,Trvanlivé,150 g,4.69,4.22,2026-12-12
+1000000686,Kovandovi Cukrárenská poleva tmavá,Trvanlivé,150 g,4.69,3.5,2026-12-12
 4510,Kovandovi Cukrárska poleva mliečna,Trvanlivé,150 g,4.69,,
 42706,Kovandovi Cukrársky posyp – šupinky mix farieb,Trvanlivé,450 g,9.69,,
 42698,Kovandovi Cukrársky posyp farebný na zdobenie dezertov,Trvanlivé,450 g,7.79,,
@@ -4159,7 +4161,7 @@ id,product,category,pack,price,sale_price,sale_until
 26060,Kovandovi Potravinárske farbivo tekuté červené,Trvanlivé,16 ml,2.69,,
 26048,Kovandovi Potravinárske farbivo zelené,Trvanlivé,5 g,1.35,,
 26046,Kovandovi Potravinárske farbivo žlté,Trvanlivé,5 g,1.35,,
-1000026046,Kovandovi Potravinárske farbivo žlté,Trvanlivé,5 g,1.35,1.21,2026-12-12
+1000026046,Kovandovi Potravinárske farbivo žlté,Trvanlivé,5 g,1.35,0.98,2026-12-12
 14318,"KOZEL 10° pivo, 6x500ml, plech",Nápoje,3 l,5.59,,
 14314,"KOZEL 11° pivo, 6x500ml, plech",Nápoje,3 l,6.19,,
 14316,"KOZEL 12° 6x500ml, plech",Nápoje,3 l,6.99,,
@@ -4186,7 +4188,7 @@ id,product,category,pack,price,sale_price,sale_until
 6788,"Krásno Kráľovská šunka plátky – bez lepku, šunka najvyššej kvality",Údeniny a lahôdky,100 g,1.25,,
 25832,"Krásno Lázeňská šunka zauzená – bez laktózy, bez lepku",Údeniny a lahôdky,100 g,1.35,,
 30352,Krásno LINE šunka najvyššej jakosti (94% mäsa) bez lepku,Údeniny a lahôdky,100 g,1.85,,
-14000,Krásno Párky vákuovo balené,Údeniny a lahôdky,860 g,6.7,,
+14000,Krásno Párky vákuovo balené,Údeniny a lahôdky,700 g,5.45,,
 29722,Krásno Pomazánka zo sádla so smaženou cibuľkou,Údeniny a lahôdky,150 g,2.39,,
 22856,Krásno Pomazánka zo sádla so škvarkami – s príchuťou pečeného mäsa,Údeniny a lahôdky,150 g,2.79,,
 6792,Krásno Šunkový salám plátky,Údeniny a lahôdky,100 g,1.25,,
@@ -4237,8 +4239,8 @@ id,product,category,pack,price,sale_price,sale_until
 20036,Kucharek Zeleninový bujón,Trvanlivé,120 g,1.35,,
 41458,Kucharek Zeleninový bujón 5 x 60 g,Trvanlivé,300 g,3.59,,
 44806,Kukkonia 100% jablková šťava,Nápoje,3 l,9.39,,
-49622,Kukkonia Bravčová pečeň,Mrazené,2 kg,4.58,,
-35358,Kukkonia Bravčové rebierka Sous vide (90%mäsa),Údeniny a lahôdky,410 g,4.1,,
+49622,Kukkonia Bravčová pečeň,Mrazené,"2,09 kg",4.79,,
+35358,Kukkonia Bravčové rebierka Sous vide (90%mäsa),Údeniny a lahôdky,300 g,3,,
 43654,Kukkonia Cibuľové chutney,Trvanlivé,200 g,6.29,,
 43670,Kukkonia Červená cibuľa s bylinkami,Trvanlivé,550 g,7.49,,
 1000043640,Kukkonia Chutney tekvicovo-jablkové,Trvanlivé,200 g,6.29,5.66,2026-12-17
@@ -4252,13 +4254,12 @@ id,product,category,pack,price,sale_price,sale_until
 43648,Kukkonia Paprikový krém pálivý,Trvanlivé,100 g,4.49,,
 7076,Kukkonia Poľovnícka klobása s jelením mäsom,Údeniny a lahôdky,280 g,4.39,,
 43666,Kukkonia Rezance široké,Trvanlivé,400 g,2.29,,
-43936,Kukkonia Rusle zeleninové,Trvanlivé,550 g,7.49,,
 43656,Kukkonia Rusle zeleninové pikantné,Trvanlivé,550 g,7.49,,
 42656,Kukkonia Smotana kyslá 20%,Mliečne a chladené,1 kg,4.99,,
 43652,Kukkonia Višňový lekvár,Trvanlivé,200 g,6.19,,
 47024,Kukurica vakuovaná predvarená,Ovocie a zelenina,400 g,2.59,,
 29570,Kuracia pečeň,Mrazené,500 g,1.39,,
-16874,"Kuracia pečeň, mrazená",Mrazené,500 g,1.65,,
+16874,"Kuracia pečeň, mrazená",Mrazené,380 g,1.25,,
 26984,Kuracia polievková zmes,Mrazené,1 kg,2.49,,
 17424,Kurča bez drobkov,Mrazené,"1,1 kg",3.89,,
 17426,Kurča bez drobkov,Mrazené,"1,2 kg",4.19,,
@@ -4324,7 +4325,6 @@ id,product,category,pack,price,sale_price,sale_until
 30220,La Lorraine Kaiserka cereálna klasik,Pekáreň a cukráreň,60 g,0.29,,
 44276,La Lorraine Kaiserka natural klasik,Pekáreň a cukráreň,65 g,0.25,,
 36266,La Lorraine Moravský koláč tvarohovo-lekvárový,Pekáreň a cukráreň,30 g,0.77,,
-30210,La Lorraine Muffin s čokoládou,Pekáreň a cukráreň,100 g,1.59,,
 30208,La Lorraine Muffin s vanilkovou príchuťou,Pekáreň a cukráreň,100 g,1.59,,
 30224,La Lorraine Toskánska bageta malá klasik,Pekáreň a cukráreň,80 g,0.35,,
 26548,La Marea Tuniak v paradajkovej omáčke 3x80 g,Trvanlivé,240 g,4.59,,
@@ -4407,6 +4407,7 @@ id,product,category,pack,price,sale_price,sale_until
 13662,"Landhof die Ohne Vegánsky nárez, jemný",Zdravie a životný štýl,80 g,2.79,,
 44382,Langusta celá,Mrazené,490 g,26.95,,
 672,Larios 12 Premium Gin 40%,Nápoje,700 ml,19.49,,
+914,"Larios Rose 37,5% ovocný gin",Nápoje,700 ml,19.49,,
 4930,Lavazza Caffe Espresso káva zrnková,Nápoje,500 g,19.99,14.99,2026-12-04
 2214,Lavazza Caffe espresso mletá káva,Nápoje,250 g,11.99,8.99,2026-12-04
 51990,Lavazza Cappuccino,Mliečne a chladené,220 ml,2.09,,
@@ -4522,6 +4523,7 @@ id,product,category,pack,price,sale_price,sale_until
 8662,Leon Slovenská Borovička 40%,Nápoje,1 l,13.99,,
 41122,Leon Tuzemský um 35%,Nápoje,500 ml,6.59,,
 8614,Leon Tuzemský Um 35%,Nápoje,1 l,10.99,,
+8608,Leon V 35 Liehovina 35%,Nápoje,1 l,12.99,,
 9262,Leon V35 liehovina 35%,Nápoje,500 ml,6.59,,
 55318,"Leros Voňavé Vianoce, čajová kazeta",Nápoje,,8.79,,
 44808,Levandéria Tomášikovo Levanduľový sirup,Nápoje,500 ml,12.49,,
@@ -4531,7 +4533,7 @@ id,product,category,pack,price,sale_price,sale_until
 23226,Levmilk Babička Tvaroh mäkký,Mliečne a chladené,250 g,1.95,1.49,2026-12-01
 18916,Levmilk Babička Tvaroh tučný,Mliečne a chladené,250 g,2.69,1.79,2026-12-01
 5660,Levmilk Niva originál delaktózovaná,Mliečne a chladené,130 g,2.49,,
-14016,Levmilk Niva Originál porcie 50%,Mliečne a chladené,120 g,1.74,,
+14016,Levmilk Niva Originál porcie 50%,Mliečne a chladené,140 g,2.03,,
 14018,Levmilk Niva Originál Zlatá porcia 55%,Mliečne a chladené,130 g,2.99,,
 23310,Levmilk Niva tavený syr črievko,Mliečne a chladené,100 g,1.49,,
 5142,Levmilk Tekov Delaktózovaný syr neúdený blok,Mliečne a chladené,200 g,4.49,,
@@ -4738,6 +4740,7 @@ id,product,category,pack,price,sale_price,sale_until
 29204,Lyofilizované - mrazom sušené paradajky,Trvanlivé,50 g,9.39,,
 19696,M-Snacks Kukuričné chrumky nesolené,Trvanlivé,100 g,1.09,,
 36648,M. CHAPOUTIER Belleruche,Nápoje,750 ml,13.99,11.29,2026-12-01
+44040,M&M'S Chocolate dražé s mliečnou čokoládou,Trvanlivé,200 g,3.79,,
 26770,Macallan 12 y.o. 40 %,Nápoje,700 ml,129.99,,
 3662,Madeta Balkánsky syr,Mliečne a chladené,115 g,1.85,,
 44596,Madeta Blaťácké zlato original 48%,Mliečne a chladené,120 g,3.29,,
@@ -4833,6 +4836,7 @@ id,product,category,pack,price,sale_price,sale_until
 38996,Maina Panettone Zuppa Inglese s krémom,Pekáreň a cukráreň,750 g,17.49,,
 7324,Maldon Morská soľ,Trvanlivé,250 g,6.39,,
 7302,Maldon Morská soľ údená,Trvanlivé,125 g,7.19,,
+2862,Malfy Gin Arancie 41%,Nápoje,700 ml,32.99,27.99,2026-12-01
 506,Malfy Gin Original 41%,Nápoje,700 ml,29.99,24.99,2026-12-04
 38808,"Malfy Gin Rosa 41% + pohár 1ks, darčekové balenie",Nápoje,700 ml,34.99,,
 8738,Malfy Limone 41%,Nápoje,700 ml,29.99,,
@@ -4843,6 +4847,7 @@ id,product,category,pack,price,sale_price,sale_until
 20178,Malossol Perly z jesetera,Mäso a ryby,50 g,9.19,,
 26044,Mamma crumbs Panko Strúhanka,Pekáreň a cukráreň,1 kg,5.79,,
 49396,Mamma crumbs Premium Panko strúhanka XXL,Pekáreň a cukráreň,1 kg,5.79,,
+26590,"Mandarínky Bollo, jutové vrecko",Ovocie a zelenina,"1,5 kg",5.89,,
 27504,"Mandarínky, sieť",Ovocie a zelenina,1 kg,2.69,,
 7918,"Mango ""Ready to Eat""",Ovocie a zelenina,,2.59,,
 7996,"Mango Palmer/Kent, čerstvé, 2ks",Ovocie a zelenina,2 ks,3.29,,
@@ -4858,7 +4863,6 @@ id,product,category,pack,price,sale_price,sale_until
 12914,Manner Napolitánky kokos,Trvanlivé,400 g,5.19,,
 38722,Manner Napolitánky orech,Trvanlivé,75 g,1.19,,
 11620,Manner Rum hearts wafers,Trvanlivé,300 g,4.79,,
-12940,Manner Schoko brownie napolitánky,Trvanlivé,400 g,5.19,,
 470,Manner Snack minis chocolate,Trvanlivé,300 g,4.79,,
 27794,Manner Snack mliečne s čokoládou 5x 25 g,Trvanlivé,125 g,3.59,,
 12942,Manner Tortičky napolitánky,Trvanlivé,400 g,5.19,,
@@ -4934,14 +4938,13 @@ id,product,category,pack,price,sale_price,sale_until
 17724,Marlenka Torta kakaová,Pekáreň a cukráreň,800 g,13.99,,
 52378,Marlenka Viedenské medové guličky,Pekáreň a cukráreň,235 g,7.19,,
 29932,"Mars Bounty čokoládová tyčinka s kokosom (2X28,5g)",Trvanlivé,57 g,1.05,,
+4290,Mars Čokoládová tyčinka s nugátom a karamelom,Trvanlivé,51 g,0.95,,
 33260,Mars Ice Cream 6x40g,Mrazené,240 g,6.89,,
 45124,Mars Milky Way,Trvanlivé,20 g,0.8,,
-1000045124,Mars Milky Way,Trvanlivé,20 g,0.8,0.72,2026-12-13
+1000045124,Mars Milky Way,Trvanlivé,20 g,0.8,0.65,2026-12-13
 19784,Mars Snickers tyčinka,Trvanlivé,50 g,0.95,,
 19770,Mars Snickers tyčinky (3x50g),Trvanlivé,150 g,2.89,,
-48310,Marsen Gin BIO 42%,Nápoje,700 ml,24.99,,
 47554,Marsen GIN Original 42%,Nápoje,700 ml,19.99,,
-47556,Marsen GIN Pink 38%,Nápoje,700 ml,19.99,,
 38886,"Marsen Gin Pink 38% + pohár 1ks, darčekové balenie",Nápoje,700 ml,24.99,,
 38820,"Marsen Hruškovica 42% + pohár 1ks, darčekové balenie",Nápoje,500 ml,24.99,,
 27830,"Marsen Hruškovica Williams 42,3%",Nápoje,500 ml,32.99,,
@@ -4951,6 +4954,7 @@ id,product,category,pack,price,sale_price,sale_until
 39202,Marsen Marhuľovica Selection 40%,Nápoje,700 ml,29.99,,
 27832,"Marsen Marhuľovica Veľkopopovická 42,3%",Nápoje,500 ml,32.99,,
 27836,"Marsen Slivovica 42,3%",Nápoje,500 ml,27.99,,
+55536,Marsen Slivovica Likér,Nápoje,500 ml,18.49,,
 39204,Marsen Slivovica Selection 40%,Nápoje,700 ml,29.99,,
 27840,Marsen Traditional hruškovica 42%,Nápoje,700 ml,22.99,,
 27842,Marsen Traditional marhuľovica 42%,Nápoje,700 ml,22.99,,
@@ -4958,6 +4962,7 @@ id,product,category,pack,price,sale_price,sale_until
 55542,Marsen Višňovica Likér,Nápoje,500 ml,18.49,,
 27838,Marsen Vodka 40%,Nápoje,700 ml,17.49,,
 47558,Marsen Vodka Grape Spirit 40%,Nápoje,700 ml,21.99,,
+27850,Martell Blue Swift 40%,Nápoje,700 ml,78.99,,
 8674,Martell V.S. 40%,Nápoje,700 ml,33.99,,
 8418,Martini Asti sekt,Nápoje,750 ml,12.99,,
 35818,Martini Bianco,Nápoje,1 l,13.99,,
@@ -4968,14 +4973,15 @@ id,product,category,pack,price,sale_price,sale_until
 33742,Martini Vibrante Aperitivo nealko,Nápoje,750 ml,12.99,,
 44328,Masago oranžové ikry,Mrazené,500 g,12.49,,
 42062,Masciarelli Montepulciano d’Abruzzo,Nápoje,750 ml,14.49,,
-1000055292,Maso Klouda Hovädzie párky bez dusitanov,Údeniny a lahôdky,230 g,3.79,3.41,2026-12-01
-55292,Maso Klouda Hovädzie párky bez dusitanov,Údeniny a lahôdky,230 g,3.79,,
+1000055292,Maso Klouda Hovädzie párky bez dusitanov,Údeniny a lahôdky,200 g,3.3,1.81,2026-12-01
+55292,Maso Klouda Hovädzie párky bez dusitanov,Údeniny a lahôdky,200 g,3.3,,
+1000055236,Maso Klouda Klobása so syrom a jalapeño,Údeniny a lahôdky,220 g,3.52,1.41,2026-12-01
 55236,Maso Klouda Klobása so syrom a jalapeño,Údeniny a lahôdky,220 g,3.52,,
-1000055600,Maso Klouda Párky pre deti bez dusitanov,Údeniny a lahôdky,290 g,4.06,3.65,2026-12-01
+1000055600,Maso Klouda Párky pre deti bez dusitanov,Údeniny a lahôdky,290 g,4.06,2.23,2026-12-01
 55600,Maso Klouda Párky pre deti bez dusitanov,Údeniny a lahôdky,290 g,4.06,,
 55234,Maso Klouda Špekáčiky bez dusitanov,Údeniny a lahôdky,500 g,6,,
-1000055234,Maso Klouda Špekáčiky bez dusitanov,Údeniny a lahôdky,500 g,6,5.4,2026-12-01
-1000055080,Maso Klouda Šunka bez pridaných dusitanov,Údeniny a lahôdky,100 g,1.89,1.7,2026-12-02
+1000055234,Maso Klouda Špekáčiky bez dusitanov,Údeniny a lahôdky,500 g,6,3.18,2026-12-01
+1000055080,Maso Klouda Šunka bez pridaných dusitanov,Údeniny a lahôdky,100 g,1.89,1.04,2026-12-02
 55080,Maso Klouda Šunka bez pridaných dusitanov,Údeniny a lahôdky,100 g,1.89,,
 12630,Masox slepačí 6 kociek,Trvanlivé,60 g,1.25,,
 42660,Master Gourmet Rastlinná šľahačka na varenie a šľahanie,Mliečne a chladené,1 l,4.49,,
@@ -5006,7 +5012,6 @@ id,product,category,pack,price,sale_price,sale_until
 5748,Matylda BIO Tvaroh a smotanový jogurt jahoda,Mliečne a chladené,125 g,1.05,,
 3174,Matylda BIO Tvaroh a smotanový jogurt vanilka,Mliečne a chladené,125 g,1.05,,
 15538,Matysak Frankovka modrá,Nápoje,1 l,4.89,,
-31104,"Matysak Frankovka Modrá rosé - ružové, tiché víno",Nápoje,250 ml,2.39,,
 25144,Matysak Frizzante ružové,Nápoje,751 ml,5.49,,
 8390,Matysak Frizzante víno biele,Nápoje,250 ml,2.39,,
 25142,Matysak Frizzante víno ružové,Nápoje,250 ml,2.39,,
@@ -5018,11 +5023,10 @@ id,product,category,pack,price,sale_price,sale_until
 15692,Matysak Prediction Rizling vlašský neskorý zber,Nápoje,750 ml,7.59,,
 15694,Matysak Prediction Rulandské šedé,Nápoje,750 ml,7.59,,
 15696,Matysak Prediction Sauvignon,Nápoje,750 ml,7.59,,
-40760,Matysak Rizling vlašský,Nápoje,1 l,5.29,,
+46296,Matysak Prestige Tramín červený,Nápoje,750 ml,11.99,,
 15342,Matysak Selection Cabernet Sauvignon Rosé,Nápoje,750 ml,6.19,,
 15344,Matysak Selection Chardonnay,Nápoje,750 ml,6.19,,
 14678,Matysak Selection Iršai Oliver,Nápoje,750 ml,6.19,,
-14688,Matysak Selection Modrý Portugal,Nápoje,750 ml,6.19,,
 14680,Matysak Selection Rizling rýnsky,Nápoje,750 ml,6.19,,
 16248,Matysak Selection Rulandské šedé,Nápoje,750 ml,6.19,,
 14686,Matysak Selection Tramín červený,Nápoje,750 ml,6.19,,
@@ -5151,7 +5155,7 @@ id,product,category,pack,price,sale_price,sale_until
 29732,Mecom Kriváň saláma,Údeniny a lahôdky,900 g,10.79,,
 7160,Mecom Kuriatko saláma,Údeniny a lahôdky,350 g,1.65,,
 38542,Mecom Moravské mäso 1/2 vákuovo balené,Údeniny a lahôdky,1 kg,9.29,7.89,2026-12-01
-53692,Mecom Obyčajné párky (62% mäsa),Údeniny a lahôdky,"1,26 kg",6.29,,
+53692,Mecom Obyčajné párky (62% mäsa),Údeniny a lahôdky,1 kg,4.99,,
 29894,Mecom Pekelne pálivá saláma,Údeniny a lahôdky,600 g,8.19,,
 6804,Mecom Strážovská saláma,Údeniny a lahôdky,700 g,5.89,,
 6730,Mecom Ščipák humenský,Údeniny a lahôdky,470 g,5.89,,
@@ -5160,10 +5164,11 @@ id,product,category,pack,price,sale_price,sale_until
 9192,"Medovina Apimed Slovenská Medovina 13,5%",Nápoje,750 ml,14.99,,
 9194,"Medovina Apimed Staroslovanská Medovina tmavá 13,5%",Nápoje,750 ml,14.99,,
 9196,"Medovina Apimed Trnavská Medovina 13,5%",Nápoje,750 ml,14.99,,
+11822,Medusa Cesare Paradajky sušené,Trvanlivé,500 g,7.99,5.99,2026-12-04
 16786,Medvedia Krv červená,Nápoje,750 ml,4.49,,
 32934,Medzibodrozie Bravčová škvarená masť,Údeniny a lahôdky,500 g,2.99,,
 37126,Medzibodrozie Chlmecká saláma,Údeniny a lahôdky,700 g,5.59,,
-32936,Medzibodrozie Klobása údená pikantná (85% mäsa),Údeniny a lahôdky,970 g,10.18,,
+32936,Medzibodrozie Klobása údená pikantná (85% mäsa),Údeniny a lahôdky,1 kg,10.49,,
 23808,Medzibodrozie Medzibrožské safaládky,Údeniny a lahôdky,2 kg,14.38,,
 32932,Medzibodrozie Premium párky,Údeniny a lahôdky,1 kg,9.99,,
 22848,Medzibodrožie Bravčové oškvarky,Údeniny a lahôdky,250 g,3.99,,
@@ -5182,10 +5187,10 @@ id,product,category,pack,price,sale_price,sale_until
 49502,Mellos Tymián & Mäta,Nápoje,330 ml,2.99,,
 49500,Mellos Zázvor & Citrón,Nápoje,330 ml,2.99,,
 43442,"Melón Cantaloupe, 1ks",Ovocie a zelenina,"1,37 kg",4.92,,
-14066,Melón cukrový žltý,Ovocie a zelenina,"1,28 kg",4.21,3.44,2026-12-01
+14066,Melón cukrový žltý,Ovocie a zelenina,"1,21 kg",3.98,3.25,2026-12-01
 4320,Melón Galia,Ovocie a zelenina,"1,3 kg",4.54,,
-4318,Melón Piel de Sapo,Ovocie a zelenina,1 kg,3.09,,
-18660,Melón vodový bezsemenný,Ovocie a zelenina,"4,34 kg",10.81,,
+4318,Melón Piel de Sapo,Ovocie a zelenina,"1,7 kg",5.25,,
+18660,Melón vodový bezsemenný,Ovocie a zelenina,"4,6 kg",11.45,,
 5108,Mélusine Buchette chévre kozí syr s bielou plesňou,Mliečne a chladené,180 g,4.49,,
 52626,Mentos CleanBreath Peppermint cukríky,Trvanlivé,21 g,1.39,,
 6182,Menu Gold Chia semienka,Trvanlivé,250 g,2.79,,
@@ -5195,6 +5200,7 @@ id,product,category,pack,price,sale_price,sale_until
 50502,Menu Gold Ryža Basmati,Trvanlivé,500 g,2.19,,
 50492,Menu Gold Ryža Hom Mali,Trvanlivé,500 g,1.55,,
 34182,MENU Salsa Bruschetta Mia,Trvanlivé,830 g,7.39,,
+3692,Merci 4 druhy špecialít na mliečnu čokoládu,Trvanlivé,250 g,6.79,,
 11468,Merci Mix almond,Trvanlivé,250 g,6.79,,
 16056,Merci Tabuľková čokoláda extra horká 72%,Trvanlivé,100 g,3.59,,
 11758,Merci Tabuľková čokoláda kávová,Trvanlivé,100 g,3.59,,
@@ -5207,12 +5213,14 @@ id,product,category,pack,price,sale_price,sale_until
 35406,Metaxa Ginger & Lime 5%,Nápoje,250 ml,3.79,,
 9004,Metaxa Grande Fine 2 40%,Nápoje,700 ml,78.99,,
 50406,Metaxa Peach Spritz 5%,Nápoje,250 ml,3.79,,
+28456,Metaxa Private Reserve 40%,Nápoje,700 ml,91.99,,
 40984,Meteoritky Barbecue snack,Trvanlivé,75 g,0.99,,
 40986,Meteoritky Sriracha a syr snack,Trvanlivé,75 g,0.99,,
 9652,Metro Chef Aljašská treska filety,Mrazené,900 g,9.99,,
 22636,"Metro Chef Americké brownies s čokoládovou ganache, 16 porcií",Mrazené,1 kg,24.99,,
 7680,Metro Chef Ananás kúsky,Mrazené,1 kg,6.99,,
 9350,Metro Chef Ananás presladený plátky,Trvanlivé,500 g,6.19,,
+18490,Metro Chef Ananás Sweet Gold,Ovocie a zelenina,"1,6 kg",4.19,,
 1102,Metro Chef Arašidy pražené nesolené,Trvanlivé,1 kg,6.59,,
 13044,Metro Chef Arašidy pražené solené,Trvanlivé,750 g,6.49,,
 15706,Metro Chef Artičoky krájané,Trvanlivé,425 g,3.49,,
@@ -5227,6 +5235,7 @@ id,product,category,pack,price,sale_price,sale_until
 3082,"Metro Chef Bagety svetlé 12x75g, na dopečenie",Pekáreň a cukráreň,900 g,4.39,,
 16516,"Metro Chef Bagety svetlé 6x140 g, na dopečenie",Pekáreň a cukráreň,840 g,4.49,,
 40832,Metro Chef Baking spray,Trvanlivé,600 ml,5.09,,
+29674,Metro Chef Baklažán,Ovocie a zelenina,,1.79,,
 1628,Metro Chef Balsamico krém ocot,Trvanlivé,500 ml,3.89,,
 48824,Metro Chef Balsamico ocot,Trvanlivé,1 l,4.99,,
 21158,Metro Chef Balsamico vínny ocot v spreji,Trvanlivé,250 ml,3.09,,
@@ -5264,14 +5273,14 @@ id,product,category,pack,price,sale_price,sale_until
 47308,Metro Chef Camembert Bites,Mrazené,1 kg,14.49,,
 48938,"Metro Chef Celozrnná tortilla 30 cm, 15 ks",Pekáreň a cukráreň,"1,37 kg",5.89,,
 2866,Metro Chef Cibuľové krúžky obaľované,Mrazené,1 kg,7.99,,
-37334,"Metro Chef Citrón Primofiori, 1ks",Ovocie a zelenina,150 g,0.58,,
+37334,"Metro Chef Citrón Primofiori, 1ks",Ovocie a zelenina,160 g,0.62,,
 19048,"Metro Chef Citrón sorbet 2,5l",Mrazené,"2,5 l",11.99,,
 33474,Metro Chef Citrónový koláč,Mrazené,840 g,12.99,,
 32324,Metro Chef Citróny džúsové,Ovocie a zelenina,5 kg,14.99,,
 2886,Metro Chef Cream Cheese Jalapeños,Mrazené,1 kg,15.99,,
 42662,Metro Chef Creme Dual UHT 25% tuku,Mliečne a chladené,1 l,4.99,,
 56346,Metro Chef Criss Cross extra chrumkavé hranolky,Mrazené,"2,5 kg",10.49,,
-37486,"Metro Chef Cuketa zelená, 1ks",Ovocie a zelenina,280 g,0.61,,
+37486,"Metro Chef Cuketa zelená, 1ks",Ovocie a zelenina,260 g,0.57,,
 8034,Metro Chef Čalamáda pikantná,Ovocie a zelenina,750 g,2.59,,
 8032,"Metro Chef Čalamáda, vanička",Ovocie a zelenina,750 g,2.59,,
 56348,Metro Chef Černice,Mrazené,1 kg,7.39,,
@@ -5375,7 +5384,7 @@ id,product,category,pack,price,sale_price,sale_until
 15460,Metro Chef Kapary fines,Trvanlivé,700 g,4.69,,
 8124,Metro Chef Kapusta kvasená biela 85%,Ovocie a zelenina,1 kg,1.29,,
 1170,Metro Chef Kapusta kvasená červená,Ovocie a zelenina,1 kg,2.19,,
-54304,Metro Chef Kapusta pekinská,Ovocie a zelenina,"1,13 kg",2.02,1.57,2026-12-01
+54304,Metro Chef Kapusta pekinská,Ovocie a zelenina,"1,09 kg",1.95,1.52,2026-12-01
 1604,Metro Chef Karamelový topping,Trvanlivé,1 kg,9.89,,
 22454,"Metro Chef Kardamón mletý, dóza",Trvanlivé,160 g,22.99,,
 22472,"Metro Chef Kari korenie, dóza",Trvanlivé,140 g,4.29,,
@@ -5506,7 +5515,7 @@ id,product,category,pack,price,sale_price,sale_until
 19842,Metro Chef Nite údené,Mliečne a chladené,500 g,7.89,,
 26246,Metro Chef Nitran saláma plátky,Údeniny a lahôdky,500 g,7.49,,
 2614,Metro Chef Olivový olej extra virgin,Trvanlivé,1 l,11.49,,
-14014,Metro Chef Oravská slanina vákuovo balená (96% mäso),Údeniny a lahôdky,350 g,4.02,,
+14014,Metro Chef Oravská slanina vákuovo balená (96% mäso),Údeniny a lahôdky,600 g,6.89,,
 3900,"Metro Chef Oregano čerstvé, vanička",Ovocie a zelenina,30 g,1.95,,
 22426,Metro Chef Oregano drvené,Trvanlivé,37 g,2.79,,
 22442,Metro Chef Oregáno drvené,Trvanlivé,65 g,9.89,,
@@ -5625,8 +5634,8 @@ id,product,category,pack,price,sale_price,sale_until
 4038,"Metro Chef Šalvia čerstvá, balenie",Ovocie a zelenina,100 g,2.89,,
 4036,"Metro Chef Šalvia čerstvý, zväzok",Ovocie a zelenina,100 g,2.99,,
 7954,Metro Chef Šampiňóny biele,Ovocie a zelenina,250 g,1.39,,
-2788,Metro Chef Šampiňóny hnedé,Ovocie a zelenina,1 kg,5.69,,
 7956,Metro Chef Šampiňóny hnedé,Ovocie a zelenina,250 g,1.45,,
+2788,Metro Chef Šampiňóny hnedé,Ovocie a zelenina,1 kg,5.69,,
 7908,Metro Chef Šampiňóny Portobello,Ovocie a zelenina,400 g,2.69,,
 22466,Metro Chef Škorica mletá,Trvanlivé,150 g,6.39,,
 1578,Metro Chef Šľahačka v spreji 35%,Mliečne a chladené,500 ml,6.59,,
@@ -5719,7 +5728,7 @@ id,product,category,pack,price,sale_price,sale_until
 18936,Metro Premium Mozzarella di Bufala Campana,Mliečne a chladené,500 g,13.49,,
 18940,Metro Premium Mozzarella di Bufala Campana DOP,Mliečne a chladené,125 g,2.99,,
 18938,Metro Premium Mozzarella di Bufala Campana DOP,Mliečne a chladené,250 g,7.39,,
-14116,Metro Premium Tradičná Oravská slanina s rascou (97% mäso),Údeniny a lahôdky,440 g,5.72,,
+14116,Metro Premium Tradičná Oravská slanina s rascou (97% mäso),Údeniny a lahôdky,510 g,6.62,,
 14118,Metro Premium Údená gazdovská slanina (97% mäso),Údeniny a lahôdky,510 g,6.62,,
 6796,Metro Premium Viedenské párky (85% obsahu mäsa),Údeniny a lahôdky,550 g,7.99,,
 6772,Metro Premium Viedenské párky so syrom (75% mäsa),Údeniny a lahôdky,550 g,7.99,,
@@ -5750,7 +5759,6 @@ id,product,category,pack,price,sale_price,sale_until
 11540,Milka Choco Stix sušienky,Trvanlivé,112 g,2.49,,
 11770,Milka Choco&Cake jemné pečivo s kúskami mliečnej čokolády a náplňou s čokoládou,Trvanlivé,175 g,2.79,1.99,2026-12-01
 24408,Milka Mikuláš,Trvanlivé,45 g,2.59,,
-52980,Milka Mikuláš s dražé,Trvanlivé,56 g,4.69,,
 38644,Milka Mini Snow Balls,Trvanlivé,100 g,4.09,,
 37382,Milka Mixovaný balíček,Trvanlivé,126 g,8.99,,
 52974,Milka MMMAX Biscoff čokoláda,Trvanlivé,275 g,4.99,,
@@ -5768,6 +5776,7 @@ id,product,category,pack,price,sale_price,sale_until
 11678,Milka Sensation Cookies All Choco kakaové sušienky s mäkkým stredom a kúskami mliečnej čokolády,Trvanlivé,156 g,2.89,,
 11680,"Milka Sensations Cookie Oreo kakaové sušienky s kúskami mliečnej čokolády, náplňou s vanilkovou príchuťou",Trvanlivé,156 g,2.89,,
 2130,Milka Sensations Cookies sušienky s kúskami mliečnej čokolády a s náplňou s mliečnou čokoládou,Trvanlivé,156 g,2.79,,
+24412,Milka Snehuliak čokoládový,Trvanlivé,50 g,2.89,,
 16074,Milka Strawberry mliečna čokoláda z alpského mlieka s krémovou náplňou s jahodovou príchuťou,Trvanlivé,100 g,2.09,1.49,2026-12-01
 29342,Milka Tabuľková čokoláda biela,Trvanlivé,90 g,2.19,1.59,2026-12-01
 29360,Milka Tabuľková čokoláda drvený orech,Trvanlivé,90 g,1.89,,
@@ -5776,7 +5785,7 @@ id,product,category,pack,price,sale_price,sale_until
 37702,Milka Tender Winter čokoláda,Trvanlivé,90 g,2.19,,
 29860,Milka Tyčinka Leo s oblátkami z mliečnej čokolády,Trvanlivé,33 g,0.98,,
 29802,Milka Tyčinka Oreo s kúskami sušienok v mliečnej čokoláde,Trvanlivé,37 g,1.09,,
-1000029802,Milka Tyčinka Oreo s kúskami sušienok v mliečnej čokoláde,Trvanlivé,37 g,1.09,0.98,2026-12-14
+1000029802,Milka Tyčinka Oreo s kúskami sušienok v mliečnej čokoláde,Trvanlivé,37 g,1.09,0.78,2026-12-14
 30636,Milka Vanilla nanuk,Mrazené,90 ml,2.49,,
 36712,Milka Vianočný domček,Trvanlivé,70 g,6.29,,
 38670,Milka Vianočný tanier,Trvanlivé,198 g,11.99,,
@@ -5861,7 +5870,6 @@ id,product,category,pack,price,sale_price,sale_until
 5424,Minus L Toast tavený syr plátky bez laktózy (40% tuku),Mliečne a chladené,200 g,4.19,,
 2722,"Mionetto Alcohol Free 0,5%",Nápoje,750 ml,8.29,,
 28584,Mionetto Aperitivo 11%,Nápoje,500 ml,12.99,,
-57074,Mionetto Luxury Prosecco Valdobbiadene DOCG Brut,Nápoje,750 ml,12.19,,
 56878,Mionetto Prosecco Brut Partypack 6x200ml,Nápoje,"1,2 l",19.49,,
 10066,Mionetto Prosecco Frizzante,Nápoje,750 ml,9.89,,
 3086,Mionetto Prosecco Rosé,Nápoje,750 ml,10.49,,
@@ -5879,6 +5887,7 @@ id,product,category,pack,price,sale_price,sale_until
 15008,Miro Fondrk Hron červené víno,Nápoje,750 ml,19.49,,
 31494,Miro Fondrk Riesling,Nápoje,750 ml,13.99,,
 31496,Miro Fondrk Tramín červený Orange,Nápoje,750 ml,17.99,,
+15006,Miroslav Dudo - Vmd Devín výber z hrozna,Nápoje,750 ml,13.99,,
 14998,Miroslav Dudo - Vmd Dunaj,Nápoje,750 ml,15.49,,
 49750,Miroslav Dudo - Vmd Rulandské modré,Nápoje,750 ml,11.99,,
 28856,Miroslav Dudo - Vmd Sauvignon 2021,Nápoje,750 ml,11.99,,
@@ -5942,7 +5951,6 @@ id,product,category,pack,price,sale_price,sale_until
 35910,Mixit BIO Cereálie Peep Peep-Vanilka,Zdravie a životný štýl,280 g,7.69,,
 35976,Mixit Creamy Oats - Minútové ovsené vločky,Trvanlivé,750 g,4.89,,
 35988,Mixit Créme boule - Double chocolate,Trvanlivé,30 g,1.15,,
-1000035988,Mixit Créme boule - Double chocolate,Trvanlivé,30 g,1.15,1.03,2026-12-15
 35986,Mixit Créme boule - Love Berry,Trvanlivé,30 g,1.15,,
 35982,Mixit Créme boule - Pistachio Mio,Trvanlivé,30 g,1.15,,
 56034,Mixit Créme boule – à la Vaječný likér,Trvanlivé,30 g,1.05,,
@@ -6087,6 +6095,8 @@ id,product,category,pack,price,sale_price,sale_until
 56904,Monin Sirup škorica,Nápoje,700 ml,13.99,,
 1634,Monin Sirup uhorka,Nápoje,700 ml,13.99,,
 6884,Monin Sirup vanille,Nápoje,1 l,15.99,,
+8948,Monkey 47 Schwarzwald Gin 47 %,Nápoje,500 ml,50.99,,
+24840,Monkey 47 Schwarzwald sloe gin 29%,Nápoje,500 ml,49.99,,
 39194,Monkey Shoulder 40% Scotch Whisky,Nápoje,1 l,52.99,44.39,2026-12-01
 8976,Monkey Shoulder Whisky 40%,Nápoje,700 ml,37.99,31.79,2026-12-01
 31932,Monoprix BIO Agávový sirup,Trvanlivé,350 g,5.39,,
@@ -6136,7 +6146,7 @@ id,product,category,pack,price,sale_price,sale_until
 31870,"Monoprix Biologique BIO káva Arabica Etiopia zo Sidama, kapsule",Nápoje,,4.39,,
 31866,"Monoprix Biologique BIO káva Arabica Inca z Peru, 10 kapsúl",Nápoje,,4.39,,
 31882,Monoprix Biologique BIO mätovo-zelený čaj,Nápoje,20 ks,2.39,,
-1000031860,Monoprix Biologique BIO mletá káva,Nápoje,250 g,6.49,2.6,2026-11-30
+1000031860,Monoprix Biologique BIO mletá káva,Nápoje,250 g,6.49,1.15,2026-11-30
 31860,Monoprix Biologique BIO mletá káva,Nápoje,250 g,6.49,2.89,2026-11-30
 31848,Monoprix Biologique BIO mletá káva bez kofeinu Latinská Amerika,Nápoje,250 g,9.99,,
 31850,Monoprix Biologique BIO mletá káva Kongo,Nápoje,250 g,6.49,,
@@ -6146,9 +6156,9 @@ id,product,category,pack,price,sale_price,sale_until
 31878,Monoprix Biologique BIO sypaný čaj Detox,Nápoje,50 g,5.69,,
 31884,Monoprix Biologique BIO zelený čaj,Nápoje,20 ks,2.39,,
 31948,Monoprix Boloňská omáčka,Trvanlivé,190 g,2.69,,
-1000032176,Monoprix Celozrnné lupienky,Trvanlivé,375 g,0.89,,
+1000032176,Monoprix Celozrnné lupienky,Trvanlivé,375 g,0.21,,
 32176,Monoprix Celozrnné lupienky,Trvanlivé,375 g,3.99,0.99,2026-12-14
-1000032180,Monoprix Celozrnné lupienky s červeným ovocím,Trvanlivé,300 g,4.22,,
+1000032180,Monoprix Celozrnné lupienky s červeným ovocím,Trvanlivé,300 g,2.06,,
 32180,Monoprix Celozrnné lupienky s červeným ovocím,Trvanlivé,300 g,4.69,,
 32158,Monoprix Celozrnné lupienky s kúskami čokolády,Trvanlivé,300 g,3.49,,
 32182,Monoprix Cereálie s čokoládovou náplňou,Trvanlivé,375 g,4.19,,
@@ -6199,7 +6209,8 @@ id,product,category,pack,price,sale_price,sale_until
 30456,Monte Zott sandwich 3 x 120 ml,Mrazené,120 ml,6.89,,
 46344,Montelciego Crianza rioja,Nápoje,750 ml,6.19,,
 46346,Montelciego Reserva rioja,Nápoje,750 ml,7.49,,
-39234,Montes Classic Series Merlot,Nápoje,750 ml,14.99,,
+39228,Montes Classic Series Cabernet Sauvignon,Nápoje,750 ml,14.99,,
+39232,Montes Classic Series Malbec,Nápoje,750 ml,14.99,,
 5750,Moravia Maslo bylinkové,Mliečne a chladené,125 g,2.29,,
 12270,Moravia Olé Tvaroh premium olešnícky,Mliečne a chladené,230 g,1.95,,
 2014,Moravia Olešnický tvaroh mäkký,Mliečne a chladené,230 g,1.95,,
@@ -6210,8 +6221,8 @@ id,product,category,pack,price,sale_price,sale_until
 18068,Morčacie prsia,Mrazené,1 kg,11.49,,
 18304,Morčacie stehno horné bez kosti a kože mrazené,Mrazené,"1,7 kg",15.11,,
 18308,Morčacie žalúdky mrazené,Mrazené,1 kg,6.19,,
-27250,Morka s drobkami,Mrazené,"4,4 kg",39.99,,
 27254,Morka s drobkami,Mrazené,"4,8 kg",39.99,,
+27250,Morka s drobkami,Mrazené,"4,4 kg",39.99,,
 25850,Morliny Kebab kurací,Údeniny a lahôdky,400 g,6.89,,
 50148,Morliny Kurací kebab v ochrannej atmosfére,Údeniny a lahôdky,350 g,6.49,,
 25852,Morliny Kuracie nugetky,Údeniny a lahôdky,350 g,3.59,,
@@ -6314,7 +6325,7 @@ id,product,category,pack,price,sale_price,sale_until
 34432,Naše maso BBQ omáčka,Trvanlivé,200 g,7.69,,
 34428,Naše maso Demi glace,Údeniny a lahôdky,160 g,15.99,,
 34398,Naše maso Hovädzí vývar,Údeniny a lahôdky,500 g,9.99,,
-1000043692,Naše maso Luncheon meat,Údeniny a lahôdky,360 g,9.99,8.99,2026-12-06
+1000043692,Naše maso Luncheon meat,Údeniny a lahôdky,360 g,9.99,8.69,2026-12-06
 43692,Naše maso Luncheon meat,Údeniny a lahôdky,360 g,9.99,,
 34430,Naše maso Pečené bravčové mäso,Trvanlivé,360 g,10.99,,
 34426,Naše maso Pečeňová paštéta,Trvanlivé,160 g,6.59,,
@@ -6440,7 +6451,6 @@ id,product,category,pack,price,sale_price,sale_until
 13128,Nestlé Cookie Crisp cereálie,Trvanlivé,450 g,5.19,,
 41578,Nestlé Cornflakes bezlepkové med a arašidy,Trvanlivé,400 g,5.49,,
 21808,Nestle Fitness Fitness Choco Banana cereálna tyčinka,Trvanlivé,23 g,0.79,0.59,2026-12-01
-1000021808,Nestle Fitness Fitness Choco Banana cereálna tyčinka,Trvanlivé,23 g,0.79,0.53,2026-12-12
 49912,Nestle Fitness Granola Crunchy oats,Trvanlivé,300 g,4.39,,
 49910,Nestle Fitness Granola Honey,Trvanlivé,300 g,4.39,,
 49908,Nestle Fitness Granola Chocolate Quinoa & Almonds,Trvanlivé,300 g,4.39,,
@@ -6487,7 +6497,6 @@ id,product,category,pack,price,sale_price,sale_until
 8760,"Nicolaus Vodka Extra jemná 37,5%",Nápoje,700 ml,10.49,,
 55148,Nicole Choco Salónky kakao a rum,Trvanlivé,300 g,2.39,,
 55144,Nicole Choco Salónky kokosové,Trvanlivé,300 g,2.39,,
-39516,Nik Weis Riesling Urban,Nápoje,750 ml,9.99,,
 31050,Nika Bryndza,Mliečne a chladené,125 g,1.79,,
 23484,Nika Bryndzová nátierka natur,Mliečne a chladené,130 g,1.79,1.19,2026-12-01
 29958,Nika Bryndzová nátierka s cesnakom,Mliečne a chladené,130 g,1.79,1.29,2026-12-01
@@ -6501,6 +6510,7 @@ id,product,category,pack,price,sale_price,sale_until
 18980,Nika Termix do vrecka vanilka,Mliečne a chladené,80 g,1.05,,
 10438,Nika Termix jahoda,Mliečne a chladené,90 g,0.75,,
 10436,Nika Termix kakao,Mliečne a chladené,90 g,0.61,,
+1000010436,Nika Termix kakao,Mliečne a chladené,90 g,0.61,0.2,2026-12-09
 10440,Nika Termix vanilka,Mliečne a chladené,90 g,0.61,,
 10354,Nika Tvaroháčik kakaový,Mliečne a chladené,80 g,0.89,,
 10390,Nika Tvaroháčik vanilkový,Mliečne a chladené,80 g,0.89,,
@@ -6514,6 +6524,7 @@ id,product,category,pack,price,sale_price,sale_until
 11720,NIMM 2 Soft cukríky,Trvanlivé,90 g,1.19,0.89,2026-12-01
 11724,NIMM 2 Werther's Original cukríky,Trvanlivé,90 g,1.19,,
 33728,Nimm2 Lolly lízatká,Trvanlivé,80 g,1.39,,
+36248,Nino Franco Rustico Prosecco DOC,Nápoje,750 ml,21.99,,
 5662,Niva Originál Gurmán porcie,Mliečne a chladené,130 g,2.59,,
 32336,Nocco BCAA Caribbean,Nápoje,330 ml,3.29,,
 32342,Nocco BCAA Miami Jahoda,Nápoje,330 ml,3.29,,
@@ -6525,7 +6536,7 @@ id,product,category,pack,price,sale_price,sale_until
 19650,Nord Svit Krvavnice klasické,Údeniny a lahôdky,400 g,3.69,,
 13188,Nord Svit Šarišské jaternice,Údeniny a lahôdky,400 g,3.69,,
 29884,Nord Svit Tradičné klobásky mini,Údeniny a lahôdky,250 g,6.79,,
-29882,Nord Svit Zlaté párky (93% mäsa),Údeniny a lahôdky,750 g,8.99,,
+29882,Nord Svit Zlaté párky (93% mäsa),Údeniny a lahôdky,740 g,8.87,,
 7004,Nord Svit Zlaté párky (93% mäsa),Údeniny a lahôdky,250 g,3.99,,
 20790,Novalim Bezgluténová bábovka v prášku,Zdravie a životný štýl,250 g,1.99,,
 12566,Novalim Bezlepková múčná zmes na jemné pečivo,Trvanlivé,1 kg,5.99,,
@@ -6674,7 +6685,7 @@ id,product,category,pack,price,sale_price,sale_until
 30982,Olma Olmíci jogurt jahodový s marshmallow Haribo Chamallows,Mliečne a chladené,111 g,0.76,0.59,2026-12-01
 37290,Olma Olmíci jogurt s cukríkmi Haribo,Mliečne a chladené,121 g,0.76,0.59,2026-12-01
 30986,Olma Olmíci piškotoví čokoláda,Mliečne a chladené,113 g,0.68,,
-1000030986,Olma Olmíci piškotoví čokoláda,Mliečne a chladené,113 g,0.68,0.61,2026-12-02
+1000030986,Olma Olmíci piškotoví čokoláda,Mliečne a chladené,113 g,0.68,0.44,2026-12-02
 30988,Olma Olmíci piškotoví vanilka,Mliečne a chladené,113 g,0.68,,
 37302,Olma Olmín,Mliečne a chladené,100 g,1.85,,
 45440,Olma Olmín na gril gyros,Mliečne a chladené,102 g,1.79,,
@@ -6716,6 +6727,7 @@ id,product,category,pack,price,sale_price,sale_until
 11550,Opavia Bochánky klasik Mäkké pečivo,Trvanlivé,140 g,2.49,,
 20886,Opavia Brumík Duo jahoda a vanilková príchuť,Trvanlivé,30 g,0.63,,
 30116,Opavia Brumík s čokoládovou náplňou,Trvanlivé,30 g,0.63,,
+52476,Opavia Brumík s čokoládovou náplňou autobus,Trvanlivé,300 g,7.29,,
 48788,Opavia Brumík s jahodovou náplňou,Trvanlivé,30 g,0.63,,
 30096,Opavia Brumík s mliečnou náplňou,Trvanlivé,30 g,0.63,,
 2684,Opavia Brumík Zima s čokoládovou náplňou,Trvanlivé,150 g,2.39,,
@@ -6724,7 +6736,6 @@ id,product,category,pack,price,sale_price,sale_until
 1284,Opavia Čokopiškoty so želé s pomarančovou príchuťou polomáčané v čokoláde,Trvanlivé,147 g,2.19,,
 1358,Opavia Čokopiškoty so želé s višňovou príchuťou polomáčané v čokoláde,Trvanlivé,147 g,2.19,,
 26358,Opavia Disko kakaové s mliečnou náplňou,Trvanlivé,169 g,2.39,,
-1000026358,Opavia Disko kakaové s mliečnou náplňou,Trvanlivé,169 g,2.39,2.15,2026-12-10
 18020,Opavia Fidorka Biela s čokoládovou náplňou žltá,Trvanlivé,30 g,0.77,0.59,2026-12-01
 18024,Opavia Fidorka Horká s čokoládovou náplňou hnedá,Trvanlivé,30 g,0.59,,
 3618,Opavia Fidorka Horká s orieškovou náplňou červená,Trvanlivé,30 g,0.59,,
@@ -6745,6 +6756,7 @@ id,product,category,pack,price,sale_price,sale_until
 33114,Opavia Piškoty,Trvanlivé,110 g,1.25,,
 17166,Opavia Sušienky Zlaté Spekulky škoricové sušienky,Trvanlivé,160 g,1.99,,
 50676,Opavia Tatranky čokoládové,Trvanlivé,47 g,0.47,,
+1000050676,Opavia Tatranky čokoládové,Trvanlivé,47 g,0.47,0.2,2026-12-29
 3672,Opavia Tradiční oplatky lieskovoorieškovo-čokoládové Oplatky Múka Harmony. Rodinné balenie,Trvanlivé,140 g,2.69,,
 3702,Opavia Zlaté Club sušienky maslové,Trvanlivé,140 g,1.55,,
 17054,Opavia Zlaté Derby,Trvanlivé,220 g,2.19,,
@@ -6777,11 +6789,11 @@ id,product,category,pack,price,sale_price,sale_until
 33120,Oreo Double Creme s vanilkovou príchuťou,Trvanlivé,160 g,1.69,,
 2512,Oreo Double sušienky s vanilkovou náplňou,Trvanlivé,170 g,2.39,1.69,2026-12-01
 30446,Oreo Nanuk,Mrazené,90 ml,2.59,,
-11772,Oreo Original sušienky s vanilkovou náplňou,Trvanlivé,176 g,1.69,,
 30048,Oreo Remix kakaové sušienky plnené vanilkovou a malinovou príchuťou,Trvanlivé,157 g,1.69,,
-26366,Oreo sušienky,Trvanlivé,110 g,1.29,1.19,2026-12-01
 26364,Oreo sušienky,Trvanlivé,44 g,0.69,,
+26366,Oreo sušienky,Trvanlivé,110 g,1.29,1.19,2026-12-01
 2368,Originální hospodské brambůrky Originálne Krčmárske zemiačiky solené,Trvanlivé,80 g,1.09,,
+24654,"Orion Adventný kalendár, biela čokoláda",Trvanlivé,85 g,6.49,,
 39324,Orion Arabesky želé celomáčané,Trvanlivé,247 g,8.69,,
 48804,Orion Banány oblátka,Trvanlivé,42 g,0.65,,
 17048,Orion Banány želé v čokoláde,Trvanlivé,60 g,1.39,,
@@ -6798,14 +6810,14 @@ id,product,category,pack,price,sale_price,sale_until
 49022,Orion Horká čokoláda na pečenie,Trvanlivé,90 g,1.85,,
 49042,Orion Kaštany pistácia,Trvanlivé,45 g,0.95,,
 49038,Orion Kofila latte tyčinka,Trvanlivé,34 g,0.89,,
-1000049038,Orion Kofila latte tyčinka,Trvanlivé,34 g,0.89,0.8,2026-12-05
+1000049038,Orion Kofila latte tyčinka,Trvanlivé,34 g,0.89,0.65,2026-12-05
 49036,Orion Kofila oblátka,Trvanlivé,42 g,0.65,,
 26180,Orion Kofila originál tyčinka,Trvanlivé,35 g,0.95,,
 17064,Orion Koko Kokosová tyčinka v mliečnej čokoláde,Trvanlivé,35 g,0.59,0.49,2026-12-01
 49034,Orion Koko oblátka,Trvanlivé,42 g,0.65,,
 26212,Orion Krájač na vajíčka,Domácnosť a záhrada,,6.99,,
 25594,Orion Ledové Kaštany,Trvanlivé,45 g,0.95,,
-1000025594,Orion Ledové Kaštany,Trvanlivé,45 g,0.95,0.85,2026-12-12
+1000025594,Orion Ledové Kaštany,Trvanlivé,45 g,0.95,0.84,2026-12-12
 26350,Orion Ledové Kaštany extra horké,Trvanlivé,45 g,0.95,,
 55510,Orion Legendy sladké,Trvanlivé,140 g,5.79,,
 49032,Orion Lentilky biela čokoláda,Trvanlivé,34 g,1,,
@@ -6829,8 +6841,12 @@ id,product,category,pack,price,sale_price,sale_until
 33644,Oshee Vitamínová voda Magnesium+B6 citrón-pomaranč,Nápoje,560 ml,1.69,,
 33646,Oshee Vitamínová voda Vitamíny&Minerály hrozno-pitaya,Nápoje,560 ml,1.69,,
 14888,OSTROŽOVIČ Cabernet Sauvignon Solaris,Nápoje,750 ml,9.79,,
+14890,OSTROŽOVIČ Furmint,Nápoje,750 ml,7.29,,
+14936,OSTROŽOVIČ Furmint Special výber z hrozna,Nápoje,750 ml,13.49,,
 14892,OSTROŽOVIČ Lipovina,Nápoje,750 ml,6.19,,
+14932,OSTROŽOVIČ Lipovina Solaris,Nápoje,750 ml,9.79,,
 14894,OSTROŽOVIČ Muškát žltý,Nápoje,750 ml,7.29,,
+15108,Ostrožovič Muškát žltý Saturnia slamové víno,Nápoje,375 ml,23.99,,
 14934,OSTROŽOVIČ Muškát žltý Solaris neskorý zber,Nápoje,750 ml,9.79,,
 14896,OSTROŽOVIČ Toccata polosladké,Nápoje,750 ml,6.19,,
 41072,OSTROŽOVIČ Tokaj 3 putňový,Nápoje,500 ml,23.99,,
@@ -6882,6 +6898,7 @@ id,product,category,pack,price,sale_price,sale_until
 5338,Palma Veto s tradičným maslom,Mliečne a chladené,450 g,1.69,,
 15986,Paloma Diatosta Minigrill Sucháre celozrnné,Pekáreň a cukráreň,90 g,1.59,,
 15984,Paloma Diatosta Minigrill Sucháre pšeničné,Pekáreň a cukráreň,90 g,1.59,,
+3690,Pampero Anivesario Rum 40%,Nápoje,700 ml,39.99,,
 9224,Pampero Selección Rum 40%,Nápoje,700 ml,30.99,,
 38942,Pán Zemiak Americké zemiaky blanšírované,Ovocie a zelenina,450 g,1.59,,
 41738,Pán Zemiak Cvikla blanšírovaná kocky,Ovocie a zelenina,450 g,1.29,,
@@ -6911,13 +6928,13 @@ id,product,category,pack,price,sale_price,sale_until
 7980,Papája čerstvá,Ovocie a zelenina,,4.99,,
 26584,Papája Formosa,Ovocie a zelenina,1 kg,9.89,,
 18358,Paprika biela,Ovocie a zelenina,500 g,2.39,,
-37840,Paprika biela 1ks,Ovocie a zelenina,60 g,0.21,,
-45354,Paprika červená kápia,Ovocie a zelenina,500 g,2.99,,
+37840,Paprika biela 1ks,Ovocie a zelenina,70 g,0.24,,
 3960,Paprika červená Ramiro,Ovocie a zelenina,2 ks,2.29,,
-37390,"Paprika červená, 1 ks",Ovocie a zelenina,110 g,0.49,,
+40266,"Paprika červená, 1ks",Ovocie a zelenina,110 g,0.49,,
 7758,"Paprika chilli mix, čerstvá, pálivosť 4,8,9",Ovocie a zelenina,50 g,1.89,,
 30720,Paprika mix,Ovocie a zelenina,"1,5 kg",7.04,,
-37484,"Paprika zelená, 1ks",Ovocie a zelenina,110 g,0.43,,
+57150,"Paprika Palermo červená, balená",Ovocie a zelenina,500 g,4.49,,
+37484,"Paprika zelená, 1ks",Ovocie a zelenina,120 g,0.47,,
 38350,Paradajka červená 1ks,Ovocie a zelenina,110 g,0.36,,
 30920,Paradajky cherry datľové Shaker žlté,Ovocie a zelenina,250 g,3.99,,
 8018,Paradajky cherry kríčkové,Ovocie a zelenina,500 g,4.99,,
@@ -6929,7 +6946,6 @@ id,product,category,pack,price,sale_price,sale_until
 23308,Parmareggio GranTerre syr tavené plátky,Mliečne a chladené,140 g,4.19,2.99,2026-12-04
 56364,Parmareggio Parmigiano Reggiano so strúhadlom,Mliečne a chladené,,13.99,,
 24976,Party Likér čokoláda 15%,Nápoje,500 ml,7.19,,
-26812,Party Likér vaječný 15%,Nápoje,500 ml,7.19,,
 28400,Party SLOVENSKÁ Marhuľa 40%,Nápoje,500 ml,9.69,,
 28402,Party SLOVENSKÁ Slivka 40%,Nápoje,500 ml,9.69,,
 7770,Passionfruit twinpack,Ovocie a zelenina,2 ks,2.39,,
@@ -6945,8 +6961,10 @@ id,product,category,pack,price,sale_price,sale_until
 22860,Paté Du Chef Kačacia paštéta,Údeniny a lahôdky,80 g,1.85,,
 56386,Paté Du Chef Kačacia paštéta s hľuzovkou,Údeniny a lahôdky,80 g,3.59,,
 56390,Paté Du Chef Kačacia paštéta s ríbezľami,Údeniny a lahôdky,80 g,3.59,,
+27172,Paté Du Chef Paštéta kačacia pečeň a Paštéta brusnicová - 2 x 80 g,Údeniny a lahôdky,160 g,5.19,,
 6828,Paté Du Chef Paštéta s brusnicami,Údeniny a lahôdky,125 g,2.19,,
 6848,Paté Du Chef Paštéta s kačacou pečeňou a portským vínom,Údeniny a lahôdky,125 g,2.19,,
+27012,Paté Du Chef Paštétová bonboniéra,Údeniny a lahôdky,150 g,4.59,,
 30180,Pâturages Brie syr s bielou plesňou na povrchu,Mliečne a chladené,500 g,9.99,,
 30178,Pâturages Brie syr s bielou plesňou na povrchu,Mliečne a chladené,1 kg,19.49,,
 55306,Paulaner Oktoberfest,Nápoje,500 ml,2.79,,
@@ -6963,6 +6981,7 @@ id,product,category,pack,price,sale_price,sale_until
 15448,Pavelka Pálava polosuché výber z hrozna,Nápoje,750 ml,12.99,,
 48242,Pavelka Pinot Gris výber z hrozna,Nápoje,750 ml,12.99,,
 15450,Pavelka Rizling rýnsky výber z hrozna,Nápoje,750 ml,12.99,,
+15452,Pavelka Tramín červený výber z hrozna,Nápoje,750 ml,12.99,,
 41066,Pavelka Zumberg Iršai Oliver,Nápoje,750 ml,7.89,,
 40752,Paw Patrol 100% džús broskyňa,Nápoje,200 ml,1.09,,
 40754,Paw Patrol 100% džús jablko,Nápoje,200 ml,1.09,,
@@ -7079,7 +7098,6 @@ id,product,category,pack,price,sale_price,sale_until
 48130,Peroni Nastro Azzurro,Nápoje,330 ml,1.39,,
 48132,"Peroni Nastro Azzurro 0,0%",Nápoje,330 ml,1.39,,
 46332,"Peroni Nastro Azzurro, vratná plechovka",Nápoje,330 ml,1.39,,
-28546,Perrier Jouët Grand Brut šampanské,Nápoje,750 ml,68.99,,
 35040,Perrier Minerálna voda 4x330ml,Nápoje,"1,32 l",7.59,,
 53400,Petržlen hladkolistý,Ovocie a zelenina,1 kg,6.59,,
 31006,"Petržlen hladkolistý, balený",Ovocie a zelenina,400 g,3.29,,
@@ -7166,7 +7184,6 @@ id,product,category,pack,price,sale_price,sale_until
 44986,Pinko Lactofree nanuková torta,Mrazené,615 ml,2.39,,
 37844,Piper-Heidsieck Cuvée Brut Champagne,Nápoje,750 ml,80.99,,
 16386,"Pipidu Vajcia, vel. M/L",Mliečne a chladené,10 ks,3.79,2.59,2026-12-01
-48254,Piquerito Tropical 35%,Nápoje,700 ml,25.99,,
 38900,"Piquero 40% + 2 poháriky, darčekové balenie",Nápoje,700 ml,44.99,,
 26802,Piquero 40% rum,Nápoje,700 ml,43.99,,
 36496,Piquero Rojo 40%,Nápoje,700 ml,41.99,,
@@ -7176,27 +7193,22 @@ id,product,category,pack,price,sale_price,sale_until
 11602,Piškóty špaldové,Trvanlivé,120 g,1.79,,
 7986,Pitahaya červená,Ovocie a zelenina,,8.99,,
 4072,Pitahaya červená,Ovocie a zelenina,,8.99,,
-28870,Pivnica Orechová Dunaj výber z hrozna,Nápoje,750 ml,14.99,,
-28838,Pivnica Orechová Svätovavrinecké,Nápoje,750 ml,8.29,,
+28832,Pivnica Orechová Chardonnay akostné víno,Nápoje,750 ml,8.39,,
 51290,Pizza Markýz Hanácka,Mrazené,540 g,6.49,,
 50338,Pizza Markýz Pikant,Mrazené,570 g,6.49,,
 51288,Pizza Markýz Salámová,Mrazené,560 g,6.49,,
 51286,Pizza Markýz Syrová,Mrazené,550 g,6.49,,
 50248,Pizza Markýz Šunková klasik,Mrazené,550 g,6.49,,
 34440,Pizza Nuova Ragù Bolognese,Trvanlivé,360 g,9.99,7.99,2026-12-04
-1000034436,Pizza Nuova Ragù Napoletano,Údeniny a lahôdky,360 g,10.49,7.73,2026-12-16
+1000034436,Pizza Nuova Ragù Napoletano,Údeniny a lahôdky,360 g,10.49,6.35,2026-12-16
 34436,Pizza Nuova Ragù Napoletano,Údeniny a lahôdky,360 g,10.49,8.59,2026-12-04
 34438,Pizza Nuova Sugo all'amatriciana,Údeniny a lahôdky,360 g,9.8,7.99,2026-12-04
 33884,Plantation Planteray Barbados Grande Réserve 40%,Nápoje,700 ml,27.99,,
-33886,Plantation Planteray Original Dark 40%,Nápoje,700 ml,25.99,,
-31950,Plantation Planteray XO 20th Anniversary 40%,Nápoje,700 ml,58.99,,
-45562,Planteray Cut & Dry 40%,Nápoje,700 ml,32.99,,
-48258,Planteray Original Dark pineapple 40%,Nápoje,700 ml,36.99,,
-50980,Planteray Sealander 40%,Nápoje,700 ml,40.99,,
 38880,"Planteray XO 40% + 2 poháre, darčekové balenie",Nápoje,700 ml,52.99,,
 11458,"Plh Diabeta Oblátka kokosová máčaná, DIA",Trvanlivé,34 g,0.72,,
 11460,Plh Diafabi Oblátka kakaová DIA,Trvanlivé,35 g,0.72,,
 11462,"Plh Diafabi Oblátka s arašídovou náplňou, DIA",Trvanlivé,35 g,0.72,,
+1562,"Plymouth Gin 41,2%",Nápoje,700 ml,33.99,,
 50168,Poctivy Gazda Baby nátierka,Údeniny a lahôdky,140 g,2.39,1.59,2026-12-01
 22944,Poctivy Gazda Bravčové mäso vo vlastnej šťave,Údeniny a lahôdky,320 g,4.39,,
 50164,Poctivy Gazda Domáca nátierka,Trvanlivé,140 g,2.99,,
@@ -7257,8 +7269,8 @@ id,product,category,pack,price,sale_price,sale_until
 11510,Pom-Bär Original Family pack,Trvanlivé,110 g,3.19,,
 44028,Pom-Bär Original slané zemiakové snacky,Trvanlivé,18 g,0.77,,
 11654,Pom-Bär Syr,Trvanlivé,,1.65,,
-38040,Pomaranč 1ks,Ovocie a zelenina,220 g,0.55,,
-41344,"Pomaranč, 1ks",Ovocie a zelenina,250 g,0.62,,
+38040,Pomaranč 1ks,Ovocie a zelenina,230 g,0.57,,
+41344,"Pomaranč, 1ks",Ovocie a zelenina,240 g,0.6,,
 27512,Pomaranče Gearsac,Ovocie a zelenina,1 kg,2.19,1.79,2026-12-01
 23902,Pomelo biele,Ovocie a zelenina,750 g,2.59,,
 53272,"Pomelo červené, 1 ks",Ovocie a zelenina,1 kg,2.59,,
@@ -7349,7 +7361,7 @@ id,product,category,pack,price,sale_price,sale_until
 10536,Popradský Ovocný čaj Jablko a škorica,Nápoje,20 ks,1.39,,
 10570,Popradský Ovocný čaj Lesná zmes,Nápoje,20 ks,1.39,,
 10572,Popradský Ovocný čaj Mandarínka a brusnica,Nápoje,20 ks,1.39,,
-1000010576,Popradský Ovocný čaj Višňa a jahoda,Nápoje,20 ks,1.39,1.25,2026-12-12
+1000010576,Popradský Ovocný čaj Višňa a jahoda,Nápoje,20 ks,1.39,1.07,2026-12-12
 10576,Popradský Ovocný čaj Višňa a jahoda,Nápoje,20 ks,1.39,,
 10622,Popradský Ovocný čaj Záhradná zmes,Nápoje,20 ks,1.39,,
 10618,Popradský Rakytník čaj ovocný,Nápoje,20 ks,1.39,,
@@ -7378,8 +7390,8 @@ id,product,category,pack,price,sale_price,sale_until
 7964,"Pór čerstvý, 1 ks",Ovocie a zelenina,,0.99,,
 31012,"Póry, sieť",Ovocie a zelenina,1 kg,2.69,,
 8542,Považský Repák Old Herold Považský repák Destilát 52%,Nápoje,700 ml,24.99,,
-23552,Power Ade Mountain Blast izotonický nápoj,Nápoje,500 ml,1.99,,
 56918,Powerade Blood Orange izotonický nápoj,Nápoje,500 ml,1.35,,
+23552,Powerade Mountain Blast izotonický nápoj,Nápoje,500 ml,1.99,,
 32328,Powerade Zero Mountain,Nápoje,500 ml,1.99,,
 34326,PRAGER'S Kombucha Matcha,Nápoje,330 ml,2.09,,
 34328,PRAGER'S Kombucha Original,Nápoje,330 ml,2.09,,
@@ -7392,11 +7404,9 @@ id,product,category,pack,price,sale_price,sale_until
 636,Prealpi Burro Chiarificato – prepustené maslo,Mliečne a chladené,500 g,17.49,12.99,2026-12-04
 35254,Predella Chianti DOCG,Nápoje,750 ml,6.19,,
 48260,Predium Vrable Bio Pálava,Nápoje,750 ml,12.49,8.59,2026-12-01
-41320,Predium Vrable Cabernet Sauvignon rosé,Nápoje,750 ml,10.49,,
 56882,"Predium Vrable Devín + Cabernet Sauvignon, darčekové balenie 2 × 750 ml",Nápoje,"1,5 l",17.99,,
-57050,Predium Vrable Devín biele polosladké víno,Nápoje,750 ml,7.99,,
 41324,Predium Vrable Chardonnay,Nápoje,750 ml,10.49,,
-15230,Predium Vrable Sauvignon,Nápoje,750 ml,9.99,,
+48266,Predium Vrable Pálava,Nápoje,750 ml,10.49,,
 18394,"Prémiové jahody, vanička",Ovocie a zelenina,500 g,12.99,,
 44536,Prepelica 2ks,Mrazené,440 g,8.69,,
 17810,Prepeličie vajcia,Mliečne a chladené,30 ks,7.49,,
@@ -7482,7 +7492,7 @@ id,product,category,pack,price,sale_price,sale_until
 33268,Prima Jarka zmrzlina s vanilkovou príchuťou a jahodovým krémom,Mrazené,900 ml,5.39,,
 30598,Prima Kostka vanilková nanuk,Mrazené,45 ml,0.69,,
 30566,Prima Melón nanuk,Mrazené,80 ml,1.25,,
-1000030566,Prima Melón nanuk,Mrazené,80 ml,1.25,1.12,2026-12-12
+1000030566,Prima Melón nanuk,Mrazené,80 ml,1.25,0.85,2026-12-12
 30588,Prima Mrož Extra ovocný jahodový,Mrazené,50 ml,1.35,,
 44818,Prima Mrož jahodový nanuk v bielej poleve,Mrazené,50 ml,1.35,,
 18804,Prima Mrož mix multipack jahodový 6x45ml,Mrazené,270 ml,5.29,,
@@ -7497,7 +7507,7 @@ id,product,category,pack,price,sale_price,sale_until
 43500,Prima Rolky s malinovou náplňou,Pekáreň a cukráreň,240 g,1.55,,
 34946,Prima Rolky s marhuľovou náplňou,Pekáreň a cukráreň,240 g,1.55,,
 12448,Prima Smotanová zmrzlina s malinovým toppingom,Mrazené,900 ml,5.39,,
-1000030576,Prima Tobogán Nanuk melón,Mrazené,80 ml,1.25,1.12,2026-12-12
+1000030576,Prima Tobogán Nanuk melón,Mrazené,80 ml,1.25,0.85,2026-12-12
 30576,Prima Tobogán Nanuk melón,Mrazené,80 ml,1.25,,
 28552,Primat Bianco aperitív,Nápoje,1 l,3.99,,
 54908,Primat Cabernet Sauvignon,Nápoje,750 ml,2.99,,
@@ -7506,8 +7516,6 @@ id,product,category,pack,price,sale_price,sale_until
 54910,Primat Müller Thurgau,Nápoje,750 ml,2.99,,
 54912,Primat Muškát,Nápoje,750 ml,2.99,,
 33896,Primat Prosecco D.O.C. Frizzante,Nápoje,750 ml,8.39,,
-33876,Primat Prosecco D.O.C. Spumante,Nápoje,750 ml,9.99,,
-36238,Primat Vin&Tonic,Nápoje,250 ml,1.99,,
 7332,Primerba Pearl River Bridge Sójová omáčka tmavá,Trvanlivé,500 ml,3.89,,
 7330,Primerba Sójová omáčka hubová,Trvanlivé,500 ml,3.89,,
 26286,Pringles Ketchup zemiakové lupienky,Trvanlivé,165 g,3.59,,
@@ -7548,7 +7556,6 @@ id,product,category,pack,price,sale_price,sale_until
 3064,Pstruh filety s kožou 80-120 g,Mrazené,1 kg,18.49,,
 13896,Pstruh údený vákuum,Mäso a ryby,300 g,6.3,,
 8906,"Puerto Blanco Caribbean White 37,5%",Nápoje,500 ml,9.99,,
-48274,"Puntacana Silver 37,5%",Nápoje,700 ml,23.99,,
 48276,"Puntacana Viejo 37,5%",Nápoje,700 ml,23.99,,
 51518,"Pura Vida Ananas rum 37,5 %",Nápoje,700 ml,24.99,,
 55278,Purcari 1827 Cabernet Sauvignon,Nápoje,750 ml,8.89,,
@@ -7568,12 +7575,13 @@ id,product,category,pack,price,sale_price,sale_until
 35594,R. JELÍNEK KOSHER Slivovica biela 50%,Nápoje,700 ml,48.99,,
 9070,R. JELÍNEK Kosher Williams Hruškovica 42%,Nápoje,700 ml,41.99,,
 35588,R. JELÍNEK Moravská marhuľa 40%,Nápoje,1 l,16.99,,
+8908,R. JELÍNEK Oskerušovice 42%,Nápoje,700 ml,55.99,,
 826,R. JELÍNEK Praděd 38%,Nápoje,700 ml,15.99,,
+2166,R. JELÍNEK Raspberry Brand (42%),Nápoje,700 ml,36.99,,
 8594,R. JELÍNEK Slivovica Biela 50%,Nápoje,700 ml,24.99,,
 8596,R. JELÍNEK Slivovica Zlatá 50%,Nápoje,700 ml,24.99,,
 36420,R. JELÍNEK Slovácka Borovička 45%,Nápoje,700 ml,15.49,,
 9248,R. JELÍNEK Stroh Jagertee Krug 40%,Nápoje,1 l,24.99,,
-35592,R. JELÍNEK Trnkovica 42%,Nápoje,700 ml,26.99,,
 9220,R. JELÍNEK Vodka 40%,Nápoje,700 ml,16.49,,
 16004,Racio BIO Rýžové chlebíčky,Pekáreň a cukráreň,140 g,1.49,,
 3516,Racio Bio špaldové chlebíčky,Pekáreň a cukráreň,140 g,1.49,,
@@ -7668,7 +7676,7 @@ id,product,category,pack,price,sale_price,sale_until
 33974,Rajo Active Protein Grécky jogurt figa citrón bez laktózy,Mliečne a chladené,150 g,0.92,,
 27048,Rajo Active Protein Grécky jogurt horká čokoláda bez laktózy,Mliečne a chladené,150 g,0.92,,
 17160,Rajo Active Protein Grécky jogurt jahoda bez laktózy,Mliečne a chladené,150 g,0.92,,
-1000017160,Rajo Active Protein Grécky jogurt jahoda bez laktózy,Mliečne a chladené,150 g,0.92,0.82,2026-12-04
+1000017160,Rajo Active Protein Grécky jogurt jahoda bez laktózy,Mliečne a chladené,150 g,0.92,0.47,2026-12-04
 17546,Rajo Active Protein kokos proteínový nápoj,Mliečne a chladené,250 ml,1.65,,
 55064,Rajo Active Protein mliečny nápoj biela čokoláda a pistácia,Mliečne a chladené,250 ml,1.65,,
 55072,Rajo Active Protein mliečny nápoj matcha a citrón,Mliečne a chladené,250 ml,1.55,,
@@ -7725,11 +7733,11 @@ id,product,category,pack,price,sale_price,sale_until
 11958,"Rajo Mlieko UHT 1,5%",Mliečne a chladené,1 l,1.45,,
 11992,"Rajo Mlieko vápnik+vitamín UHT 3,5%",Mliečne a chladené,1 l,1.89,,
 12492,Rajo Mňam DUO Smotanový jogurt marhuľa,Mliečne a chladené,145 g,0.69,,
-1000012492,Rajo Mňam DUO Smotanový jogurt marhuľa,Mliečne a chladené,145 g,0.69,0.62,2026-12-02
+1000012492,Rajo Mňam DUO Smotanový jogurt marhuľa,Mliečne a chladené,145 g,0.69,0.46,2026-12-02
 48436,Rajo Mňam DUO smotanový jogurt s malinami,Mliečne a chladené,145 g,0.69,,
 12458,Rajo Mňam DUO Smotanový jogurt tiramisu,Mliečne a chladené,140 g,0.69,,
 12494,Rajo Mňam DUO Smotanový jogurt vanilka,Mliečne a chladené,145 g,0.69,,
-1000012494,Rajo Mňam DUO Smotanový jogurt vanilka,Mliečne a chladené,145 g,0.69,0.62,2026-12-02
+1000012494,Rajo Mňam DUO Smotanový jogurt vanilka,Mliečne a chladené,145 g,0.69,0.46,2026-12-02
 12488,Rajo Mňam Smotanový Jogurt Čokoláda,Mliečne a chladené,145 g,0.69,,
 12460,Rajo Mňam Smotanový Jogurt Čučoriedka,Mliečne a chladené,145 g,0.69,,
 12490,Rajo Mňam Smotanový Jogurt Jahoda,Mliečne a chladené,145 g,0.69,,
@@ -7747,7 +7755,7 @@ id,product,category,pack,price,sale_price,sale_until
 17238,Rajo Rastlinná alternatíva masla Vegan,Zdravie a životný štýl,250 g,3.99,,
 10444,Rajo Smotana do kávy 10x10g 10%,Mliečne a chladené,100 g,0.89,,
 12348,Rajo Smotana kyslá 14%,Mliečne a chladené,250 g,1.25,,
-1000012348,Rajo Smotana kyslá 14%,Mliečne a chladené,250 g,1.25,1.12,2026-11-30
+1000012348,Rajo Smotana kyslá 14%,Mliečne a chladené,250 g,1.25,0.37,2026-11-30
 12170,Rajo Smotana kyslá 14%,Mliečne a chladené,180 g,1.09,,
 13762,Rajo Smotana kyslá 14%,Mliečne a chladené,375 g,1.55,,
 12350,Rajo Smotana na šľahahnie živoč. 33%,Mliečne a chladené,250 ml,1.85,,
@@ -7765,13 +7773,13 @@ id,product,category,pack,price,sale_price,sale_until
 13788,Rajo Tvaroh jemný Lakto free bez laktózy,Mliečne a chladené,180 g,1.55,,
 12132,Rajo Tvaroh odtučnený hrudkovitý,Mliečne a chladené,180 g,1.45,,
 12198,Rajo Tvaroh tučný,Mliečne a chladené,200 g,1.85,,
-1000012198,Rajo Tvaroh tučný,Mliečne a chladené,200 g,1.85,1.66,2026-12-01
+1000012198,Rajo Tvaroh tučný,Mliečne a chladené,200 g,1.85,0.98,2026-12-01
 55068,"Rajo UHT bezlaktózové mlieko 3,5 %",Mliečne a chladené,1 l,2.59,,
 30012,Rajo Vegan dezert topping v spreji,Mliečne a chladené,200 ml,2.19,,
 18950,Rajo Vegan krém rastlinná alternatíva mascarpone,Zdravie a životný štýl,250 g,2.99,,
 30014,Rajo Vegánsky krém na varenie 15 %,Mliečne a chladené,250 ml,1.75,,
-13784,Rajo Vitala Krém na šľahanie 25%,Mliečne a chladené,500 g,1.99,,
 13774,Rajo Vitala Krém na šľahanie 25%,Mliečne a chladené,1 l,4.49,3.09,2026-12-01
+13784,Rajo Vitala Krém na šľahanie 25%,Mliečne a chladené,500 g,1.99,,
 9628,"Rak červený celý, kaliber 28-35 ks, cca 1kg",Mrazené,1 kg,19.99,,
 4300,Rama Buttery - maslová chuť,Mliečne a chladené,400 g,2.89,2.39,2026-12-01
 16728,Rama Buttery – roztierateľná rastlinná nátierka,Mliečne a chladené,225 g,2.49,,
@@ -7792,7 +7800,6 @@ id,product,category,pack,price,sale_price,sale_until
 5312,Rama Salted – roztierateľná rastlinná nátierka,Mliečne a chladené,400 g,2.89,2.39,2026-12-01
 16732,Rama Unsalted – rastlinná alternatíva masla,Mliečne a chladené,250 g,2.59,,
 8704,Ramazzotti Grappa Liquer 40 %,Nápoje,700 ml,24.99,19.99,2026-12-04
-48420,Ramazzotti Sambuca ramazzotti 38%,Nápoje,700 ml,18.49,,
 6152,Rana Cappelletti s prosciutto crudo MAXIPACK - plnené cestoviny,Údeniny a lahôdky,400 g,5.69,4.19,2026-12-04
 37868,Rana Lasagne alla Bolognese,Údeniny a lahôdky,350 g,6.39,,
 6130,Rana MAXIPACK Ravioli ricotta a špenát,Údeniny a lahôdky,400 g,5.69,4.19,2026-12-04
@@ -7859,7 +7866,6 @@ id,product,category,pack,price,sale_price,sale_until
 46156,Ravita Cícerová nátierka s paradajkami a bazalkou,Trvanlivé,160 g,2.59,,
 46184,Ravita Cícerové cestoviny fusilli,Trvanlivé,200 g,3.09,,
 54584,Ravita Erytritol,Trvanlivé,400 g,4.59,,
-54590,Ravita Frumki - jogurt a jahoda,Trvanlivé,70 g,1.39,,
 54592,Ravita Frumki - jogurt a mango,Trvanlivé,70 g,1.39,,
 46182,Ravita Hrachové cestoviny fusilli,Trvanlivé,200 g,3.09,,
 46162,Ravita Chlebík hrachový s morskou soľou,Pekáreň a cukráreň,30 g,0.79,,
@@ -7964,7 +7970,6 @@ id,product,category,pack,price,sale_price,sale_until
 7952,Repa žltá,Ovocie a zelenina,500 g,3.79,,
 35600,REPRESENT Elixir 5 y.o. 38%,Nápoje,700 ml,16.99,,
 35602,Reserva Marhuľovica 43%,Nápoje,700 ml,22.99,,
-31244,Ribeaupierre Chardonnay,Nápoje,750 ml,4.39,,
 2856,Ribeaupierre Merlot,Nápoje,3 l,14.99,,
 41412,Ribeaupierre Merlot,Nápoje,750 ml,4.39,,
 33494,Ribella Grab&Go Hummus natural,Údeniny a lahôdky,130 g,1.99,,
@@ -7979,7 +7984,7 @@ id,product,category,pack,price,sale_price,sale_until
 29738,Ribo Chorizo saláma neštandardné plátky,Údeniny a lahôdky,500 g,6.19,,
 6740,Ribo Lisovaná slanina neštandardné plátky,Údeniny a lahôdky,500 g,4.89,,
 14112,"Ribo Lisovaná slanina, neštandardné plátky (91% mäso)",Údeniny a lahôdky,620 g,4.46,,
-13982,Ribo Oravská slanina,Údeniny a lahôdky,620 g,3.71,,
+13982,Ribo Oravská slanina,Údeniny a lahôdky,400 g,2.4,,
 7034,Ribo Oravská slanina neštandardné plátky,Údeniny a lahôdky,250 g,3.09,,
 1894,Ribo Pancetta Carbonara plátky/odrezky,Údeniny a lahôdky,500 g,6.79,,
 48340,Ribo Pancetta kocky,Údeniny a lahôdky,500 g,6.49,,
@@ -8012,7 +8017,6 @@ id,product,category,pack,price,sale_price,sale_until
 29984,Rio Mare Insalatissime Tuniakový šalát s kuskusom 3x160g,Trvanlivé,480 g,9.89,,
 3544,Rio Mare Losos,Trvanlivé,100 g,4.29,,
 1404,Rio Mare Makrela grilovaná extra panenská olej,Trvanlivé,120 g,5.89,,
-3800,Rio Mare Makrela s paradajkovou omáčkou,Trvanlivé,169 g,5.89,,
 33184,Rio Mare Pasta tuniak a majonéza,Trvanlivé,100 g,4.29,,
 27362,"Rio Mare Tuniak Extra olivový olej, filety 3x65 g",Trvanlivé,195 g,7.99,,
 33180,Rio Mare Tuniak Insalatissime Autumn,Trvanlivé,160 g,3.79,,
@@ -8111,6 +8115,7 @@ id,product,category,pack,price,sale_price,sale_until
 11248,Roberto Chlieb toastový natural s olivovým olejom,Pekáreň a cukráreň,400 g,3.29,,
 11192,Roberto Maxi hamburger celozrnný 4x75g,Pekáreň a cukráreň,300 g,2.89,,
 11146,Roberto Miniburger 8x25g,Pekáreň a cukráreň,200 g,2.49,,
+8812,Rocu Roku Gin 43%,Nápoje,700 ml,41.99,,
 34730,Rochester Ginger,Nápoje,725 ml,7.69,,
 49676,ROLNIK Zeler rezaný sterilizovaný,Trvanlivé,370 ml,1.89,,
 32892,ROMEO FICACCI Olivy zelené Cerignola,Trvanlivé,170 g,4.29,2.99,2026-12-04
@@ -8118,6 +8123,7 @@ id,product,category,pack,price,sale_price,sale_until
 12242,Römerquelle minerálna voda citrónová tráva,Nápoje,500 ml,1.09,,
 35136,Römerquelle Pramenitá minerálna voda neperlivá,Nápoje,750 ml,2.39,,
 35728,"Ron Cariba Salted Caramel 37,5%",Nápoje,700 ml,16.99,,
+1954,Rona Pohár na Prosecco Swan 6x320 ml,Domácnosť a záhrada,6 ks,28.99,,
 6140,"Ronnefeldt Earl Grey čierny čaj 37,5g",Nápoje,25 ks,9.99,,
 6202,Ronnefeldt Lemon Sky ovocný čaj 50g,Nápoje,25 ks,9.99,,
 3820,Roquefort Sociéte mäkký syr s modrou plesňou,Mliečne a chladené,150 g,7.49,5.29,2026-12-01
@@ -8157,9 +8163,9 @@ id,product,category,pack,price,sale_price,sale_until
 48206,Ryba Košice Tuniaková pochúťka jemne pikantná,Údeniny a lahôdky,140 g,1.89,,
 32874,Rybex Sardelová pasta,Údeniny a lahôdky,6 g,1.25,0.99,2026-12-01
 4284,Rybníkářství Pohořelice Kapor podkovy (5 ks),Mrazené,750 g,11.49,,
-23408,Sabi Sabinovská hrudka,Mliečne a chladené,190 g,4.37,,
+23408,Sabi Sabinovská hrudka,Mliečne a chladené,220 g,5.06,,
 4864,Sabi Volovec plátky polotvrdý syr,Mliečne a chladené,100 g,2.79,,
-46918,Sabi Volovec Premium syr,Mliečne a chladené,230 g,8.05,,
+46918,Sabi Volovec Premium syr,Mliečne a chladené,250 g,8.75,,
 46920,Sabi Volovec Premium syr s chilli,Mliečne a chladené,250 g,8.75,,
 46922,Sabi Volovec Premium syr s korením,Mliečne a chladené,250 g,8.75,,
 5720,Sabi Volovec prírodný zrejúci syr blok,Mliečne a chladené,150 g,4.19,,
@@ -8203,7 +8209,7 @@ id,product,category,pack,price,sale_price,sale_until
 35144,San Pellegrino Zero Broskyňa & klementínka 6x330ml,Nápoje,"1,98 l",8.99,,
 35142,San Pellegrino Zero Citrón 6x330ml,Nápoje,"1,98 l",8.99,,
 35146,San Pellegrino Zero Červený pomaranč 6x330ml,Nápoje,"1,98 l",8.99,,
-1000042968,Santa Maria Celozrnné tortilly 8ks,Pekáreň a cukráreň,320 g,3.79,3.41,2026-12-12
+1000042968,Santa Maria Celozrnné tortilly 8ks,Pekáreň a cukráreň,320 g,3.79,2.69,2026-12-12
 42968,Santa Maria Celozrnné tortilly 8ks,Pekáreň a cukráreň,320 g,3.79,,
 33294,Santa Maria Pšeničné tortilly 8ks,Pekáreň a cukráreň,320 g,3.79,,
 33606,Santa Maria Tortilla chips solené,Trvanlivé,185 g,2.79,,
@@ -8228,6 +8234,7 @@ id,product,category,pack,price,sale_price,sale_until
 16438,Sedita Horalky,Trvanlivé,50 g,0.82,,
 56794,Sedita Horalky čokoládové,Trvanlivé,50 g,0.74,,
 40768,Sedita Horalky Mini 3×27 g,Trvanlivé,80 g,1.39,,
+42378,Sedita Horalky Peanut Butter,Trvanlivé,50 g,0.74,,
 52864,Sedita Horalky sušienky plnené krémom,Trvanlivé,150 g,1.99,,
 33674,Sedita Kakaové rezy original,Trvanlivé,50 g,0.82,,
 26390,Sedita Kávenky Cappuccino,Trvanlivé,50 g,0.74,,
@@ -8246,7 +8253,6 @@ id,product,category,pack,price,sale_price,sale_until
 11684,Sedita Mila rezy 5x50 g,Trvanlivé,250 g,4.59,,
 40890,Sedita Muffin čokoládové kúsky,Trvanlivé,40 g,0.86,,
 40892,Sedita Muffin čučoriedka,Trvanlivé,43 g,0.86,,
-11912,Sedita Piškóty dlhé,Trvanlivé,220 g,4.79,,
 26298,Sedita Princezky s kávovou krémovou náplňou,Trvanlivé,80 g,0.99,,
 41540,Sedita Rodinné Mini Club kakao-malina,Trvanlivé,160 g,1.95,,
 41542,Sedita Rodinné Mini Club karamel,Trvanlivé,160 g,1.95,,
@@ -8273,7 +8279,7 @@ id,product,category,pack,price,sale_price,sale_until
 2184,Selský grunt Grilované koleno s kosťou (sous vide),Mäso a ryby,750 g,5.99,,
 1020,Selský grunt Hovädzie trhané mäso,Údeniny a lahôdky,500 g,10.99,,
 25856,Selský grunt Kačacie prsia konfitované,Údeniny a lahôdky,300 g,5.7,,
-1996,Selský grunt Kačacie stehná konfitované (sous vide),Údeniny a lahôdky,470 g,7.99,,
+1996,Selský grunt Kačacie stehná konfitované (sous vide),Údeniny a lahôdky,700 g,11.89,,
 29782,Selský grunt Kuracia roláda so špenátom sous vide,Mäso a ryby,"1,61 kg",19.3,,
 39908,Sempio Gochujang pasta,Trvanlivé,500 g,4.89,,
 45450,Senecký šalát,Trvanlivé,640 g,2.39,,
@@ -8297,7 +8303,6 @@ id,product,category,pack,price,sale_price,sale_until
 42682,Seville Premium Olivy zelené v slanom náleve,Trvanlivé,935 g,10.49,,
 10216,"Seville Premium Olivy zelené, bez kôstky",Trvanlivé,350 g,4.69,,
 36190,Shake The Pear Hruškovica 52%,Nápoje,500 ml,55.99,,
-36192,Shake The Pear Slivovica 52%,Nápoje,500 ml,45.99,,
 34982,Shan'shi Bambusové výhonky,Trvanlivé,330 g,2.69,,
 12846,Shan'shi Chilli omáčka ostrá,Trvanlivé,200 g,3.79,,
 12848,Shan'shi Chilli omáčka sladká,Trvanlivé,200 g,3.79,,
@@ -8335,6 +8340,7 @@ id,product,category,pack,price,sale_price,sale_until
 18084,Schär Wrapy bezlepkové,Pekáreň a cukráreň,160 g,3.99,,
 26034,Schär Zmes Mehl Farin bezlepková,Trvanlivé,1 kg,4.79,,
 17200,Schär Zmes Mix B Bread bezlepková,Pekáreň a cukráreň,1 kg,4.89,,
+14854,Schloss Koblenz Drathen Gewurztraminer kabinett,Nápoje,750 ml,7.59,,
 14856,Schloss Koblenz Riesling Trocken,Nápoje,750 ml,7.59,,
 35088,Schwartau Extra džem ananás,Trvanlivé,340 g,4.29,,
 29990,Schwartau Extra džem červená ríbezľa,Trvanlivé,340 g,4.19,,
@@ -8353,7 +8359,7 @@ id,product,category,pack,price,sale_price,sale_until
 26960,Schweppes PETZ TONIC,Nápoje,"1,5 l",2.19,,
 50432,Schweppes Pink Tonic,Nápoje,500 ml,1.29,,
 48394,Schweppes Tonic sýtený nápoj,Nápoje,500 ml,1.29,,
-1000048394,Schweppes Tonic sýtený nápoj,Nápoje,500 ml,1.29,1.16,2026-12-10
+1000048394,Schweppes Tonic sýtený nápoj,Nápoje,500 ml,1.29,0.43,2026-12-10
 50826,Schweppes Wild Berry,Nápoje,"1,5 l",2.19,,
 54952,Schweppes Wild Berry,Nápoje,250 ml,1.29,,
 28458,Sierra TEQUILA Blanco 38%,Nápoje,700 ml,19.99,,
@@ -8380,10 +8386,10 @@ id,product,category,pack,price,sale_price,sale_until
 638,Sláma Polievka držková pikant.,Údeniny a lahôdky,650 g,5.29,,
 5346,Slatina Bryndza ovčia,Mliečne a chladené,200 g,4.59,,
 12190,Slatina Bryndza plnotučná,Mliečne a chladené,125 g,2.19,,
-1000012190,Slatina Bryndza plnotučná,Mliečne a chladené,125 g,2.19,1.97,2026-12-01
+1000012190,Slatina Bryndza plnotučná,Mliečne a chladené,125 g,2.19,0.76,2026-12-01
 28510,Slatina Bryndza plnotučná,Mliečne a chladené,1 kg,15.99,,
 12382,Slatina Bryndza plnotučná dýha,Mliečne a chladené,250 g,3.99,,
-1000012382,Slatina Bryndza plnotučná dýha,Mliečne a chladené,250 g,3.99,3.59,2026-12-01
+1000012382,Slatina Bryndza plnotučná dýha,Mliečne a chladené,250 g,3.99,1.81,2026-12-01
 11692,Slavia cukríky,Trvanlivé,90 g,1.45,,
 4096,Slávky novozélandské v škrupine 1/2,Mrazené,1 kg,21.99,,
 18066,Sliepka farmárska polená,Mrazené,"1,75 kg",16.43,,
@@ -8438,15 +8444,15 @@ id,product,category,pack,price,sale_price,sale_until
 28554,Slovenske Vinice Folk Frankovka modrá,Nápoje,750 ml,5.19,,
 28556,Slovenske Vinice Folk Irsai Oliver polosuché,Nápoje,750 ml,5.19,3.69,2026-12-01
 28790,Slovenske Vinice Frankovka modrá,Nápoje,750 ml,6.89,,
-28792,Slovenske Vinice Frankovka modrá rosé,Nápoje,750 ml,6.89,4.89,2026-12-01
+28784,Slovenske Vinice Tramín červený,Nápoje,750 ml,6.89,4.89,2026-12-01
 28786,Slovenske Vinice Veltlínske zelené,Nápoje,750 ml,6.89,4.89,2026-12-01
 19904,Slovenský Med Agát,Trvanlivé,950 g,11.99,,
 12778,Slovenský Med Kvetový,Trvanlivé,950 g,11.99,,
 13148,Slovenský Med Kvetový,Trvanlivé,450 g,9.99,,
 45456,SlovChips Gazdovské lupienky pálivá paprika,Trvanlivé,70 g,1.25,,
-1000045456,SlovChips Gazdovské lupienky pálivá paprika,Trvanlivé,70 g,1.25,1.12,2026-12-23
+1000045456,SlovChips Gazdovské lupienky pálivá paprika,Trvanlivé,70 g,1.25,0.42,2026-12-23
 45458,SlovChips Gazdovské lupienky slanina,Trvanlivé,70 g,1.25,,
-1000045458,SlovChips Gazdovské lupienky slanina,Trvanlivé,70 g,1.25,1.12,2026-12-24
+1000045458,SlovChips Gazdovské lupienky slanina,Trvanlivé,70 g,1.25,0.46,2026-12-24
 45454,SlovChips Gazdovské lupienky solené,Trvanlivé,70 g,1.25,,
 45038,SlovChips Gazdovské tyčinky hrubé solené,Trvanlivé,100 g,1.39,,
 45274,SlovChips Sedliacke lupienky paprika,Trvanlivé,100 g,1.39,,
@@ -8563,7 +8569,6 @@ id,product,category,pack,price,sale_price,sale_until
 8788,Spiš Original Spišská Borovička s horcom Kosher 40 %,Nápoje,700 ml,16.99,,
 9178,Spiš Spiš Original Hruška 40%,Nápoje,700 ml,15.49,,
 56842,Spišská Borovička 38 %,Nápoje,200 ml,3.59,,
-35860,Spišská Borovička 40%,Nápoje,700 ml,12.99,,
 35584,Spišská pálenica Jablkovica Reserva 52%,Nápoje,700 ml,22.99,,
 50152,Spraga Bio kombucha fermentovaný nápoj granátové jablko,Nápoje,330 ml,2.49,,
 50154,Spraga Bio kombucha fermentovaný nápoj jablko a hruška,Nápoje,330 ml,2.49,,
@@ -8583,7 +8588,6 @@ id,product,category,pack,price,sale_price,sale_until
 50664,Sproud Barista hrachový nápoj,Mliečne a chladené,1 kg,3.49,,
 48522,Sproud Vanilla hrachový nápoj,Mliečne a chladené,1 l,3.49,,
 41734,Squid Brand Rybia omáčka,Trvanlivé,700 ml,4.69,,
-52858,"St. Nicolaus 1867 Vodka 37,5 %",Nápoje,700 ml,9.89,,
 23464,St. Nicolaus Barack 40%,Nápoje,500 g,6.79,,
 27866,St. Nicolaus Borovička jemná 38%,Nápoje,700 ml,9.79,,
 49068,St. Nicolaus Broskyňa 35%,Nápoje,700 ml,10.49,,
@@ -8592,6 +8596,7 @@ id,product,category,pack,price,sale_price,sale_until
 48160,St. Nicolaus Čierna ríbezľa 35%,Nápoje,700 ml,10.49,,
 49480,"St. Nicolaus Extra jemná vodka 37,5 %",Nápoje,1 l,14.49,,
 49478,"St. Nicolaus Extra jemná vodka 37,5 %",Nápoje,200 ml,3.99,,
+27862,St. Nicolaus Jubilejná hruška s medom 30%,Nápoje,700 ml,14.99,11.69,2026-12-01
 49468,St. Nicolaus Karpatská horká Klasik 25 %,Nápoje,500 ml,5.79,4.99,2026-12-01
 34302,St. Nicolaus KLASIK Borovička jemná 38%,Nápoje,500 ml,7.19,,
 34304,St. Nicolaus KLASIK Borovička Slovenská Horec 38%,Nápoje,1 l,12.49,,
@@ -8606,19 +8611,14 @@ id,product,category,pack,price,sale_price,sale_until
 27870,St. Nicolaus Leon čerešňa 35%,Nápoje,1 l,12.99,,
 28436,St. Nicolaus Leon H 35 35%,Nápoje,1 l,12.99,,
 28438,St. Nicolaus Leon slivka 40%,Nápoje,1 l,13.99,,
+49482,St. Nicolaus Limetka 35 %,Nápoje,200 ml,4.39,,
 48162,St. Nicolaus Limetka 35%,Nápoje,700 ml,10.49,,
 45582,St. Nicolaus Pistachio 35%,Nápoje,700 ml,9.59,,
-51044,St. Nicolaus Savage Rabbit 40% vodka,Nápoje,700 ml,19.99,,
-54904,St. Nicolaus Soda & Lime,Nápoje,250 ml,2.49,,
 36422,St. Nicolaus Ultra jemná vodka 30%,Nápoje,700 ml,9.39,7.19,2026-12-01
-55884,St. Nicolaus Vodka Extra Fajna 38%,Nápoje,700 ml,11.99,,
 48164,"St. Nicolaus Vodka extra jemná 37,5%",Nápoje,500 ml,8.69,,
 44670,"St. Nicolaus Vodka Extra Silver 37,5%",Nápoje,700 ml,10.99,,
 28434,St. Nicolaus Vodka jemná 38%,Nápoje,700 ml,9.79,,
 45586,Stará Myslivecká 35%,Nápoje,500 ml,8.09,,
-36436,Stará Škola Dulovica 42%,Nápoje,500 ml,25.99,,
-36438,Stará Škola Marhuľovica 42%,Nápoje,500 ml,25.99,,
-36424,Stará Škola Slivovica 52%,Nápoje,500 ml,25.99,,
 4912,Starbucks Blonde Roast káva zrnková,Nápoje,450 g,17.49,,
 26114,Starbucks by Nespresso Guatemala kapsuly,Nápoje,,5.19,,
 27986,Starbucks by Nespresso Vanilla kapsuly 51 g,Nápoje,,5.19,,
@@ -8690,7 +8690,6 @@ id,product,category,pack,price,sale_price,sale_until
 55122,Stock Fernet Stock Lime 27 %,Nápoje,1 l,18.49,15.89,2026-12-01
 48426,"Stock REPUBLICA Mojito 4,5%, miešaný nápoj",Nápoje,250 ml,2.39,,
 8958,Stock Tri Stromy Hruškovica 42%,Nápoje,700 ml,20.99,,
-8816,Stock Tri Stromy Jablkovica 42%,Nápoje,700 ml,20.99,,
 8818,Stock Tri stromy Marhuľovica 42%,Nápoje,700 ml,20.99,,
 8578,Stock Tri Stromy Slivovica 42%,Nápoje,700 ml,20.99,,
 8586,Stock Zlaté Tri Stromy Slivovica 52%,Nápoje,700 ml,23.99,,
@@ -8726,8 +8725,8 @@ id,product,category,pack,price,sale_price,sale_until
 33930,Symeons Balsamico stáčaný krém,Trvanlivé,500 ml,8.69,,
 10304,Symeons Kalamata olivy s kôstkami,Trvanlivé,580 g,7.89,,
 23946,Symeons Olivový olej stáčaný nefiltrovaný,Trvanlivé,2 l,34.99,,
-12588,Symeons Olivový olej stáčaný nefiltrovaný extra virgin,Trvanlivé,1 l,19.49,,
 12730,Symeons Olivový olej stáčaný nefiltrovaný extra virgin,Trvanlivé,500 g,11.49,,
+12588,Symeons Olivový olej stáčaný nefiltrovaný extra virgin,Trvanlivé,1 l,19.49,,
 10302,Symeons Olivy zelené bez kôstok,Trvanlivé,580 g,7.89,,
 19972,Symeons Olivy zelené s kôstkami,Trvanlivé,580 g,7.89,,
 19468,Syrokrem Čerstvá chuť plná tvarohu s paprikou a paradajkami,Mliečne a chladené,80 g,1.35,,
@@ -8739,6 +8738,7 @@ id,product,category,pack,price,sale_price,sale_until
 23178,Syrokrem Syrokrém Črievko,Mliečne a chladené,90 g,1.15,,
 21034,Syrokrem XXL klasik,Mliečne a chladené,150 g,1.95,,
 5442,Syrokrem XXL smotanová tavená nátierka,Mliečne a chladené,200 g,3.19,,
+26122,Šalát dubový zelený,Ovocie a zelenina,180 g,2.59,,
 7974,"Šalát Frisee, 1 ks",Ovocie a zelenina,250 g,2.49,,
 37384,"Šalát kráľovský mix, rezaný",Ovocie a zelenina,150 g,1.45,,
 34468,Šalát ľadový rezaný,Ovocie a zelenina,500 g,2.89,,
@@ -8774,6 +8774,7 @@ id,product,category,pack,price,sale_price,sale_until
 36252,Tajna Pinot Noir Sunset,Nápoje,750 ml,22.99,,
 42278,Tajna Rizling vlašský,Nápoje,750 ml,14.49,,
 42280,Tajna Sauvignon blanc,Nápoje,750 ml,15.99,,
+15298,Tajna Víno Dunaj,Nápoje,750 ml,22.99,,
 20914,Tamarind čerstvý,Ovocie a zelenina,450 g,6.49,,
 7094,"Tami Barista Latte plnotučné mlieko 3,5 %",Mliečne a chladené,1 l,1.49,,
 48540,Tami Bezlaktózové maslo,Mliečne a chladené,125 g,1.75,1.29,2026-12-01
@@ -8818,16 +8819,17 @@ id,product,category,pack,price,sale_price,sale_until
 7250,Tandoori Pearl River Bridge Morská riasa,Údeniny a lahôdky,28 g,4.99,,
 26814,Tanqueray 0% alcohol FREE,Nápoje,700 ml,22.99,21.09,2026-12-01
 9172,"Tanqueray Gin 43,1%",Nápoje,700 ml,30.99,21.79,2026-12-01
-35802,"Tanqueray No. Ten Gin 47,3%",Nápoje,700 ml,35.99,,
 24872,"Tanqueray Royale 41,3%",Nápoje,700 ml,21.99,,
 24874,"Tanqueray Sevilla 41,3%",Nápoje,700 ml,21.99,,
 18150,Tante Hannis Mrkvová torta porcie,Pekáreň a cukráreň,"1,3 kg",25.99,,
 4334,Tante Hannis Sacher torta,Mrazené,"1,3 kg",36.99,,
 4332,Tante Hannis Torta bezlepková Deň a Noc,Mrazené,"1,35 kg",30.99,,
 4360,Tante Hannis Tortičkový mix bezlepkový,Mrazené,770 g,33.99,,
+14726,Tarapaca Cabernet Sauvignon Reserva,Nápoje,750 ml,10.99,,
 14780,Tarapaca Chardonnay Reserva,Nápoje,750 ml,10.99,,
 14784,Tarapaca Chardonnay Variet,Nápoje,750 ml,8.89,,
 14830,Tarapaca Merlot Gran Reserva,Nápoje,750 ml,14.99,,
+14828,Tarapaca Pinot Grigio,Nápoje,750 ml,8.89,,
 14786,Tarapaca Sauvignon Blanc Variet,Nápoje,750 ml,8.89,,
 44728,Tarczyński Kabanos bravčový,Údeniny a lahôdky,120 g,3.99,,
 6824,Tarczyński Kabanos bravčový,Údeniny a lahôdky,120 g,3.69,,
@@ -8840,11 +8842,11 @@ id,product,category,pack,price,sale_price,sale_until
 31114,Targa Maracuja e Mandarino,Nápoje,"1,33 l",2.09,,
 31116,Targa Tonica Originale,Nápoje,"1,33 l",2.09,,
 32680,Targa Tonica Originale,Nápoje,330 ml,1.19,,
-31118,Targa Tonica Rosa,Nápoje,"1,33 l",2.09,,
 32682,Targa Tonica Rosa,Nápoje,330 ml,1.19,,
+31118,Targa Tonica Rosa,Nápoje,"1,33 l",2.09,,
 3324,Tassimo Jacobs Caffe Crema Classico XL kapsuly,Nápoje,16 ks,9.79,,
 3346,Tassimo Jacobs Cappuccino Classico kapsuly (8+8 ks),Nápoje,,10.99,,
-1000003346,Tassimo Jacobs Cappuccino Classico kapsuly (8+8 ks),Nápoje,,10.99,9.89,2026-12-04
+1000003346,Tassimo Jacobs Cappuccino Classico kapsuly (8+8 ks),Nápoje,,10.99,6.06,2026-12-04
 6052,Tassimo Jacobs Espresso kapsuly,Nápoje,16 ks,9.79,,
 3258,Tassimo Jacobs Krönung Café crema,Nápoje,16 ks,9.79,,
 6046,Tassimo Jacobs L'OR Colombia kapsuly,Nápoje,16 ks,9.79,,
@@ -8917,7 +8919,7 @@ id,product,category,pack,price,sale_price,sale_until
 26252,Tauris Jelení Fuet,Údeniny a lahôdky,240 g,6.19,,
 12138,Tauris Kubko mäsová nátierka,Údeniny a lahôdky,100 g,1.29,,
 28224,Tauris Lahodné filetky v pikantnej omáčke,Údeniny a lahôdky,230 g,2.49,,
-37056,Tauris Malohontská zabíjačková jaternica,Údeniny a lahôdky,"1,08 kg",10.14,,
+37056,Tauris Malohontská zabíjačková jaternica,Údeniny a lahôdky,"1,1 kg",10.33,,
 38008,Tauris Malokarpatská saláma,Údeniny a lahôdky,1 kg,12.99,,
 6938,Tauris Malokarpatská saláma plátky,Údeniny a lahôdky,75 g,1.89,,
 12140,Tauris Maťko šunková pena,Údeniny a lahôdky,100 g,1.29,,
@@ -8934,15 +8936,14 @@ id,product,category,pack,price,sale_price,sale_until
 6902,Tauris Zipser párky (71% mäsa),Údeniny a lahôdky,165 g,2.89,,
 49884,Tauris Zipser párky XXL,Údeniny a lahôdky,"1,1 kg",20.34,,
 6942,Tauris Zipser saláma,Údeniny a lahôdky,,1.89,,
-38018,Tauris Zipser saláma,Údeniny a lahôdky,560 g,9.51,,
+38018,Tauris Zipser saláma,Údeniny a lahôdky,530 g,9,,
 6878,Tauris Zipser šunka Original (podiel mäsa min. 92 %),Údeniny a lahôdky,150 g,2.89,,
 5476,Taverna Hummus Dried Tomato & Basil - cícerová nátierka so sušenými paradajkami a bazalkou,Údeniny a lahôdky,200 g,2.39,,
 5474,Taverna Hummus Chipotle,Údeniny a lahôdky,200 g,2.39,,
-5472,Taverna Hummus s olivovým olejom,Údeniny a lahôdky,200 g,2.39,,
 5484,"Taverna Trio Hummus Oriental, Curry a Červená repa",Údeniny a lahôdky,210 g,2.29,,
 33552,Teazz Sparkling Tea Biely čaj Rakytník a pomaranč,Nápoje,1 l,1.99,,
 33556,Teazz Sparkling Tea Čierny čaj Cascara a marhuľa,Nápoje,1 l,1.99,,
-1000033556,Teazz Sparkling Tea Čierny čaj Cascara a marhuľa,Nápoje,1 l,1.79,,
+1000033556,Teazz Sparkling Tea Čierny čaj Cascara a marhuľa,Nápoje,1 l,1.57,,
 57018,Teekanne Assam čierny čaj sypaný,Nápoje,250 g,7.59,,
 6194,Teekanne BIO Green Tea luxury cups 40g,Nápoje,20 ks,7.39,,
 23564,Teekanne Bio Luxury Bags Wild Berry Wonder čaj 75g,Nápoje,25 ks,7.39,,
@@ -9057,31 +9058,30 @@ id,product,category,pack,price,sale_price,sale_until
 35782,Tekov Tekovský salámový syr neúdený plátky,Mliečne a chladené,500 g,8.79,7.39,2026-12-01
 35784,Tekov Tekovský salámový syr údený plátky,Mliečne a chladené,500 g,8.79,7.39,2026-12-01
 23894,Tekvica Babybear,Ovocie a zelenina,1 kg,2.59,,
-33020,Tekvica Hokkaido,Ovocie a zelenina,"1,2 kg",2.03,,
+33020,Tekvica Hokkaido,Ovocie a zelenina,"1,22 kg",2.06,,
 23896,Tekvica Chameleon,Ovocie a zelenina,1 kg,2.69,,
-17458,Tekvica maslová,Ovocie a zelenina,"1,2 kg",2.03,,
+17458,Tekvica maslová,Ovocie a zelenina,"1,23 kg",2.08,,
 23892,Tekvica špagetová,Ovocie a zelenina,1 kg,2.69,,
 3936,"Tekvica, muškátová",Ovocie a zelenina,1 kg,4.49,,
 16128,Tekvicové jadierka bez šupky,Trvanlivé,500 g,8.99,,
 27786,"Tekvicové jadierka bez šupky, natural",Trvanlivé,1 kg,14.49,,
 55598,Teľací Cordon Bleu so šunkou a syrom Gouda,Údeniny a lahôdky,400 g,13.49,,
-18036,Teľacie ossobucco (4ks),Mrazené,"1,43 kg",30.02,,
+18036,Teľacie ossobucco (4ks),Mrazené,"1,6 kg",33.58,,
 7020,"Temaqua Dojčenská neperlivá voda, 6x1,5L",Nápoje,9 l,4.49,,
 54926,Tepuy Destino,Nápoje,700 ml,32.99,,
 54928,Tepuy Monumento,Nápoje,700 ml,44.99,,
-35730,Teremana Tequila Anejo 40%,Nápoje,700 ml,52.99,,
 35732,Teremana Tequila Blanco 40%,Nápoje,700 ml,40.99,,
 35734,Teremana Tequila Reposado 40%,Nápoje,700 ml,46.99,,
 28486,TESSUTO Primitivo,Nápoje,750 ml,5.99,,
 31020,Teta Slaný syr plnotučný polomäkký porciovaný,Mliečne a chladené,200 g,3.1,,
+26778,The Deacon 40% whisky,Nápoje,700 ml,45.99,,
 24896,The Demon's Share Diablo 40%,Nápoje,700 ml,33.99,,
 45998,The Frozen Butcher Wagyu hovädzie burgerové mäso Austrália 12×200g,Mrazené,"2,4 kg",74.99,,
 2864,The Glenlivet 12 y.o. 40 %,Nápoje,700 ml,42.99,,
 26774,The Glenlivet 15 y.o. 40%,Nápoje,700 ml,71.99,,
-31252,The Charles House Scotch Whisky,Nápoje,700 ml,19.99,,
-8706,The Singleton of Dufftown 12 y.o. 40 %,Nápoje,700 ml,46.99,,
 20052,Thomy Holandská omáčka,Trvanlivé,1 kg,11.99,,
 9478,Thor Pstruh údený,Mäso a ryby,125 g,4.09,,
+8766,Thoreau Rum & Cognac 40%,Nápoje,700 ml,58.99,,
 31962,"Three Cents Dry Tonic, 4x200ml",Nápoje,800 ml,6.99,,
 31958,"Three Cents Ginger Beer, 4x200ml",Nápoje,800 ml,6.99,,
 31956,"Three Cents Sóda pink grapefruit, 4x200ml",Nápoje,800 ml,6.99,,
@@ -9162,7 +9162,6 @@ id,product,category,pack,price,sale_price,sale_until
 35690,Tchibo GOLD Selection káva zrnková,Nápoje,1 kg,26.99,,
 35692,Tchibo GOLD Selection káva zrnková,Nápoje,500 g,10.19,,
 26746,Tchibo Variazione,Nápoje,1 kg,27.99,,
-20850,Tic Tac Tic tac orange,Trvanlivé,18 g,0.92,,
 54944,Tiger Aura Gold,Nápoje,500 ml,1.19,,
 54958,Tiger Aura Pink,Nápoje,500 ml,1.19,,
 54930,Tiger Aura White,Nápoje,500 ml,1.19,,
@@ -9214,12 +9213,13 @@ id,product,category,pack,price,sale_price,sale_until
 13046,Top Nitra Midi darčekový set,Trvanlivé,950 g,14.49,,
 49356,Top Nitra Midi DUO croissant s čokoládovo-mliečnou plnkou,Pekáreň a cukráreň,50 g,0.69,,
 11236,Top Topic Malina,Nápoje,"1,5 l",2.29,,
-23660,Top-Farm Kačacia pečeň biela vykŕmená,Mrazené,850 g,52.69,,
-39290,Top-Farm Kuracie rezne kukuričné slovenské,Mrazené,840 g,9.65,,
+23660,Top-Farm Kačacia pečeň biela vykŕmená,Mrazené,800 g,49.59,,
+39290,Top-Farm Kuracie rezne kukuričné slovenské,Mrazené,600 g,6.89,,
 39288,Top-Farm Kuracie stehná bez kosti,Mrazené,400 g,3.88,,
 39286,Top-Farm Kurča kukuričné voľný výbeh slovenské,Mrazené,"1,9 kg",13.66,,
-44322,Top-Farm Supreme z kukuričného kurčaťa SK,Mrazené,900 g,15.29,,
+44322,Top-Farm Supreme z kukuričného kurčaťa SK,Mrazené,700 g,11.89,,
 3884,Topinambur,Ovocie a zelenina,1 kg,5.39,,
+28602,Torres brandy 15 y.o. 40% darčekové balenie,Nápoje,70 ml,41.99,,
 9116,Torres Brandy 20 y.o. 40%,Nápoje,700 ml,53.99,,
 28600,Torres brandy Jaime 38%,Nápoje,700 ml,107.99,,
 27482,TORTY ADRIANA Cheesecake čokoláda a banány mraz.,Mrazené,"1,32 kg",39.99,,
@@ -9250,6 +9250,9 @@ id,product,category,pack,price,sale_price,sale_until
 46198,Triple Five Rwanda Muteteli,Nápoje,250 g,23.99,,
 46200,Triple Five Rwanda Natural,Nápoje,250 g,22.99,,
 14978,Trnovec Alibernet,Nápoje,750 ml,8.09,,
+14968,Trnovec Rizling vlašský,Nápoje,750 ml,6.09,,
+14972,Trnovec Rulandské šedé výber z hrozna,Nápoje,750 ml,8.09,,
+14976,Trnovec Sauvignon neskorý zber,Nápoje,750 ml,8.09,,
 14948,Trnovec Veltlínske zelené akostné odrodové víno,Nápoje,750 ml,6.09,,
 20486,Tuc Bake Rolls cesnak,Trvanlivé,80 g,1.29,,
 20488,Tuc Bake Rolls pizza,Trvanlivé,80 g,1.29,,
@@ -9266,7 +9269,6 @@ id,product,category,pack,price,sale_price,sale_until
 5560,Tudlee Pomazánka s červenou repou 100% rastlinná,Zdravie a životný štýl,120 g,1.35,,
 28090,"Tucher pivo svetlé kvasinkové 5,2 % vratná plechovka",Nápoje,500 ml,1.75,,
 40218,Tullamore D.E.W. Café Honey 35%,Nápoje,700 ml,19.99,,
-55124,Tullamore D.E.W. Original 40 %,Nápoje,"4,5 l",139.99,116.79,2026-12-01
 3458,Tullamore Dew -0.4,Nápoje,700 ml,19.99,,
 38860,"Tullamore Dew 40% + poháre 2ks, darčekové balenie",Nápoje,700 ml,25.99,,
 2840,Tullamore Dew Honey 35%,Nápoje,700 ml,19.99,,
@@ -9301,6 +9303,7 @@ id,product,category,pack,price,sale_price,sale_until
 44326,Unagi úhor plátky 20–25 ks,Mrazené,160 g,9.39,,
 9186,Unicum Likér 40%,Nápoje,700 ml,24.99,18.89,2026-12-01
 50848,Unicum Szilva 32%,Nápoje,700 ml,21.99,18.69,2026-12-01
+55302,Unicum Szilva 32%,Nápoje,700 ml,26.99,,
 44676,Unikát 6x500ml,Nápoje,3 l,5.99,,
 1008,Univer Červené zlato,Trvanlivé,160 g,2.09,,
 48850,Univer Červené zlato lahôdkové,Trvanlivé,70 g,1.99,,
@@ -9325,7 +9328,7 @@ id,product,category,pack,price,sale_price,sale_until
 46194,USUI Konjakové cestoviny špagety,Trvanlivé,270 g,2.99,,
 46144,USUI Konjakové vlasové cestoviny,Trvanlivé,270 g,2.99,,
 10990,Váhala Nórsky šalát,Údeniny a lahôdky,125 g,1.85,,
-14004,"Váhala Špekačky extra, ručne viazané (80% mäsa)",Údeniny a lahôdky,"1,11 kg",12.75,,
+14004,"Váhala Špekačky extra, ručne viazané (80% mäsa)",Údeniny a lahôdky,1 kg,11.49,,
 12052,Váhala Šunkové závitky v aspiku 5x130 g,Údeniny a lahôdky,650 g,8.99,,
 16076,Váhala Utopence klasik,Trvanlivé,680 g,7.69,,
 16840,Vajcia podstielkové M,Mliečne a chladené,10 ks,3.29,,
@@ -9334,7 +9337,6 @@ id,product,category,pack,price,sale_price,sale_until
 44600,Valcolatte Stracciatella,Mliečne a chladené,300 g,7.59,,
 49090,Valmarone Lambrusco,Nápoje,750 ml,6.09,,
 43536,Valmarone Prosecco Frizzante,Nápoje,750 ml,4.79,,
-31960,Valmarone Spumante brut,Nápoje,750 ml,6.09,,
 19752,Valor Čokoláda bez cukru mliečna s orieškami,Trvanlivé,100 g,3.99,,
 18834,Valsoia Plant-Based Gelato Cocoa Swirl & Roasted Hazelnuts 4x120 ml,Mrazené,480 ml,6.99,,
 18836,Valsoia Plant-Based Gelato Mini Duo 8x71ml,Mrazené,568 ml,6.19,,
@@ -9373,6 +9375,7 @@ id,product,category,pack,price,sale_price,sale_until
 4354,Vandemoortele Duo čokoládová torta,Mrazené,"1,1 kg",27.99,,
 4330,Vandemoortele Jablkový koláč s karamelom,Mrazené,"1,8 kg",25.99,,
 4310,Vandemoortele Pekanová torta s karamelom,Mrazené,"1,57 kg",28.99,,
+41980,Vandemoortele Šiška s marhuľovou náplňou,Pekáreň a cukráreň,75 g,0.75,,
 37068,Vandemoortele Vlčnovský koláč,Pekáreň a cukráreň,30 g,0.66,,
 31476,Vanilkový lusk,Trvanlivé,2 ks,6.69,,
 37038,Varmuža Matjesy v oleji,Údeniny a lahôdky,200 g,2.69,,
@@ -9427,7 +9430,6 @@ id,product,category,pack,price,sale_price,sale_until
 19708,Vest Vestky XL tyčinky solené,Trvanlivé,90 g,0.82,,
 5220,Veto maslové,Mliečne a chladené,450 g,1.69,,
 55544,Veuve Clicquot Champagne,Nápoje,750 ml,93.99,,
-31686,Veuve Pelletier Champagne Brut,Nápoje,750 ml,27.99,,
 48846,Vi Huong Ryžové rezance široké,Trvanlivé,200 g,1.39,,
 26678,Vianočný balíček Felicita,Trvanlivé,,46.99,,
 56800,Vianočný mix sušeného ovocia,Trvanlivé,195 g,4.99,,
@@ -9570,7 +9572,6 @@ id,product,category,pack,price,sale_price,sale_until
 51710,Vilgain Lekvár jablko,Trvanlivé,,9.99,,
 51708,Vilgain Lekvár višňa,Trvanlivé,380 g,9.99,,
 51678,Vilgain Lososový šalát s jačmennými krúpami,Trvanlivé,150 g,3.39,,
-51676,Vilgain Lososový šalát s ryžou,Trvanlivé,150 g,3.39,,
 51912,Vilgain Magnesium Drink mango a marakuja bez sladidiel,Zdravie a životný štýl,325 g,16.99,,
 51706,Vilgain Magnézium bisglycinát,Zdravie a životný štýl,,22.99,,
 34934,Vilgain Mini cesto na pizzu (8x25g),Zdravie a životný štýl,200 g,2.69,,
@@ -9631,7 +9632,6 @@ id,product,category,pack,price,sale_price,sale_until
 42792,Villa Italia Rosso,Nápoje,750 ml,3.29,,
 50816,Villa Italia Sparklin 0%,Nápoje,750 ml,8.69,,
 722,Villa Maria Sauvignon blanc,Nápoje,750 ml,13.49,,
-57016,Villa Maria Sauvignon Blanc šumivé víno,Nápoje,750 ml,11.19,,
 37274,Villa Pani Barbera D'Asti Superiore,Nápoje,750 ml,13.99,,
 37276,Villa Pani Barolo DOCG,Nápoje,750 ml,27.99,,
 15282,Villa Víno Rača Alibernet Exclusive výber z hrozna,Nápoje,750 ml,7.19,,
@@ -9641,23 +9641,26 @@ id,product,category,pack,price,sale_price,sale_until
 15632,Villa Víno Rača Cisársky Tramín červený výber z hrozna,Nápoje,750 ml,7.39,,
 15614,Villa Víno Rača Devín Exclusive výber z hrozna,Nápoje,750 ml,7.19,,
 15604,Villa Víno Rača Dunaj Exclusive,Nápoje,750 ml,7.19,,
+15278,Villa Víno Rača Excelent Tramín červený,Nápoje,750 ml,7.39,,
 41336,Villa Víno Rača Exclusive Pálava,Nápoje,750 ml,8.19,,
 57054,"Villa Víno Rača Exclusive Rulandské šedé a Frankovka modrá, darčekové balenie 2×750 ml",Nápoje,"1,5 l",13.99,,
 15606,Villa Víno Rača Frankovka modrá Exclusive neskorý zber,Nápoje,750 ml,7.39,,
 15616,Villa Víno Rača Chardonnay Exclusive neskorý zber,Nápoje,750 ml,7.39,,
 15286,Villa Víno Rača Iršai Oliver Pressburg,Nápoje,750 ml,4.59,,
 41338,Villa Víno Rača Pressburg Muškát Moravský,Nápoje,750 ml,4.49,,
-15228,Villa Víno Rača Rača Rulandské šedé Exclusive,Nápoje,750 ml,7.39,,
 15610,Villa Víno Rača Račianska Frankovka Exclusive,Nápoje,750 ml,7.39,,
 15074,Villa Víno Rača Ribessa Ríbezľové víno Pressburg,Nápoje,750 ml,4.59,,
 15618,Villa Víno Rača Rizling rýnsky Esclusive neskorý zber,Nápoje,750 ml,7.39,,
 15620,Villa Víno Rača Rizling vlašský Exclusive neskorý zber,Nápoje,750 ml,7.39,,
 15612,Villa Víno Rača Rulandské modré rosé Exclusive neskorý zber,Nápoje,750 ml,7.19,,
 16258,Villa Víno Rača Sauvignon Exclusive výber z hrozna,Nápoje,750 ml,7.19,,
+14870,Villa Víno Rača Svätovavrinecké Exclusive výber z hrozna,Nápoje,750 ml,7.39,,
 14866,Villa Víno Rača Tereziánska Frankovka Exclusive,Nápoje,750 ml,7.19,,
 15288,Villa Víno Rača Tramín červený Pressburg,Nápoje,750 ml,4.59,,
 3518,Vimixa Rezance na rýchlu prípravu,Trvanlivé,500 g,2.79,,
+1538,Viña Tarapacá Carmenere Variet,Nápoje,750 ml,8.89,,
 1786,Viña Tarapacá Merlot,Nápoje,750 ml,8.89,,
+1730,Viña Tarapacá Syrah Gran Reserve,Nápoje,750 ml,14.99,,
 1520,Viña Tarapacá Syrah Variet,Nápoje,750 ml,8.89,,
 14980,Vinařské Závody Topolčianky Alibernet Fresh neskorý zber,Nápoje,750 ml,5.99,,
 15018,Vinařské Závody Topolčianky Alibernet Chateau,Nápoje,750 ml,4.79,4.09,2026-12-01
@@ -9747,6 +9750,7 @@ id,product,category,pack,price,sale_price,sale_until
 14394,Vinica Zmes s kukuricou,Mrazené,350 g,1.05,,
 14384,Vinica Zmes so šampiňónmi,Mrazené,350 g,1.09,,
 42286,Vinkor Dunaj,Nápoje,750 ml,19.49,,
+15318,Vinkor Rizling rýnsky,Nápoje,750 ml,13.49,,
 9964,Vino Levice Frankovka modrá,Nápoje,5 l,17.99,,
 9966,Vino Levice Müllerov strapec,Nápoje,5 l,17.99,,
 41332,Víno Nichta Classic Alibernet,Nápoje,750 ml,7.59,,
@@ -9757,7 +9761,6 @@ id,product,category,pack,price,sale_price,sale_until
 42102,Víno Nichta Fusion Rizling rýnsky,Nápoje,750 ml,7.59,,
 41964,Víno Nichta Muškát moravský 66,Nápoje,750 ml,8.99,,
 42108,Víno Nichta Rizling rýnsky,Nápoje,750 ml,12.49,,
-42104,Víno Nichta Terroir Devín Močiarno,Nápoje,750 ml,12.49,,
 42106,Víno Nichta Terroir Dunaj Kruhy,Nápoje,750 ml,12.49,,
 46354,Víno Nichta Terroir Kruhy Rizling Vlašský,Nápoje,750 ml,13.99,,
 41966,Víno Nichta Tramín červený,Nápoje,750 ml,8.99,,
@@ -9925,6 +9928,7 @@ id,product,category,pack,price,sale_price,sale_until
 40612,Voxberg Whey 100 Iced Coffee,Zdravie a životný štýl,30 g,2.99,,
 40614,Voxberg Whey 100 Salted Caramel,Zdravie a životný štýl,30 g,2.99,,
 40632,Voxberg Women´s Protein Double Chocolate,Zdravie a životný štýl,990 g,59.99,,
+16748,Vvr Cisarska Kolekcia Cisárska Ribessa,Nápoje,750 ml,6.89,,
 17500,Waffle plnené kakaovo-orieškovou náplňou,Pekáreň a cukráreň,50 g,0.89,,
 17502,Waffle plnené smotanovou náplňou,Pekáreň a cukráreň,50 g,0.89,,
 15856,Wasa Delicatess sucháre,Pekáreň a cukráreň,270 g,2.59,,
@@ -9935,8 +9939,6 @@ id,product,category,pack,price,sale_price,sale_until
 46924,Wera Nova Ruská zmrzlina,Mrazené,220 ml,0.89,,
 7544,"Westmalle Dunbbel pivo, sklo",Nápoje,330 ml,3.49,,
 7546,"Westmalle Tripel pivo, sklo",Nápoje,330 ml,3.69,,
-31262,White Diamonds Dark rum,Nápoje,700 ml,16.49,,
-31264,White Diamonds White rum,Nápoje,700 ml,16.49,,
 41536,Wissa Celihope arašidová oblátka polomáčaná bezlepková,Trvanlivé,35 g,0.75,,
 36956,Wissa Celihope Oblátka polomáčaná vanilková bezlepková,Trvanlivé,35 g,0.75,,
 11904,Wissa Diabeta Oblátka kakaová máčaná,Trvanlivé,32 g,0.76,,
@@ -10000,7 +10002,6 @@ id,product,category,pack,price,sale_price,sale_until
 16794,Zápražný Pinot Gris biele víno,Nápoje,750 ml,13.99,,
 39566,Zarotti Sardelové filety v oleji,Trvanlivé,140 g,7.89,5.99,2026-12-04
 28078,"Zázvor, tácka",Ovocie a zelenina,500 g,3.19,,
-1000028078,"Zázvor, tácka",Ovocie a zelenina,500 g,3.19,2.23,2026-11-30
 3896,"Zázvor, vanička",Ovocie a zelenina,150 g,1.49,,
 8680,Zbojnicka Hruškovica 42%,Nápoje,700 ml,20.99,,
 40222,Zbojnicka Jablkovica 42%,Nápoje,700 ml,20.99,,
@@ -10103,7 +10104,7 @@ id,product,category,pack,price,sale_price,sale_until
 52818,"Zott Jogurt bez pridaného cukru broskyňa-mango/ jablko-hruška/ jahoda/ čerešňa, 1 ks",Mliečne a chladené,150 g,0.69,,
 44982,Zott Monte čokoládový,Mrazené,100 ml,1.99,,
 28194,Zott Monte dezert s lentilkami,Mliečne a chladené,70 g,1.09,,
-1000028194,Zott Monte dezert s lentilkami,Mliečne a chladené,70 g,1.09,0.98,2026-12-02
+1000028194,Zott Monte dezert s lentilkami,Mliečne a chladené,70 g,1.09,0.6,2026-12-02
 30454,Zott Monte Ice Cream Sandwich,Mrazené,120 ml,2.19,,
 44980,Zott Monte kornút zmrzlina 3×120 ml,Mrazené,360 ml,6.89,,
 2048,Zott Monte Maxi mliečny dezert 4x100g,Mliečne a chladené,400 g,2.59,,
@@ -10136,6 +10137,7 @@ id,product,category,pack,price,sale_price,sale_until
 5704,Zott Zottarella Mozzarella Minis Classic,Mliečne a chladené,150 g,2.79,,
 19832,Zott Zottarella Protein syrové tyčinky,Mliečne a chladené,84 g,1.95,,
 23772,"Zubrowka Biala 37,5 %",Nápoje,700 ml,12.49,,
+23770,"Zubrowka Bison Grass 37,5%",Nápoje,700 ml,12.49,,
 30458,Zvolenský Arašidy slaný karamel zmrzlina,Mrazené,420 ml,4.49,,
 5758,Zvolenský Grécky jogurt bez laktózy čučoriedka,Mliečne a chladené,125 g,0.85,,
 17390,Zvolenský Grécky jogurt biely,Mliečne a chladené,320 g,1.59,,
@@ -10145,8 +10147,8 @@ id,product,category,pack,price,sale_price,sale_until
 37124,Zvolenský Grécky jogurt broskyňa mango,Mliečne a chladené,125 g,0.89,,
 12254,Zvolenský Grécky jogurt čoko kokos,Mliečne a chladené,125 g,0.89,,
 12256,Zvolenský Grécky jogurt jahoda,Mliečne a chladené,125 g,0.89,,
-1000046892,Zvolenský Grécky jogurt light biely,Mliečne a chladené,125 g,0.84,0.75,2026-11-30
 46892,Zvolenský Grécky jogurt light biely,Mliečne a chladené,125 g,0.84,,
+1000046892,Zvolenský Grécky jogurt light biely,Mliečne a chladené,125 g,0.84,0.3,2026-11-30
 55776,Zvolenský Grécky jogurt marakuja,Mliečne a chladené,125 g,0.88,,
 5274,Zvolenský Grécky jogurt s trstinovým cukrom,Mliečne a chladené,320 g,1.59,,
 12258,Zvolenský Grécky jogurt stracciatella,Mliečne a chladené,125 g,0.89,,
@@ -10172,7 +10174,7 @@ id,product,category,pack,price,sale_price,sale_until
 5218,Zvolenský Smotanový jogurt stracciatella,Mliečne a chladené,320 g,1.39,,
 49966,Zvolenský Smotanový jogurt Stracciatella,Mliečne a chladené,145 g,0.62,,
 11942,Zvolenský Smotanový jogurt vanilka,Mliečne a chladené,145 g,0.62,0.3,2026-11-30
-1000011942,Zvolenský Smotanový jogurt vanilka,Mliečne a chladené,145 g,0.62,0.27,2026-11-30
+1000011942,Zvolenský Smotanový jogurt vanilka,Mliečne a chladené,145 g,0.62,0.2,2026-11-30
 52806,Zvolenský Smotanový jogurt XXL ovocný mix,Mliečne a chladené,200 g,0.66,,
 42324,Zwan Bravčový luncheon meat,Trvanlivé,200 g,4.39,,
 41446,Zwan Hot dog párky,Trvanlivé,270 g,3.99,,
@@ -10193,11 +10195,12 @@ id,product,category,pack,price,sale_price,sale_until
 43852,Živina Kimchi Nepálivé,Trvanlivé,500 g,10.49,,
 43848,Živina Kimchi Nepálivé,Trvanlivé,300 g,7.19,,
 43846,Živina Kimchi Pálivé,Trvanlivé,500 g,10.49,,
-1000043850,Živina Kimchi Pálivé,Trvanlivé,300 g,7.19,3.59,2026-12-23
+1000043850,Živina Kimchi Pálivé,Trvanlivé,300 g,7.19,1.99,2026-12-23
 43850,Živina Kimchi Pálivé,Trvanlivé,300 g,7.19,3.99,2026-12-23
 43856,Živina Kimchi shiitake,Trvanlivé,400 g,10.49,,
 43742,Živina Kimchi stredne pikantné (natur),Trvanlivé,500 g,10.49,,
 49174,Živina Kimchi zálievka na šalát,Trvanlivé,250 g,5.99,,
+1000043754,Živina Kombucha bazalka posvätná,Nápoje,330 ml,3.09,1.05,2026-12-29
 43754,Živina Kombucha bazalka posvätná,Nápoje,330 ml,3.09,,
 43752,Živina Kombucha Citronová tráva,Nápoje,330 ml,3.09,,
 43756,Živina Kombucha jazmín,Nápoje,330 ml,3.09,,
@@ -10217,7 +10220,7 @@ id,product,category,pack,price,sale_price,sale_until
 49170,Živina Pesto Shiitake,Trvanlivé,140 g,7.89,,
 49168,Živina Pho polievka,Trvanlivé,200 g,5.19,,
 43762,Živina Ramen polievka Adam Rundus,Trvanlivé,200 g,5.29,,
-1000043826,Živina Sladká chilli omáčka pálivá (Štěpán Návrat),Trvanlivé,270 g,7.19,4.49,2026-12-16
+1000043826,Živina Sladká chilli omáčka pálivá (Štěpán Návrat),Trvanlivé,270 g,7.19,3.09,2026-12-16
 43826,Živina Sladká chilli omáčka pálivá (Štěpán Návrat),Trvanlivé,270 g,7.19,4.99,2026-12-16
 54742,Živina Sladkokyselá omáčka s ananasem,Trvanlivé,300 g,6.79,,
 43746,Živina Sójovka japonská prírodne fermentovaná,Trvanlivé,500 ml,7.59,,
