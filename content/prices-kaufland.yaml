@@ -5,14 +5,14 @@ entries:
     store: kaufland
     product: Banány
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.59
   - ingredient: banan
     store: kaufland
     product: Banány
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.19
     sale_until: 2026-12-09
@@ -41,14 +41,14 @@ entries:
     store: kaufland
     product: Brokolica
     pack: 500 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.79
   - ingredient: brokolica
     store: kaufland
     product: Brokolica
     pack: 500 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 0.99
     sale_until: 2026-12-06
@@ -112,14 +112,14 @@ entries:
     store: kaufland
     product: Z lásky k tradícii Cibuľa červená
     pack: 500 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 0.79
   - ingredient: cibula-cervena
     store: kaufland
     product: Z lásky k tradícii Cibuľa červená
     pack: 500 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 0.59
     sale_until: 2026-12-09
@@ -134,14 +134,14 @@ entries:
     store: kaufland
     product: Citróny bezjadierkové
     pack: 450 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.99
   - ingredient: citron
     store: kaufland
     product: Citróny bezjadierkové
     pack: 450 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.29
     sale_until: 2026-12-09
@@ -163,9 +163,17 @@ entries:
     store: kaufland
     product: Cuketa
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.19
+  - ingredient: cuketa
+    store: kaufland
+    product: Cuketa
+    pack: 1 kg
+    date: 2026-12-06
+    url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
+    price: 1.49
+    sale_until: 2026-12-09
   - ingredient: gastany
     store: kaufland
     product: Gaštany
@@ -219,7 +227,7 @@ entries:
     store: kaufland
     product: Hrozno tmavé bezjadierkové
     pack: 500 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.15
   - ingredient: hruska
@@ -324,7 +332,7 @@ entries:
     store: kaufland
     product: Jahody
     pack: 250 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.99
   - ingredient: jahody
@@ -345,14 +353,14 @@ entries:
     store: kaufland
     product: Kaleráb
     pack: 1 ks
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 0.79
   - ingredient: kalerab
     store: kaufland
     product: Kaleráb
     pack: 1 ks
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 0.59
     sale_until: 2026-12-09
@@ -381,14 +389,14 @@ entries:
     store: kaufland
     product: Kivi
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 3.99
   - ingredient: kiwi
     store: kaufland
     product: Kivi
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.19
     sale_until: 2026-12-09
@@ -403,28 +411,36 @@ entries:
     store: kaufland
     product: Maliny
     pack: 125 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.99
+  - ingredient: maliny
+    store: kaufland
+    product: Maliny
+    pack: 125 g
+    date: 2026-12-06
+    url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
+    price: 2.19
+    sale_until: 2026-12-09
   - ingredient: mandle
     store: kaufland
     product: K-Classic Mandle
     pack: 200 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.99
   - ingredient: mandle
     store: kaufland
     product: K-Classic Mandle
     pack: 100 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.52
   - ingredient: mandle
     store: kaufland
     product: K-Classic Mandle
     pack: 200 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.39
     sale_until: 2026-12-16
@@ -432,7 +448,7 @@ entries:
     store: kaufland
     product: K-Classic Mandle
     pack: 100 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.19
     sale_until: 2026-12-09
@@ -482,14 +498,14 @@ entries:
     store: kaufland
     product: Mrkva
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.39
   - ingredient: mrkva
     store: kaufland
     product: Mrkva
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 0.79
     sale_until: 2026-12-09
@@ -511,14 +527,14 @@ entries:
     store: kaufland
     product: Costa D´Oro BIO Olivový olej
     pack: 500 ml
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 7.99
   - ingredient: olivovy-olej
     store: kaufland
     product: Costa D´Oro BIO Olivový olej
     pack: 500 ml
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 5.19
     sale_until: 2026-12-09
@@ -603,14 +619,14 @@ entries:
     store: kaufland
     product: Pomaranče
     pack: 2 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 3.99
   - ingredient: pomaranc
     store: kaufland
     product: Pomaranče
     pack: 2 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 2.19
     sale_until: 2026-12-09
@@ -618,14 +634,14 @@ entries:
     store: kaufland
     product: Pomaranče ružové
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 3.19
   - ingredient: pomaranc
     store: kaufland
     product: Pomaranče ružové
     pack: 1 kg
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.99
     sale_until: 2026-12-09
@@ -710,14 +726,14 @@ entries:
     store: kaufland
     product: Špenát baby
     pack: 125 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 1.39
   - ingredient: spenat
     store: kaufland
     product: Špenát baby
     pack: 125 g
-    date: 2026-12-05
+    date: 2026-12-06
     url: https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html?kloffer-week=current
     price: 0.89
     sale_until: 2026-12-09
