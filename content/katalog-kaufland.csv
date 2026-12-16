@@ -81,7 +81,7 @@ offer,product,category,pack,price,old_price,from,to
 20261217000000.00102940.SK.1020.0000019409,Aljašská treska obaľované filety,Vianoce,800 g,5.19,6.49,2026-12-17,2026-12-24
 20261210000000.00106999.SK.1020.0000018770,Almighurt Zakysaný mliečny výrobok,Čerstvé výrobky,500 g,2.49,3.59,2026-12-10,2026-12-16
 20261210000000.00133420.SK.1020.0000018770,Aloe Vera Nealkoholický nápoj ochutený,Nápoje,"1,5 l",0.99,1.39,2026-12-10,2026-12-16
-20261217000000.00033026.SK.1020.0000019409,Amarylka v keramike izbová rastlina,"Čerstvé ovocie a zelenina, Kvety",1 kus,8.99,,2026-12-17,2026-12-24
+20261217000000.00033026.SK.1020.0000019409,Amarylka v keramike (Amaryllis),"Čerstvé ovocie a zelenina, Kvety",1 kus,8.99,,2026-12-17,2026-12-24
 20261217000000.00130709.SK.1020.0000019409,AMI Kačacia pečeň,Vianoce,500 g,6.69,8.99,2026-12-17,2026-12-24
 20261217000000.20760327.SK.1020.0000019409,Amoretta Dezert,"Káva, čaj, sladké, slané",106 g,1.89,2.49,2026-12-17,2026-12-24
 20261210000000.09701660.SK.1020.0000020318,Ananás,"Čerstvé ovocie a zelenina, Kvety",1 kus,1.49,3.39,2026-12-10,2026-12-24
@@ -90,7 +90,7 @@ offer,product,category,pack,price,old_price,from,to
 20261210000000.00019078.SK.1020.0000018770,Ararat Brandy,Nápoje,"0,7 l",14.99,19.99,2026-12-10,2026-12-16
 20261217000000.00138851.SK.1020.0000019409,Austria Mozartove gule,"Káva, čaj, sladké, slané",148 g,2.59,3.49,2026-12-17,2026-12-24
 20261213000000.00076281.SK.1020.0000018790,Babička Kyslá smotana,Ponuka OD DO,200 g,0.99,1.19,2026-12-13,2026-12-16
-20261217000000.00010959.SK.1020.0000019468,Babička Tvaroh mäkký hrudkovitý,Čerstvé výrobky,250 g,1.19,1.95,2026-12-17,2026-12-24
+20261217000000.00010959.SK.1020.0000019409,Babička Tvaroh mäkký hrudkovitý,Čerstvé výrobky,250 g,1.19,1.95,2026-12-17,2026-12-24
 20261217000000.00072099.SK.1020.0000019409,Babičkin kváskový bochník,Pečivo,405 g,1.29,1.79,2026-12-17,2026-12-24
 20261217000000.00048947.SK.1020.0000019409,Bageta s cesnakovým maslom,Pečivo,155 g,0.55,0.7,2026-12-17,2026-12-24
 20261217000000.20012084.SK.1020.0000019409,Bailey´s Likér,Vianoce,"0,5 l",13.99,19.99,2026-12-17,2026-12-24
@@ -565,6 +565,7 @@ offer,product,category,pack,price,old_price,from,to
 20261210000000.00410081.SK.1020.0000018645,Milsy Bánovecký Smotanový jogurt,Čerstvé výrobky,145 g,0.39,0.75,2026-12-10,2026-12-16
 20261210000000.01001056.SK.1020.0000018770,Milsy Gastro oštiepok,Čerstvé výrobky,100 g,0.89,1.19,2026-12-10,2026-12-16
 20261217000000.00089911.SK.1020.0000019409,Milsy Syrové nite,Vianoce,500 g,4.99,6.99,2026-12-17,2026-12-24
+20261217000000.20784936.SK.1020.0000019409,Mini Uhorky,"Čerstvé ovocie a zelenina, Kvety",750 g balenie,2.19,2.99,2026-12-17,2026-12-24
 20261210000000.20941558.SK.1020.0000018770,Mini veka so zníženým obs. sacharidov,Pečivo,220 g,0.89,1.19,2026-12-10,2026-12-16
 20261210000000.00141504.SK.1020.0000018770,Minit home Jemné pečivo marhuľové,Mrazené výrobky,1 kg,4.69,,2026-12-10,2026-12-16
 20261210000000.00133231.SK.1020.0000018770,Mitická Minerálna voda,Nápoje,"1,5 l",0.32,0.59,2026-12-10,2026-12-16
@@ -590,7 +591,7 @@ offer,product,category,pack,price,old_price,from,to
 20261217000000.20657268.SK.1020.0000019409,Nekton Kaviár čierny,Vianoce,50 g,1.79,2.57,2026-12-17,2026-12-24
 20261210000000.20921375.SK.1020.0000018770,Nekton Losos plátky údený,Vianoce,100 g,4.19,5.99,2026-12-10,2026-12-16
 20261217000000.01206863.SK.1020.0000019423,Nekton Navegar Sardelové filety,Trvanlivé potraviny,50 g,2.37,,2026-12-17,2026-12-24
-20261217000000.20108159.SK.1020.0000018974,Nekton Sardelová pasta,Vianoce,60 g,0.89,1.18,2026-12-17,2026-12-24
+20261217000000.20108159.SK.1020.0000019423,Nekton Sardelová pasta,Vianoce,60 g,0.89,1.18,2026-12-17,2026-12-24
 20261210000000.00035482.SK.1020.0000018770,Nelapek Duetky,Pečivo,220 g,0.95,1.39,2026-12-10,2026-12-16
 20261210000000.20025844.SK.1020.0000018770,Nescafé Instantná káva,"Káva, čaj, sladké, slané",20 kusov,4.49,6.49,2026-12-10,2026-12-16
 20261210000000.02401973.SK.1020.0000018770,Nescafé Instantná káva,Vianoce,180 - 200 g,5.79,7.99,2026-12-10,2026-12-16
@@ -717,14 +718,14 @@ offer,product,category,pack,price,old_price,from,to
 20261112000000.20862635.SK.1020.0000018486,Silvercrest Formy na čokoládu,Vianočné pečenie,2 kusy v balení,1.99,3.49,2026-11-12,2026-12-16
 20261112000000.20862629.SK.1020.0000018486,Silvercrest Košíčky na muffiny,Vianočné pečenie,16 kusov v balení,1.99,3.49,2026-11-12,2026-12-16
 20261112000000.20981586.SK.1020.0000019391,Silvercrest Miska,Vianočné pečenie,1 kus,3.99,5.99,2026-11-12,2026-12-16
-20261112000000.20980972.SK.1020.0000018486,Silvercrest Miska na vodný kúpeľ,Vianočné pečenie,1 kus,1.99,2.99,2026-11-12,2026-12-16
+20261112000000.20980972.SK.1020.0000018486,Silvercrest Miska na vodný kúpeľ,Vianočné pečenie,1 kus,1.99,,2026-11-12,2026-12-16
 20261112000000.20862637.SK.1020.0000018486,Silvercrest Odmerkové lyžičky,Vianočné pečenie,4 kusy v balení,1.99,3.49,2026-11-12,2026-12-16
 20261112000000.20862630.SK.1020.0000018486,Silvercrest Podložka na pečenie,Vianočné pečenie,1 kus,1.99,3.49,2026-11-12,2026-12-16
 20261112000000.20981580.SK.1020.0000019391,Silvercrest Servírovací podnos,Vianočné pečenie,1 kus,5.99,7.99,2026-11-12,2026-12-16
 20261112000000.20981579.SK.1020.0000019391,Silvercrest Servírovací podnos,Vianočné pečenie,1 kus,5.99,7.99,2026-11-12,2026-12-16
 20261112000000.20981578.SK.1020.0000019391,Silvercrest Servírovací podnos,Vianočné pečenie,1 kus,5.99,7.99,2026-11-12,2026-12-16
 20261112000000.20981577.SK.1020.0000019391,Silvercrest Servírovací podnos,Vianočné pečenie,1 kus,5.99,7.99,2026-11-12,2026-12-16
-20261112000000.20980971.SK.1020.0000018486,Silvercrest Sitko,Vianočné pečenie,1 kus,1.99,2.99,2026-11-12,2026-12-16
+20261112000000.20980971.SK.1020.0000018486,Silvercrest Sitko,Vianočné pečenie,1 kus,1.99,,2026-11-12,2026-12-16
 20261112000000.20981587.SK.1020.0000019391,Silvercrest Súprava dóz,Vianočné pečenie,3 kusy v balení,6.99,8.99,2026-11-12,2026-12-16
 20261112000000.20977528.SK.1020.0000018486,Silvercrest Súprava na pečenie,Vianočné pečenie,2 kusy v balení,1.99,3.49,2026-11-12,2026-12-16
 20261112000000.20862636.SK.1020.0000018486,Silvercrest Súprava odmeriek,Vianočné pečenie,2 kusy v balení,1.99,3.49,2026-11-12,2026-12-16
@@ -777,7 +778,7 @@ offer,product,category,pack,price,old_price,from,to
 20261217000000.00109789.SK.1020.0000019409,Španielska saláma Fuet,"Mäso, hydina, údeniny",170 g,2.09,2.69,2026-12-17,2026-12-24
 20261217000000.20868287.SK.1020.0000019409,Špice s tekutou náplňou 190 g,Pečivo,190 g,3.19,,2026-12-17,2026-12-24
 20261210000000.00076406.SK.1020.0000018770,Šunka od kosti,"Mäso, hydina, údeniny",100 g,0.89,1.19,2026-12-10,2026-12-16
-20261217000000.20282665.SK.1020.0000019559,Šunka Retro pultový predaj,"Mäso, hydina, údeniny",100 g,0.61,1.09,2026-12-17,2026-12-24
+20261217000000.20282665.SK.1020.0000019409,Šunka Retro pultový predaj,"Mäso, hydina, údeniny",100 g,0.61,1.09,2026-12-17,2026-12-24
 20261210000000.00138731.SK.1020.0000018770,Šunka z morčacích pŕs pultový predaj,"Mäso, hydina, údeniny",100 g,0.99,1.19,2026-12-10,2026-12-16
 20261210000000.00066860.SK.1020.0000018770,Šunková saláma,"Mäso, hydina, údeniny",100 g,0.54,0.89,2026-12-10,2026-12-16
 20261210000000.00052675.SK.1020.0000018770,Šunkové koleno pultový predaj,"Mäso, hydina, údeniny",100 g,0.44,0.79,2026-12-10,2026-12-16
@@ -803,7 +804,7 @@ offer,product,category,pack,price,old_price,from,to
 20261210000000.00048692.SK.1020.0000018770,Toffifee Dezert,"Káva, čaj, sladké, slané",250 g,3.49,4.99,2026-12-10,2026-12-16
 20261217000000.02705601.SK.1020.0000018767,Toffifee Dezert,"Káva, čaj, sladké, slané",400 g,5.99,8.19,2026-12-17,2026-12-24
 20261217000000.00136682.SK.1020.0000019409,Tradičná klobása domáca,"Mäso, hydina, údeniny",100 g,0.89,1.19,2026-12-17,2026-12-24
-20261217000000.20996730.SK.1020.0000018767,Tradičná neúdená klobása do kapustnice,"Mäso, hydina, údeniny",600 g,4.5,6.5,2026-12-17,2026-12-24
+20261217000000.20996730.SK.1020.0000019409,Tradičná neúdená klobása do kapustnice,"Mäso, hydina, údeniny",600 g,4.5,6.5,2026-12-17,2026-12-24
 20261217000000.00083065.SK.1020.0000019409,Tradične údená krkovička,"Mäso, hydina, údeniny",cena za 100 g,0.69,,2026-12-17,2026-12-24
 20261210000000.01003997.SK.1020.0000018770,Treska,Lahôdky,100 g,0.44,0.59,2026-12-10,2026-12-16
 20261210000000.02201770.SK.1020.0000018770,Triumph Vodka,Nápoje,"0,7 l",7.99,10.99,2026-12-10,2026-12-16
@@ -832,8 +833,8 @@ offer,product,category,pack,price,old_price,from,to
 20261210000000.20981771.SK.1020.0000018770,Vianočka s brusnicami,Pečivo,280 g,1.69,2.29,2026-12-10,2026-12-16
 20261210000000.09903142.SK.1020.0000018770,Vianočná hviezda (Euphorbia pulcherrima),"Čerstvé ovocie a zelenina, Kvety",1 kus,3.99,,2026-12-10,2026-12-16
 20261217000000.09903114.SK.1020.0000019409,Vianočná hviezda zdobená (Euphorbia pulcherrima),"Čerstvé ovocie a zelenina, Kvety",1 kus,4.99,,2026-12-17,2026-12-24
-20261217000000.00055836.SK.1020.0000019409,Vianočný kaktus (Schlumbergera),"Čerstvé ovocie a zelenina, Kvety",1 kus,5.99,,2026-12-17,2026-12-24
 20261210000000.09900930.SK.1020.0000018770,Vianočný kaktus (Schlumbergera),"Čerstvé ovocie a zelenina, Kvety",1 kus,2.49,,2026-12-10,2026-12-16
+20261217000000.00055836.SK.1020.0000019409,Vianočný kaktus dvojfarebný (Schlumbergera),"Čerstvé ovocie a zelenina, Kvety",1 kus,5.99,,2026-12-17,2026-12-24
 20261112000000.20217256.SK.1020.0000018486,Vianočný podnos,Vianočné pečenie,1 kus,3.99,4.99,2026-11-12,2026-12-16
 20261112000000.20217266.SK.1020.0000018486,Vianočný podnos,Vianočné pečenie,1 kus,2.99,3.99,2026-11-12,2026-12-16
 20261210000000.20335845.SK.1020.0000018770,Vici Obaľované krevety torpédo,Vianoce,300 g,3.49,4.99,2026-12-10,2026-12-16
