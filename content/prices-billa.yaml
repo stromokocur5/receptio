@@ -5,21 +5,21 @@ entries:
     store: billa
     product: ANANÁS KUS-84/175438
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/ananas-kus84175438-84175438
     price: 3.99
   - ingredient: arasidy
     store: billa
     product: NICE BITES ARAŠIDY PRAŽ. NESOLENÉ 200G
     pack: 200 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/nice-bites-arasidy-praz-nesolene-200g-84253683
     price: 1.35
   - ingredient: arasidy
     store: billa
     product: NICE BITES ARAŠIDY PRAŽ. NESOLENÉ 200G
     pack: 200 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/nice-bites-arasidy-praz-nesolene-200g-84253683
     price: 0.99
     sale_until: 2026-12-29
@@ -27,14 +27,14 @@ entries:
     store: billa
     product: AVOKÁDO KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/avokado-kus-84181676
     price: 1.99
   - ingredient: avokado
     store: billa
     product: AVOKÁDO KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/avokado-kus-84181676
     price: 0.99
     sale_until: 2026-12-29
@@ -42,7 +42,7 @@ entries:
     store: billa
     product: AVOKÁDO ZRELÉ KUS BONVIA PREMIUM
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/avokado-zrele-kus-bonvia-premium-84257591
     price: 2.79
   - ingredient: banan
@@ -56,7 +56,7 @@ entries:
     store: billa
     product: BANÁNY VOĽNÉ BONVIA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/banany-volne-bonvia-84258612
     price: 1.59
   - ingredient: batat
@@ -84,14 +84,14 @@ entries:
     store: billa
     product: BROKOLICA 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/brokolica-500g-84181736
     price: 1.99
   - ingredient: brokolica
     store: billa
     product: BROKOLICA 500G / BON VIA
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/brokolica-500g-bon-via-84233646
     price: 1.99
   - ingredient: cesnak
@@ -105,65 +105,49 @@ entries:
     store: billa
     product: CESSI FUSILLI BEZVAJ. CESTOVINY 400G
     pack: 400 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cessi-fusilli-bezvaj-cestoviny-400g-84221854
-    price: 1.09
-  - ingredient: cestoviny
-    store: billa
-    product: CESSI FUSILLI BEZVAJ. CESTOVINY 400G
-    pack: 400 g
-    date: 2026-12-23
-    url: https://www.billa.sk/produkty/cessi-fusilli-bezvaj-cestoviny-400g-84221854
-    price: 0.79
-    sale_until: 2026-12-29
-  - ingredient: cestoviny
-    store: billa
-    product: CESSI TURBÁNKY BEZVAJ. CESTOVINY 400G
-    pack: 400 g
-    date: 2026-12-23
-    url: https://www.billa.sk/produkty/cessi-turbanky-bezvaj-cestoviny-400g-84221852
     price: 1.09
   - ingredient: cestoviny
     store: billa
     product: CESSI TURBÁNKY BEZVAJ. CESTOVINY 400G
     pack: 400 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cessi-turbanky-bezvaj-cestoviny-400g-84221852
-    price: 0.79
-    sale_until: 2026-12-29
+    price: 1.09
   - ingredient: cestoviny
     store: billa
     product: PANZANI EXPRESS SPAGHETTI BEZVAJ.500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/panzani-express-spaghetti-bezvaj500g-84211191
     price: 2.79
   - ingredient: cestoviny
     store: billa
     product: PANZANI MAKARÓNY 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/panzani-makarony-500g-84215514
     price: 2.69
   - ingredient: cestoviny
     store: billa
     product: PANZANI MOTÝLIKY CES.Z TVR.PŠENICE 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/panzani-motyliky-cesz-tvrpsenice-500g-84172240
     price: 2.69
   - ingredient: cestoviny
     store: billa
     product: PANZANI PENNE 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/panzani-penne-1kg-84261369
     price: 3.49
   - ingredient: cestoviny
     store: billa
     product: PANZANI SPAGHETTI 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/panzani-spaghetti-1kg-84261367
     price: 3.49
   - ingredient: cestoviny
@@ -177,14 +161,14 @@ entries:
     store: billa
     product: CIBUĽA ŽLTÁ VOĽNÁ CHUTE SLOVENSKA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cibula-zlta-volna-chute-slovenska-84226045
     price: 0.99
   - ingredient: cibula
     store: billa
     product: CIBUĽA ŽLTÁ VOĽNÁ CHUTE SLOVENSKA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cibula-zlta-volna-chute-slovenska-84226045
     price: 0.59
     sale_until: 2026-12-29
@@ -206,14 +190,14 @@ entries:
     store: billa
     product: LAGRIS CÍCER 450G
     pack: 450 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-cicer-450g-84206053
     price: 2.45
   - ingredient: cicer-suchy
     store: billa
     product: LAGRIS CÍCER 450G
     pack: 450 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-cicer-450g-84206053
     price: 1.69
     sale_until: 2026-12-29
@@ -221,14 +205,14 @@ entries:
     store: billa
     product: CITRÓNY VOĽNÉ / BON VIA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/citrony-volne-bon-via-84233668
     price: 2.99
   - ingredient: citron
     store: billa
     product: CITRÓNY VOĽNÉ / BON VIA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/citrony-volne-bon-via-84233668
     price: 1.99
     sale_until: 2026-12-29
@@ -236,21 +220,21 @@ entries:
     store: billa
     product: CLEVER CITRÓNY 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/clever-citrony-500g-84193101
     price: 0.99
   - ingredient: cucoriedky
     store: billa
     product: CUCORIEDKY 125G
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125g-84184733
     price: 2.69
   - ingredient: cucoriedky
     store: billa
     product: CUCORIEDKY 125G
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125g-84184733
     price: 1.99
     sale_until: 2026-12-29
@@ -258,14 +242,14 @@ entries:
     store: billa
     product: CUCORIEDKY 125G CHUTE SLOVENSKA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125g-chute-slovenska-84223102
     price: 2.69
   - ingredient: cucoriedky
     store: billa
     product: CUCORIEDKY 125G CHUTE SLOVENSKA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125g-chute-slovenska-84223102
     price: 1.99
     sale_until: 2026-12-29
@@ -273,14 +257,14 @@ entries:
     store: billa
     product: CUCORIEDKY 125G/BON VIA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125gbon-via-84263234
     price: 2.69
   - ingredient: cucoriedky
     store: billa
     product: CUCORIEDKY 125G/BON VIA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125gbon-via-84263234
     price: 1.99
     sale_until: 2026-12-29
@@ -302,14 +286,14 @@ entries:
     store: billa
     product: ČUČORIEDKY 125G BON VIA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125g-bon-via-84237827
     price: 2.69
   - ingredient: cucoriedky
     store: billa
     product: ČUČORIEDKY 125G BON VIA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/cucoriedky-125g-bon-via-84237827
     price: 1.99
     sale_until: 2026-12-29
@@ -331,14 +315,14 @@ entries:
     store: billa
     product: KORUNNÝ CUKOR KRYŠTÁLOVÝ 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/korunny-cukor-krystalovy-1kg-84206595
     price: 1.29
   - ingredient: cukor
     store: billa
     product: SWEET FAMILY CUKOR KRYŠTÁLOVÝ 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/sweet-family-cukor-krystalovy-1kg-84168224
     price: 1.29
   - ingredient: cvikla
@@ -366,14 +350,14 @@ entries:
     store: billa
     product: DATLE VYKÔSTKOVANÉ SUSENÉ 200G
     pack: 200 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/datle-vykostkovane-susene-200g-84212769
     price: 3.49
   - ingredient: datle
     store: billa
     product: DATLE VYKÔSTKOVANÉ SUSENÉ 200G
     pack: 200 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/datle-vykostkovane-susene-200g-84212769
     price: 2.79
     sale_until: 2026-12-29
@@ -409,14 +393,14 @@ entries:
     store: billa
     product: LAGRIS FAZUĽA BIELA MALÁ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-biela-mala-250g-84184892
     price: 1.09
   - ingredient: fazula-biela-sucha
     store: billa
     product: LAGRIS FAZUĽA BIELA MALÁ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-biela-mala-250g-84184892
     price: 0.89
     sale_until: 2026-12-29
@@ -424,14 +408,14 @@ entries:
     store: billa
     product: LAGRIS FAZUĽA BIELA VEĽKÁ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-biela-velka-250g-84223713
     price: 1.19
   - ingredient: fazula-biela-sucha
     store: billa
     product: LAGRIS FAZUĽA BIELA VEĽKÁ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-biela-velka-250g-84223713
     price: 0.99
     sale_until: 2026-12-29
@@ -439,14 +423,14 @@ entries:
     store: billa
     product: LAGRIS FAZUĽA BIELA VEĽKÁ 450G V
     pack: 450 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-biela-velka-450g-v-84193372
     price: 2.79
   - ingredient: fazula-biela-sucha
     store: billa
     product: LAGRIS FAZUĽA BIELA VEĽKÁ 450G V
     pack: 450 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-biela-velka-450g-v-84193372
     price: 1.69
     sale_until: 2026-12-29
@@ -461,14 +445,14 @@ entries:
     store: billa
     product: LAGRIS FAZUĽA ČERVENÁ ĽADVINKA 480G
     pack: 480 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-cervena-ladvinka-480g-84193373
     price: 1.79
   - ingredient: fazula-cervena-sucha
     store: billa
     product: LAGRIS FAZUĽA ČERVENÁ ĽADVINKA 480G
     pack: 480 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-fazula-cervena-ladvinka-480g-84193373
     price: 1.49
     sale_until: 2026-12-29
@@ -483,24 +467,16 @@ entries:
     store: billa
     product: BABIČ.VOĽBA HLAD.PŠEN.MÚKA 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/babicvolba-hladpsenmuka-1kg-84212660
     price: 1.39
   - ingredient: hladka-muka
     store: billa
     product: VITAFLÓRA PŠEN.MÚKA HLAD.ŠPEC.EXTRA 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/vitaflora-psenmuka-hladspecextra-1kg-84261049
     price: 0.85
-  - ingredient: hladka-muka
-    store: billa
-    product: VITAFLÓRA PŠEN.MÚKA HLAD.ŠPEC.EXTRA 1KG
-    pack: 1 kg
-    date: 2026-12-23
-    url: https://www.billa.sk/produkty/vitaflora-psenmuka-hladspecextra-1kg-84261049
-    price: 0.45
-    sale_until: 2026-12-29
   - ingredient: horcica
     store: billa
     product: CLEVER HORCICA KREMZSKÁ 400G
@@ -519,14 +495,14 @@ entries:
     store: billa
     product: DUPETKY PRACLÍKY HORČICA MED CIB.70G
     pack: 70 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/dupetky-pracliky-horcica-med-cib70g-84233585
     price: 1.05
   - ingredient: horcica
     store: billa
     product: DUPETKY PRACLÍKY HORČICA MED CIB.70G
     pack: 70 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/dupetky-pracliky-horcica-med-cib70g-84233585
     price: 0.69
     sale_until: 2026-12-29
@@ -534,35 +510,35 @@ entries:
     store: billa
     product: SNICO HORČICA FRANCÚZSKA 180G
     pack: 180 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-horcica-francuzska-180g-84185870
     price: 1.65
   - ingredient: horcica
     store: billa
     product: SNICO HORČICA S FEFERÓNMI 180G
     pack: 180 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-horcica-s-feferonmi-180g-84164944
     price: 1.65
   - ingredient: horcica
     store: billa
     product: SNICO HORČICA S CHRENOM 180G
     pack: 180 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-horcica-s-chrenom-180g-84164943
     price: 1.65
   - ingredient: horcica
     store: billa
     product: SNICO KRÁĽOVSKÁ HORČICA KREMŽSKÁ 350G
     pack: 350 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-kralovska-horcica-kremzska-350g-84201540
     price: 1.25
   - ingredient: horcica
     store: billa
     product: SNICO KRÁĽOVSKÁ HORČICA KREMŽSKÁ 350G
     pack: 350 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-kralovska-horcica-kremzska-350g-84201540
     price: 0.95
     sale_until: 2026-12-29
@@ -570,14 +546,14 @@ entries:
     store: billa
     product: SNICO KRÁĽOVSKÁ HORČICA PLNOTUČNÁ 350G
     pack: 350 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-kralovska-horcica-plnotucna-350g-84201539
     price: 1.19
   - ingredient: horcica
     store: billa
     product: SNICO KRÁĽOVSKÁ HORČICA PLNOTUČNÁ 350G
     pack: 350 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-kralovska-horcica-plnotucna-350g-84201539
     price: 0.79
     sale_until: 2026-12-29
@@ -606,7 +582,7 @@ entries:
     store: billa
     product: NICE BITES HROZIENKA V MLIEČ.ČOKOL.130G
     pack: 130 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/nice-bites-hrozienka-v-mlieccokol130g-84257465
     price: 2.25
   - ingredient: hrozienka
@@ -620,14 +596,14 @@ entries:
     store: billa
     product: STOLOVÉ HROZNO BIELE 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/stolove-hrozno-biele-500g-84182588
     price: 3.59
   - ingredient: hrozno
     store: billa
     product: STOLOVÉ HROZNO BIELE 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/stolove-hrozno-biele-500g-84182588
     price: 2.19
     sale_until: 2026-12-29
@@ -635,14 +611,14 @@ entries:
     store: billa
     product: STOLOVÉ HROZNO BIELE 500G / BON VIA
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/stolove-hrozno-biele-500g-bon-via-84236166
     price: 3.59
   - ingredient: hrozno
     store: billa
     product: STOLOVÉ HROZNO BIELE 500G / BON VIA
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/stolove-hrozno-biele-500g-bon-via-84236166
     price: 2.19
     sale_until: 2026-12-29
@@ -664,21 +640,21 @@ entries:
     store: billa
     product: STOLOVÉ HROZNO CERVENÉ 500G BONVIA
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/stolove-hrozno-cervene-500g-bonvia-84184016
     price: 3.59
   - ingredient: hrozno
     store: billa
     product: STOLOVÉ HROZNO CERVENÉ-84/184016
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/stolove-hrozno-cervene84184016-84181692
     price: 4.99
   - ingredient: hrozno
     store: billa
     product: STOLOVÉ HROZNO CERVENÉ-84/184016
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/stolove-hrozno-cervene84184016-84181692
     price: 3.99
     sale_until: 2026-12-29
@@ -693,7 +669,7 @@ entries:
     store: billa
     product: JABLKÁ CERVENÉ VOĽNÉ
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/jablka-cervene-volne-84181696
     price: 1.29
   - ingredient: jablko
@@ -707,14 +683,14 @@ entries:
     store: billa
     product: JABLKÁ EVELINA UKLADANÉ CHUTE SLOVENSKA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/jablka-evelina-ukladane-chute-slovenska-84214461
     price: 2.59
   - ingredient: jablko
     store: billa
     product: JABLKÁ EVELINA UKLADANÉ CHUTE SLOVENSKA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/jablka-evelina-ukladane-chute-slovenska-84214461
     price: 1.79
     sale_until: 2026-12-29
@@ -729,7 +705,7 @@ entries:
     store: billa
     product: HELLO JABLKO 100% 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/hello-jablko-100-1l-84225830
     price: 1.89
   - ingredient: jablkovy-must
@@ -750,7 +726,7 @@ entries:
     store: billa
     product: RELAX JABLKO 100% 1L PET
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/relax-jablko-100-1l-pet-84245444
     price: 2.19
   - ingredient: kakao
@@ -764,7 +740,7 @@ entries:
     store: billa
     product: KALERÁB S VŇAŤOU KUS / BON VIA
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kalerab-s-vnatou-kus-bon-via-84233847
     price: 0.79
   - ingredient: karfiol
@@ -778,7 +754,7 @@ entries:
     store: billa
     product: KARFIOL KUS / BON VIA
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/karfiol-kus-bon-via-84233725
     price: 2.59
   - ingredient: kecup
@@ -848,35 +824,35 @@ entries:
     store: billa
     product: HELLMANN'S KEČUP 500ML
     pack: 500 ml
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/hellmanns-kecup-500ml-84263568
     price: 4.19
   - ingredient: kecup
     store: billa
     product: HELLMANN'S KEČUP JEMNÝ 477G
     pack: 477 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/hellmanns-kecup-jemny-477g-84262757
     price: 2.99
   - ingredient: kecup
     store: billa
     product: HELLMANNS KEČUP CHUŤ ITÁLIE 470ML
     pack: 470 ml
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/hellmanns-kecup-chut-italie-470ml-84258805
     price: 2.99
   - ingredient: kecup
     store: billa
     product: HELLMANNS KEČUP JEMNE PÁLIVÝ 470G
     pack: 470 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/hellmanns-kecup-jemne-palivy-470g-84234305
     price: 2.99
   - ingredient: kecup
     store: billa
     product: HELLMANNS KEČUP PRE DETI -50% CUK.460G
     pack: 460 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/hellmanns-kecup-pre-deti-50-cuk460g-84255213
     price: 2.99
   - ingredient: kecup
@@ -960,14 +936,14 @@ entries:
     store: billa
     product: SNICO KEČUP SLADKÝ 450G
     pack: 450 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-kecup-sladky-450g-84215907
     price: 2.39
   - ingredient: kecup
     store: billa
     product: SNICO KEČUP SLADKÝ PLAST 980G
     pack: 980 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/snico-kecup-sladky-plast-980g-84165122
     price: 4.19
   - ingredient: kecup
@@ -1016,14 +992,14 @@ entries:
     store: billa
     product: NICE BITES JADRÁ KEŠU ORECHOV 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/nice-bites-jadra-kesu-orechov-500g-84253875
     price: 8.99
   - ingredient: kesu
     store: billa
     product: NICE BITES JADRÁ KEŠU ORECHOV 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/nice-bites-jadra-kesu-orechov-500g-84253875
     price: 5.99
     sale_until: 2026-12-29
@@ -1031,35 +1007,35 @@ entries:
     store: billa
     product: NICE BITES TO GO JADRÁ KESU ORECH. 70G
     pack: 70 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/nice-bites-to-go-jadra-kesu-orech-70g-84253852
     price: 1.39
   - ingredient: kesu
     store: billa
     product: SLOVAKIA KEŠU ORECHY 125G
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/slovakia-kesu-orechy-125g-84255839
     price: 4.99
   - ingredient: kiwi
     store: billa
     product: KIWI GOLD KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kiwi-gold-kus-84224027
     price: 0.99
   - ingredient: kiwi
     store: billa
     product: KIWI KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kiwi-kus-84181707
     price: 0.59
   - ingredient: kiwi
     store: billa
     product: KIWI KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kiwi-kus-84181707
     price: 0.35
     sale_until: 2026-12-29
@@ -1067,14 +1043,14 @@ entries:
     store: billa
     product: KIWI KUS / BON VIA
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kiwi-kus-bon-via-84233703
     price: 0.59
   - ingredient: kiwi
     store: billa
     product: KIWI KUS / BON VIA
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kiwi-kus-bon-via-84233703
     price: 0.35
     sale_until: 2026-12-29
@@ -1089,7 +1065,7 @@ entries:
     store: billa
     product: FA SG 400ML KOKOSOVE MLIEKO
     pack: 400 ml
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/fa-sg-400ml-kokosove-mlieko-84231967
     price: 4.39
   - ingredient: kokosove-mlieko
@@ -1166,21 +1142,21 @@ entries:
     store: billa
     product: GIANA UHORKY V SKN 720ML-680G
     pack: 360 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/giana-uhorky-v-skn-720ml680g-84225333
     price: 1.99
   - ingredient: kysle-uhorky
     store: billa
     product: NATUR FARM UHORKY PREMIUM 4-7CM 670G
     pack: 360 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/natur-farm-uhorky-premium-47cm-670g-84261946
     price: 2.89
   - ingredient: kysle-uhorky
     store: billa
     product: NATUR FARM UHORKY PREMIUM 4-7CM 670G
     pack: 360 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/natur-farm-uhorky-premium-47cm-670g-84261946
     price: 1.99
     sale_until: 2026-12-29
@@ -1209,14 +1185,14 @@ entries:
     store: billa
     product: MALINY 125G
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/maliny-125g-84172719
     price: 2.99
   - ingredient: maliny
     store: billa
     product: MALINY 125G
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/maliny-125g-84172719
     price: 2.49
     sale_until: 2026-12-29
@@ -1224,14 +1200,14 @@ entries:
     store: billa
     product: MALINY 125G BONVIA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/maliny-125g-bonvia-84264620
     price: 2.99
   - ingredient: maliny
     store: billa
     product: MALINY 125G BONVIA
     pack: 125 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/maliny-125g-bonvia-84264620
     price: 2.49
     sale_until: 2026-12-29
@@ -1246,14 +1222,14 @@ entries:
     store: billa
     product: MRKVA PRANÁ VOĽNÁ CHUTE SLOVENSKA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/mrkva-prana-volna-chute-slovenska-84226429
     price: 1.39
   - ingredient: mrkva
     store: billa
     product: MRKVA PRANÁ VOĽNÁ CHUTE SLOVENSKA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/mrkva-prana-volna-chute-slovenska-84226429
     price: 0.89
     sale_until: 2026-12-29
@@ -1261,28 +1237,28 @@ entries:
     store: billa
     product: BELL REPKOVÝ OLEJ 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/bell-repkovy-olej-1l-84265864
     price: 2.89
   - ingredient: olej
     store: billa
     product: RACIOL REPKOVÝ-RASTLINNÝ OLEJ 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/raciol-repkovyrastlinny-olej-1l-84163006
     price: 2.99
   - ingredient: olej
     store: billa
     product: VÉNUSZ REPKOVÝ OLEJ 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/venusz-repkovy-olej-1l-84200342
     price: 3.35
   - ingredient: olej
     store: billa
     product: VÉNUSZ REPKOVÝ OLEJ 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/venusz-repkovy-olej-1l-84200342
     price: 1.99
     sale_until: 2026-12-29
@@ -1304,7 +1280,7 @@ entries:
     store: billa
     product: BORGES PURO OLIVOVÝ OLEJ 750ML
     pack: 750 ml
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/borges-puro-olivovy-olej-750ml-84162298
     price: 13.99
   - ingredient: olivovy-olej
@@ -1318,14 +1294,14 @@ entries:
     store: billa
     product: MONINI OLIVOVÝ OLEJ EXTRA VIRGIN 750ML
     pack: 750 ml
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/monini-olivovy-olej-extra-virgin-750ml-84177930
     price: 15.99
   - ingredient: ovseny-napoj
     store: billa
     product: ALPRO OVSENÝ NÁPOJ 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/alpro-ovseny-napoj-1l-84220580
     price: 3.39
   - ingredient: paradajkovy-pretlak
@@ -1360,14 +1336,14 @@ entries:
     store: billa
     product: RAJCIAKY CHERRY STR.TRAMEZZINO 250G CHS
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/rajciaky-cherry-strtramezzino-250g-chs-84226662
     price: 2.49
   - ingredient: paradajky
     store: billa
     product: RAJCIAKY CHERRY STRAP.250G CERINKA CHUTE
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/rajciaky-cherry-strap250g-cerinka-chute-84223138
     price: 2.49
   - ingredient: paradajky
@@ -1430,14 +1406,14 @@ entries:
     store: billa
     product: POMARANČE VOĽNÉ / BON VIA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/pomarance-volne-bon-via-84233604
     price: 2.19
   - ingredient: pomaranc
     store: billa
     product: POMARANČE VOĽNÉ / BON VIA
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/pomarance-volne-bon-via-84233604
     price: 1.29
     sale_until: 2026-12-29
@@ -1452,28 +1428,28 @@ entries:
     store: billa
     product: CLEVER RASCA CELÁ 40G
     pack: 40 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/clever-rasca-cela-40g-84217687
     price: 0.29
   - ingredient: rasca
     store: billa
     product: VITANA RASCA CELÁ 28G
     pack: 28 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/vitana-rasca-cela-28g-84226677
     price: 0.79
   - ingredient: redkovka
     store: billa
     product: REĎKOVKA ČERVENÁ ZVÄZOK / BON VIA
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/redkovka-cervena-zvaezok-bon-via-84233666
     price: 0.89
   - ingredient: redkovka
     store: billa
     product: REĎKOVKA ČERVENÁ ZVÄZOK / BON VIA
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/redkovka-cervena-zvaezok-bon-via-84233666
     price: 0.59
     sale_until: 2026-12-29
@@ -1481,28 +1457,28 @@ entries:
     store: billa
     product: BASK RYŽA GUĽATOZRNNÁ 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/bask-ryza-gulatozrnna-1kg-84162955
     price: 1.75
   - ingredient: ryza-arborio
     store: billa
     product: GIANA RYŽA GUĽATOZRNNÁ 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/giana-ryza-gulatozrnna-1kg-84214093
     price: 1.99
   - ingredient: ryza-arborio
     store: billa
     product: LAGRIS RYŽA ARBORIO 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-arborio-500g-84219972
     price: 3.29
   - ingredient: ryza-arborio
     store: billa
     product: LAGRIS RYŽA ARBORIO 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-arborio-500g-84219972
     price: 1.99
     sale_until: 2026-12-29
@@ -1510,14 +1486,14 @@ entries:
     store: billa
     product: LAGRIS RYŽA GUĽATOZRNNÁ 1KG STOJ.SÁČOK
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-gulatozrnna-1kg-stojsacok-84182790
     price: 2.65
   - ingredient: ryza-arborio
     store: billa
     product: LAGRIS RYŽA GUĽATOZRNNÁ 1KG STOJ.SÁČOK
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-gulatozrnna-1kg-stojsacok-84182790
     price: 1.99
     sale_until: 2026-12-29
@@ -1525,14 +1501,14 @@ entries:
     store: billa
     product: LAGRIS BASMATI RYZA 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-basmati-ryza-500g-84261381
     price: 2.59
   - ingredient: ryza-basmati
     store: billa
     product: LAGRIS BASMATI RYZA 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-basmati-ryza-500g-84261381
     price: 1.99
     sale_until: 2026-12-29
@@ -1547,28 +1523,28 @@ entries:
     store: billa
     product: SOS BASMATI DLHOZRNNÁ RYŽA 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/sos-basmati-dlhozrnna-ryza-1kg-84261417
     price: 3.99
   - ingredient: ryza-jazminova
     store: billa
     product: GIANA RYŽA JAZMÍNOVÁ 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/giana-ryza-jazminova-1kg-84261311
     price: 2.99
   - ingredient: ryza-jazminova
     store: billa
     product: LAGRIS JAZMÍNOVÁ RYŽA 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-jazminova-ryza-500g-84182234
     price: 2.69
   - ingredient: ryza-jazminova
     store: billa
     product: LAGRIS JAZMÍNOVÁ RYŽA 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-jazminova-ryza-500g-84182234
     price: 1.69
     sale_until: 2026-12-29
@@ -1576,14 +1552,14 @@ entries:
     store: billa
     product: LAGRIS RYŽA JAZMÍNOVÁ VV 4X100G
     pack: 400 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-jazminova-vv-4x100g-84261397
     price: 1.99
   - ingredient: ryza-jazminova
     store: billa
     product: LAGRIS RYŽA JAZMÍNOVÁ VV 4X100G
     pack: 400 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-jazminova-vv-4x100g-84261397
     price: 1.49
     sale_until: 2026-12-29
@@ -1591,21 +1567,21 @@ entries:
     store: billa
     product: SOS RYŽA JAZMÍNOVÁ 1KG
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/sos-ryza-jazminova-1kg-84234324
     price: 3.69
   - ingredient: ryza-sushi
     store: billa
     product: LAGRIS RYŽA SUSHI 500GR
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-sushi-500gr-84219970
     price: 2.69
   - ingredient: ryza-sushi
     store: billa
     product: LAGRIS RYŽA SUSHI 500GR
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-ryza-sushi-500gr-84219970
     price: 1.99
     sale_until: 2026-12-29
@@ -1613,7 +1589,7 @@ entries:
     store: billa
     product: ALPRO RYŽOVÝ NÁPOJ 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/alpro-ryzovy-napoj-1l-84219624
     price: 3.39
   - ingredient: ryzovy-ocot
@@ -1627,14 +1603,14 @@ entries:
     store: billa
     product: SALÁT ĽADOVÝ KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/salat-ladovy-kus-84181729
     price: 1.59
   - ingredient: salat
     store: billa
     product: SALÁT ĽADOVÝ KUS / BON VIA
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/salat-ladovy-kus-bon-via-84233602
     price: 1.59
   - ingredient: salat
@@ -1655,56 +1631,56 @@ entries:
     store: billa
     product: VITANA SEZAMOVÉ SEMIENKO 28G
     pack: 28 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/vitana-sezamove-semienko-28g-84226679
     price: 1.05
   - ingredient: sladka-paprika
     store: billa
     product: CLEVER PAPRIKA SLADKÁ MLETÁ 30G
     pack: 30 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/clever-paprika-sladka-mleta-30g-84217686
     price: 0.29
   - ingredient: sladka-paprika
     store: billa
     product: KOTÁNYI PAPRIKA SLADKÁ MLETÁ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kotanyi-paprika-sladka-mleta-250g-84216183
     price: 4.49
   - ingredient: sladka-paprika
     store: billa
     product: KOTÁNYI PAPRIKA SLADKÁ MLETÁ ŠPECIÁL 25G
     pack: 25 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/kotanyi-paprika-sladka-mleta-special-25g-84158729
     price: 1.29
   - ingredient: sladka-paprika
     store: billa
     product: VITANA PAPRIKA SLADKÁ MLETÁ 23G
     pack: 23 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/vitana-paprika-sladka-mleta-23g-84226675
     price: 0.95
   - ingredient: sojove-mlieko
     store: billa
     product: ALPRO SÓJOVÝ NÁPOJ NESLADENÝ 1L
     pack: 1 l
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/alpro-sojovy-napoj-nesladeny-1l-84208644
     price: 3.19
   - ingredient: sojove-zrna
     store: billa
     product: LAGRIS SÓJA 450G
     pack: 450 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-soja-450g-84206052
     price: 1.59
   - ingredient: sojove-zrna
     store: billa
     product: LAGRIS SÓJA 450G
     pack: 450 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-soja-450g-84206052
     price: 1.19
     sale_until: 2026-12-29
@@ -1712,14 +1688,14 @@ entries:
     store: billa
     product: LAGRIS ŠOŠOVICA ČERVENÁ 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-cervena-500g-84223716
     price: 2.59
   - ingredient: sosovica-cervena
     store: billa
     product: LAGRIS ŠOŠOVICA ČERVENÁ 500G
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-cervena-500g-84223716
     price: 1.69
     sale_until: 2026-12-29
@@ -1727,14 +1703,14 @@ entries:
     store: billa
     product: LAGRIS ŠOŠOVICA VEĽKÁ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-velka-250g-84184888
     price: 1.19
   - ingredient: sosovica-hneda
     store: billa
     product: LAGRIS ŠOŠOVICA VEĽKÁ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-velka-250g-84184888
     price: 0.99
     sale_until: 2026-12-29
@@ -1742,14 +1718,14 @@ entries:
     store: billa
     product: LAGRIS ŠOŠOVICA VEĽKOZRNNÁ 500G V
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-velkozrnna-500g-v-84242046
     price: 2.49
   - ingredient: sosovica-hneda
     store: billa
     product: LAGRIS ŠOŠOVICA VEĽKOZRNNÁ 500G V
     pack: 500 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-velkozrnna-500g-v-84242046
     price: 1.79
     sale_until: 2026-12-29
@@ -1757,14 +1733,14 @@ entries:
     store: billa
     product: LAGRIS ŠOŠOVICA VEĽKOZRNNÁ 900G
     pack: 900 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-velkozrnna-900g-84223712
     price: 4.39
   - ingredient: sosovica-hneda
     store: billa
     product: LAGRIS ŠOŠOVICA VEĽKOZRNNÁ 900G
     pack: 900 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-sosovica-velkozrnna-900g-84223712
     price: 2.99
     sale_until: 2026-12-29
@@ -1779,14 +1755,14 @@ entries:
     store: billa
     product: UHORKA SALÁTOVÁ KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/uhorka-salatova-kus-84181731
     price: 0.99
   - ingredient: uhorka
     store: billa
     product: UHORKA SALÁTOVÁ KUS
     pack: 1 ks
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/uhorka-salatova-kus-84181731
     price: 0.69
     sale_until: 2026-12-29
@@ -1822,21 +1798,21 @@ entries:
     store: billa
     product: ZEMIAKY NESKORÉ PRA.VOĽNÉ KG/CHUTE SK
     pack: 1 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/zemiaky-neskore-pravolne-kgchute-sk-84226047
     price: 0.99
   - ingredient: zemiaky
     store: billa
     product: ZEMIAKY NESKORÉ PRANÉ A 2KG CHUTE SK
     pack: 2 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/zemiaky-neskore-prane-a-2kg-chute-sk-84228893
     price: 2.39
   - ingredient: zemiaky
     store: billa
     product: ZEMIAKY NESKORÉ PRANÉ A 2KG CHUTE SK
     pack: 2 kg
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/zemiaky-neskore-prane-a-2kg-chute-sk-84228893
     price: 1.49
     sale_until: 2026-12-29
@@ -1851,14 +1827,14 @@ entries:
     store: billa
     product: LAGRIS HRACH LÚPANÝ, POLENÝ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-hrach-lupany-poleny-250g-84184889
     price: 0.75
   - ingredient: zlty-hrach
     store: billa
     product: LAGRIS HRACH LÚPANÝ, POLENÝ 250G
     pack: 250 g
-    date: 2026-12-23
+    date: 2026-12-24
     url: https://www.billa.sk/produkty/lagris-hrach-lupany-poleny-250g-84184889
     price: 0.49
     sale_until: 2026-12-29
